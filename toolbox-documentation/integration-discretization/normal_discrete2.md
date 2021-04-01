@@ -2,7 +2,7 @@
 <pre>
 <span class="fsub">subroutine</span> normal_discrete(<span class="inp">n</span>, <span class="out">x</span>, <span class="out">prob</span>, <span class="opt">mu</span>, <span class="opt">sigma</span>, <span class="opt">rho</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h3><span class="fsub2">Description:</span></h3>
 <p>This subroutine calculates the nodes and weights for an approximation of a two-dimensional normal distribution with mean<br />
 $$<br />
 mu = begin{bmatrix} mu_1\ mu_2end{bmatrix} quad text{and} quad Sigma = begin{bmatrix} sigma_1^2 &#038; rho sigma_1 sigma_2\ rho sigma_1 sigma_2 &#038; sigma_2^2end{bmatrix}.<br />
