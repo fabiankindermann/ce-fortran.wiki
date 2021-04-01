@@ -1,6 +1,6 @@
 [**HOME**](Home)  
 » [Toolbox Documentation](Toolbox-Documentation)  
-» **Probabilities and-distributions**  
+» **Probabilities and distributions**  
 - [`uniformPDF`](uniformPDF)
 - [`uniformCDF`](uniformCDF)
 - [`uniformCDF_Inv`](uniformCDF_Inv)

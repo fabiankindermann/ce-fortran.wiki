@@ -2,6 +2,8 @@
 
 # delete all subfolders
 rm -r -- ./*/
+rm "Toolbox-Documentation.md"
+rm "_sidebar.md"
 
 touch "Toolbox-Documentation.md"
 touch "_sidebar.md"
@@ -55,7 +57,7 @@ while read line; do
         touch "$folder/$file.md"
 
         # generate sidebar in subfolder
-        sidebar=$(sed -e 's/-/ /' <<< "$file")
+        sidebar=$(sed -e 's/-/ /g' <<< "$file")
         touch "$folder/_sidebar.md"
         echo "[**HOME**](Home)  " >>  "$folder/_sidebar.md"
         echo "» [Toolbox Documentation](Toolbox-Documentation)  " >> "$folder/_sidebar.md"        

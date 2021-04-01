@@ -1,6 +1,6 @@
 [**HOME**](Home)  
 » [Toolbox Documentation](Toolbox-Documentation)  
-» **Monte carlo-simulation**  
+» **Monte carlo simulation**  
 - [`simulate_uniform`](simulate_uniform)
 - [`simulate_normal`](simulate_normal)
 - [`simulate_log_normal`](simulate_log_normal)
