@@ -3,7 +3,7 @@
 <span class="fsub">subroutine</span> cholesky(<span class="inp">a</span>, <span class="out">l</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>This subroutine provides a Cholesky decomposition of a symmetric matrix <img src="https://render.githubusercontent.com/render/math?math=A \in \mathbb{R}^{n \times n}">, meaning a matrix for which <img src="https://render.githubusercontent.com/render/math?math=A = A^T">. The resulting matrix <img src="https://render.githubusercontent.com/render/math?math=L \in \mathbb{R}^{n \times n}"> is a lower triangular matrix with <img src="https://render.githubusercontent.com/render/math?math=A = L \cdot L^T">. Note that the matrices <img src="https://render.githubusercontent.com/render/math?math=A"> and <img src="https://render.githubusercontent.com/render/math?math=L"> need to be square matrices and all have the same size.</p>
+<p>This subroutine provides a Cholesky decomposition of a symmetric matrix <img src="https://latex.codecogs.com/svg.latex?A \in \mathbb{R}^{n \times n}"/>, meaning a matrix for which <img src="https://latex.codecogs.com/svg.latex?A = A^T"/>. The resulting matrix <img src="https://latex.codecogs.com/svg.latex?L \in \mathbb{R}^{n \times n}"/> is a lower triangular matrix with <img src="https://latex.codecogs.com/svg.latex?A = L \cdot L^T"/>. Note that the matrices <img src="https://latex.codecogs.com/svg.latex?A"/> and <img src="https://latex.codecogs.com/svg.latex?L"/> need to be square matrices and all have the same size.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: a(:, :)</span></code><br />

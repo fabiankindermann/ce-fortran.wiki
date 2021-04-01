@@ -3,8 +3,8 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=F(x) = \frac{\gamma(\alpha, \beta x)}{\Gamma(\alpha)}"></p>
-of the Gamma distribution with shape <img src="https://render.githubusercontent.com/render/math?math=\alpha"> and rate <img src="https://render.githubusercontent.com/render/math?math=\beta">. <img src="https://render.githubusercontent.com/render/math?math=\gamma(x, y)"> denotes the lower incomplete gamma function.</p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \frac{\gamma(\alpha, \beta x)}{\Gamma(\alpha)}"/></p>
+of the Gamma distribution with shape <img src="https://latex.codecogs.com/svg.latex?\alpha"/> and rate <img src="https://latex.codecogs.com/svg.latex?\beta"/>. <img src="https://latex.codecogs.com/svg.latex?\gamma(x, y)"/> denotes the lower incomplete gamma function.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />

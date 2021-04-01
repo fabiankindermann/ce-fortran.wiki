@@ -2,7 +2,7 @@
 <span class="fsub">subroutine</span> simulate_Gamma(<span class="out">x</span>, <span class="opt">alpha</span>, <span class="opt">beta</span>, <span class="opt">fixed</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Simulates independent draws from a random variable following a Gamma distribution with shape parameter <img src="https://render.githubusercontent.com/render/math?math=\alpha"> and rate parameter <img src="https://render.githubusercontent.com/render/math?math=\beta">.</p>
+<p>Simulates independent draws from a random variable following a Gamma distribution with shape parameter <img src="https://latex.codecogs.com/svg.latex?\alpha"/> and rate parameter <img src="https://latex.codecogs.com/svg.latex?\beta"/>.</p>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: x(:)</span></code><br />

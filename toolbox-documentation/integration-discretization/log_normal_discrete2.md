@@ -4,7 +4,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for an approximation of a two-dimensional log-normal distribution with mean<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=\mu = \begin{bmatrix} \mu_1\\ \mu_2\end{bmatrix} \quad \text{and} \quad \Sigma = \begin{bmatrix} \sigma_1^2 &#038; \rho \sigma_1 \sigma_2\\ \rho \sigma_1 \sigma_2 &#038; \sigma_2^2\end{bmatrix}."></p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\mu = \begin{bmatrix} \mu_1\\ \mu_2\end{bmatrix} \quad \text{and} \quad \Sigma = \begin{bmatrix} \sigma_1^2 &#038; \rho \sigma_1 \sigma_2\\ \rho \sigma_1 \sigma_2 &#038; \sigma_2^2\end{bmatrix}."/></p>
 The use of this subroutine is very similar to the use of <code>normal_discrete (two-dimensional)</code> and <code>log_normal_discrete (one-dimensional)</code>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -21,9 +21,9 @@ A one-dimensional array into which the subroutine stores the weights or probabil
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: mu(2)</span></code><br />
-An array of length 2 that hands over the means <img src="https://render.githubusercontent.com/render/math?math=mu_1"> and <img src="https://render.githubusercontent.com/render/math?math=mu_2"> in each dimension. If not present, each mean is set to a value of <img src="https://render.githubusercontent.com/render/math?math=e^{0.5}">. Note that both entries of this input variable need to be positive.</li>
+An array of length 2 that hands over the means <img src="https://latex.codecogs.com/svg.latex?mu_1"/> and <img src="https://latex.codecogs.com/svg.latex?mu_2"/> in each dimension. If not present, each mean is set to a value of <img src="https://latex.codecogs.com/svg.latex?e^{0.5}"/>. Note that both entries of this input variable need to be positive.</li>
 <li><code><span class="opt">real*8 :: sigma(2)</span></code><br />
-An array of length 2 that hands over variances <img src="https://render.githubusercontent.com/render/math?math=\sigma_1^2"> and <img src="https://render.githubusercontent.com/render/math?math=\sigma_2^2"> in each dimension. If not present, the variance is set to a value of <img src="https://render.githubusercontent.com/render/math?math=e\cdot (e-1)">. Both variances must be greater than or equal to zero, otherwise the subroutine throws an error message.</li>
+An array of length 2 that hands over variances <img src="https://latex.codecogs.com/svg.latex?\sigma_1^2"/> and <img src="https://latex.codecogs.com/svg.latex?\sigma_2^2"/> in each dimension. If not present, the variance is set to a value of <img src="https://latex.codecogs.com/svg.latex?e\cdot (e-1)"/>. Both variances must be greater than or equal to zero, otherwise the subroutine throws an error message.</li>
 <li><code><span class="opt">real*8 :: rho</span></code><br />
 The correlation coefficient of the two-dimensional log-normal distribution. If not present, the correlation coefficient is set to a value of 0.</li>
 </ul>

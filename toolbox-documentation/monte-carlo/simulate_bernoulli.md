@@ -2,11 +2,11 @@
 <span class="fsub">subroutine</span> simulate_bernoulli(<span class="out">x</span>, <span class="inp">p</span>, <span class="opt">fixed</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Simulates independent draws from a random variable following a Bernoulli distribution with probability <img src="https://render.githubusercontent.com/render/math?math=p"> to draw a value of <img src="https://render.githubusercontent.com/render/math?math=1">.</p>
+<p>Simulates independent draws from a random variable following a Bernoulli distribution with probability <img src="https://latex.codecogs.com/svg.latex?p"/> to draw a value of <img src="https://latex.codecogs.com/svg.latex?1"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: p</span></code><br />
-The probability that a value of <img src="https://render.githubusercontent.com/render/math?math=1"> is drawn. Note that this input parameter needs to be in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; 1]">.</li>
+The probability that a value of <img src="https://latex.codecogs.com/svg.latex?1"/> is drawn. Note that this input parameter needs to be in the interval <img src="https://latex.codecogs.com/svg.latex?[0; 1]"/>.</li>
 </ul>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">

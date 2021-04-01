@@ -4,11 +4,11 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for an approximation of a two-dimensional normal distribution with mean<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=\mu = \begin{bmatrix} \mu_1\\ \mu_2\end{bmatrix} \quad \text{and} \quad \Sigma = \begin{bmatrix} \sigma_1^2 &#038; \rho \sigma_1 \sigma_2\\ \rho \sigma_1 \sigma_2 &#038; \sigma_2^2\end{bmatrix}."></p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\mu = \begin{bmatrix} \mu_1\\ \mu_2\end{bmatrix} \quad \text{and} \quad \Sigma = \begin{bmatrix} \sigma_1^2 &#038; \rho \sigma_1 \sigma_2\\ \rho \sigma_1 \sigma_2 &#038; \sigma_2^2\end{bmatrix}."/></p>
 We can use these nodes and weights, for example, to calculate moments as<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=E\big[f(x_1, x_2)\big] = \int_{-\infty}^\infty\int_{-\infty}^\infty\ \varphi_{\mu, \Sigma}(x_1, x_2) \cdot f(x_1, x_2)\ dx_1dx_2\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)"></p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?E\big[f(x_1, x_2)\big] = \int_{-\infty}^\infty\int_{-\infty}^\infty\ \varphi_{\mu, \Sigma}(x_1, x_2) \cdot f(x_1, x_2)\ dx_1dx_2\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)"/></p>
 with<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=\varphi_{\mu, \Sigma}(x_1, x_2) = \frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}} \cdot \exp\left[-\frac{1}{2(1-\rho^2)}\cdot \left(\frac{(x_1-\mu_1)^2}{\sigma_1^2} + \frac{(x_2-\mu_2)^2}{\sigma_2^2} - \frac{2\rho(x_1-\mu_1)(x_2-\mu_2)}{\sigma_1\sigma_2}\right)\right]."></p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\varphi_{\mu, \Sigma}(x_1, x_2) = \frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}} \cdot \exp\left[-\frac{1}{2(1-\rho^2)}\cdot \left(\frac{(x_1-\mu_1)^2}{\sigma_1^2} + \frac{(x_2-\mu_2)^2}{\sigma_2^2} - \frac{2\rho(x_1-\mu_1)(x_2-\mu_2)}{\sigma_1\sigma_2}\right)\right]."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: n(2)</span></code><br />
@@ -24,9 +24,9 @@ A one-dimensional array into which the subroutine stores the weights or probabil
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: mu(2)</span></code><br />
-An array of length 2 that hands over the means <img src="https://render.githubusercontent.com/render/math?math=mu_1"> and <img src="https://render.githubusercontent.com/render/math?math=mu_2"> in each dimension. If not present, the mean is set to a value of 0.</li>
+An array of length 2 that hands over the means <img src="https://latex.codecogs.com/svg.latex?mu_1"/> and <img src="https://latex.codecogs.com/svg.latex?mu_2"/> in each dimension. If not present, the mean is set to a value of 0.</li>
 <li><code><span class="opt">real*8 :: sigma(2)</span></code><br />
-An array of length 2 that hands over variances <img src="https://render.githubusercontent.com/render/math?math=\sigma_1^2"> and <img src="https://render.githubusercontent.com/render/math?math=\sigma_2^2"> in each dimension. If not present, the variance is set to a value of 1. Both variances must be greater than or equal to zero, otherwise the subroutine throws an error message.</li>
+An array of length 2 that hands over variances <img src="https://latex.codecogs.com/svg.latex?\sigma_1^2"/> and <img src="https://latex.codecogs.com/svg.latex?\sigma_2^2"/> in each dimension. If not present, the variance is set to a value of 1. Both variances must be greater than or equal to zero, otherwise the subroutine throws an error message.</li>
 <li><code><span class="opt">real*8 :: rho</span></code><br />
 The correlation coefficient of the two-dimensional normal distribution. If not present, the correlation coefficient is set to a value of 0.</li>
 </ul>

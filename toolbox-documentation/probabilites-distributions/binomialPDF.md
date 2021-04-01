@@ -3,8 +3,8 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability mass function<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=f(k) = \begin{cases}\begin{pmatrix}n\\ k\end{pmatrix}\cdot p^k\cdot (1-p)^{n-k} &#038; \text{for } k \in \{0, 1, \ldots, n\}\\0 &#038; \text{otherwise}\end{cases}"></p>
-of the binomial distribution with <img src="https://render.githubusercontent.com/render/math?math=n"> draws and a probability <img src="https://render.githubusercontent.com/render/math?math=p"> to draw a value of <img src="https://render.githubusercontent.com/render/math?math=1">.</p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?f(k) = \begin{cases}\begin{pmatrix}n\\ k\end{pmatrix}\cdot p^k\cdot (1-p)^{n-k} &#038; \text{for } k \in \{0, 1, \ldots, n\}\\0 &#038; \text{otherwise}\end{cases}"/></p>
+of the binomial distribution with <img src="https://latex.codecogs.com/svg.latex?n"/> draws and a probability <img src="https://latex.codecogs.com/svg.latex?p"/> to draw a value of <img src="https://latex.codecogs.com/svg.latex?1"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: k</span></code><br />
@@ -12,7 +12,7 @@ The point where to evaluate the probability mass function of the binomial distri
 <li><code><span class="inp">integer :: n</span></code><br />
 The number of independent draws. Note that this input parameter can not be negative.</li>
 <li><code><span class="inp">real*8 :: p</span></code><br />
-The probability that a value of <img src="https://render.githubusercontent.com/render/math?math=1"> is drawn in each experiment. Note that this input parameter needs to be in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; 1]">.</li>
+The probability that a value of <img src="https://latex.codecogs.com/svg.latex?1"/> is drawn in each experiment. Note that this input parameter needs to be in the interval <img src="https://latex.codecogs.com/svg.latex?[0; 1]"/>.</li>
 </ul>
 <h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">

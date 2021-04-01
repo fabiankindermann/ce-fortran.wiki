@@ -2,7 +2,7 @@
 <span class="fsub">subroutine</span> simulate_uniform(<span class="out">x</span>, <span class="opt">a</span>, <span class="opt">b</span>, <span class="opt">fixed</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Simulates independent draws from a random variable following a uniform distribution on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]">.</p>
+<p>Simulates independent draws from a random variable following a uniform distribution on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/>.</p>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: x(:)</span></code><br />
@@ -13,7 +13,7 @@ The subroutine stores the realizations of the draws from the random variable in 
 <li><code><span class="opt">real*8 :: a</span></code><br />
 The left endpoint of the interval on which the distribution exists. If not present, the subroutine uses <code>a = 0</code>.</li>
 <li><code><span class="opt">real*8 :: b</span></code><br />
-The right endpoint of the interval on which the distribution exists. If not present, the subroutine uses <code>b = 1</code>. Note that <img src="https://render.githubusercontent.com/render/math?math=b \geq a"> needs to hold, otherwise the subroutine throws an error message.</li>
+The right endpoint of the interval on which the distribution exists. If not present, the subroutine uses <code>b = 1</code>. Note that <img src="https://latex.codecogs.com/svg.latex?b \geq a"/> needs to hold, otherwise the subroutine throws an error message.</li>
 <li><code><span class="opt">logical :: fixed</span></code><br />
 If a logical variable <code>fixed</code> is passed to the subroutine that takes the value <code>.true.</code>, the subroutine uses a fixed random seed. As a result, the sequence of random numbers drawn by the subroutine will always be the same every time your program is restarted. If <code>fixed</code> is not present or takes a value of <code>.false.</code>, then the random seed is initialized at some arbitrary value that depends on the time and date at which you started your program. Hence, the series of random numbers drawn by this subroutine will be different every time your program is restarted.</li>
 </ul>

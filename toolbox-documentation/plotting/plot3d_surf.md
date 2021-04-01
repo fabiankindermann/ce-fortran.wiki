@@ -5,15 +5,15 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Our toolbox provides a set of routines that can be used for plotting graphs directly out of your Fortran program. Contrary to the plotting process for 2D-graphs, there is only one 3D plotting routine that allows to draw lines or surfaces in 3D in one step. It directly transfers your plotting data to the program <a href="http://gnuplot.info/" target=_blank>GNUplot</a> and starts this program, so that your graph will be displayed in a pop-up window. Note that this routine only allows to draw one line or surface at a time.</p>
-<p>A surface in 3D is defined by a function <img src="https://render.githubusercontent.com/render/math?math=z(x, y): \mathbb R^2 \rightarrow \mathbb R"> that maps two points into a real value. As we can not work in function spaces on our computer, we have to define or surface at a discrete set of points. For the sake of simplicity, we restrict the discrete representation to rectilinear grids. Hence, a surface in 3D for us is represented by a discrete set of triplets <img src="https://render.githubusercontent.com/render/math?math=\{(x_i, y_j, z_{i,j})\}_{i=0, j=0}^{n,m}">. The surface-plotting version of the subroutine <code>plot3d</code> receives the sets <img src="https://render.githubusercontent.com/render/math?math=\{x_i\}_{i=0}^n">, <img src="https://render.githubusercontent.com/render/math?math=\{y_j\}_{j=0}^m"> and <img src="https://render.githubusercontent.com/render/math?math=\{z_{i,j}\}_{i=0,j=0}^{n,m}"> as input and plots the respective surface in 3D-space.</p>
+<p>A surface in 3D is defined by a function <img src="https://latex.codecogs.com/svg.latex?z(x, y): \mathbb R^2 \rightarrow \mathbb R"/> that maps two points into a real value. As we can not work in function spaces on our computer, we have to define or surface at a discrete set of points. For the sake of simplicity, we restrict the discrete representation to rectilinear grids. Hence, a surface in 3D for us is represented by a discrete set of triplets <img src="https://latex.codecogs.com/svg.latex?\{(x_i, y_j, z_{i,j})\}_{i=0, j=0}^{n,m}"/>. The surface-plotting version of the subroutine <code>plot3d</code> receives the sets <img src="https://latex.codecogs.com/svg.latex?\{x_i\}_{i=0}^n"/>, <img src="https://latex.codecogs.com/svg.latex?\{y_j\}_{j=0}^m"/> and <img src="https://latex.codecogs.com/svg.latex?\{z_{i,j}\}_{i=0,j=0}^{n,m}"/> as input and plots the respective surface in 3D-space.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: xin(:)</span></code><br />
-This is a one-dimensional array of arbitrary length that contains the x-data <img src="https://render.githubusercontent.com/render/math?math=\{x_i\}_{i=0}^n"> for plotting.</li>
+This is a one-dimensional array of arbitrary length that contains the x-data <img src="https://latex.codecogs.com/svg.latex?\{x_i\}_{i=0}^n"/> for plotting.</li>
 <li><code><span class="inp">real*8 :: yin(:)</span></code><br />
-This is a one-dimensional array that contains the y-data <img src="https://render.githubusercontent.com/render/math?math=\{y_j\}_{j=0}^m"> for plotting.</li>
+This is a one-dimensional array that contains the y-data <img src="https://latex.codecogs.com/svg.latex?\{y_j\}_{j=0}^m"/> for plotting.</li>
 <li><code><span class="inp">real*8 :: zin(:, :)</span></code><br />
-This is a two-dimensional array that contains the z-data <img src="https://render.githubusercontent.com/render/math?math=\{z_{i,j}\}_{i=0,j=0}^{n,m}"> for plotting. This array needs to have exactly the same length as the array <code>xin</code> in the first dimension and the same length as the array <code>yin</code> in the second dimension. Otherwise the subroutine throws an error message.</li>
+This is a two-dimensional array that contains the z-data <img src="https://latex.codecogs.com/svg.latex?\{z_{i,j}\}_{i=0,j=0}^{n,m}"/> for plotting. This array needs to have exactly the same length as the array <code>xin</code> in the first dimension and the same length as the array <code>yin</code> in the second dimension. Otherwise the subroutine throws an error message.</li>
 </ul>
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
@@ -51,22 +51,22 @@ This one-dimensional array of length two defines the plotting range on the z-axi
 This argument defines the distance between two successive tick values on the z-axis of the plot.
 </li>
 <li><code><span class="opt">real*8 :: zlevel</span></code><br />
-By means of this variable, you can alter the level at which the x-y-plane intersects with the z-axis. This input variable needs to have a value in the interval <img src="https://render.githubusercontent.com/render/math?math=[0, 1]">. If <code>zlevel</code> is equal to 0, then the x-y-plane will appear at the bottom of the z-axis range. If <code>zlevel</code> is equal to 1, then the x-y-plane will appear at the top of the z-axis range. For anything in between, the x-y-plane intersects with the z-axis somewhere in the middle.
+By means of this variable, you can alter the level at which the x-y-plane intersects with the z-axis. This input variable needs to have a value in the interval <img src="https://latex.codecogs.com/svg.latex?[0, 1]"/>. If <code>zlevel</code> is equal to 0, then the x-y-plane will appear at the bottom of the z-axis range. If <code>zlevel</code> is equal to 1, then the x-y-plane will appear at the top of the z-axis range. For anything in between, the x-y-plane intersects with the z-axis somewhere in the middle.
 </li>
 <li><code><span class="opt">character(LEN=*) :: zlabel</span></code><br />
 This character variable allows to attach a label to the y-axis informing about its content.
 </li>
 <li><code><span class="opt">logical :: surf</span></code><br />
-If this logical variable has a value of <code>.true.</code>, then the surface in between the point combinations <img src="https://render.githubusercontent.com/render/math?math=(x_i, y_j)"> will be colored. If no value is present for this variable, the subroutine will not color the surface.
+If this logical variable has a value of <code>.true.</code>, then the surface in between the point combinations <img src="https://latex.codecogs.com/svg.latex?(x_i, y_j)"/> will be colored. If no value is present for this variable, the subroutine will not color the surface.
 </li>
 <li><code><span class="opt">integer :: surf_color</span></code><br />
 With this variable, you can choose one of 6 different color palettes for the coloring of the surface. This will only be effective, if the optional input variable <code>surf</code> is present and equal to <code>.true.</code>. Just try out for yourself how the color palettes look like.
 </li>
 <li><code><span class="opt">logical :: transparent</span></code><br />
-If this logical variable has a value of <code>.false.</code>, then the surface in between the point combinations <img src="https://render.githubusercontent.com/render/math?math=(x_i, y_j)"> will not appear transparent but be fully colored. If no value is present for this variable, the subroutine will use a value of <code>.true.</code>.
+If this logical variable has a value of <code>.false.</code>, then the surface in between the point combinations <img src="https://latex.codecogs.com/svg.latex?(x_i, y_j)"/> will not appear transparent but be fully colored. If no value is present for this variable, the subroutine will use a value of <code>.true.</code>.
 </li>
 <li><code><span class="opt">real*8 :: view(2)</span></code><br />
-This one-dimensional array of length two defines the viewing angle for the 3d plot. Both elements should range in the interval <img src="https://render.githubusercontent.com/render/math?math=[0, 360]"> and define the rotation angles of the graph along the x-axis and the z-axis in degrees, respectively. If no value is present for this variable, GNUplot will try to search for a useful viewing angle. If you set both elements of <code>view</code> to zero, then the plot will appear with the screen horizontal axis being the x-axis and the vertical axis the y-axis. The z-axis is hence perpendicular to the screen.
+This one-dimensional array of length two defines the viewing angle for the 3d plot. Both elements should range in the interval <img src="https://latex.codecogs.com/svg.latex?[0, 360]"/> and define the rotation angles of the graph along the x-axis and the z-axis in degrees, respectively. If no value is present for this variable, GNUplot will try to search for a useful viewing angle. If you set both elements of <code>view</code> to zero, then the plot will appear with the screen horizontal axis being the x-axis and the vertical axis the y-axis. The z-axis is hence perpendicular to the screen.
 </li>
 <li><code><span class="opt">character(LEN=*) :: title</span></code><br />
 This character variable will be displayed as title above the plot.

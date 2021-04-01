@@ -2,7 +2,7 @@
 <span class="fsub">subroutine</span> simulate_beta(<span class="out">x</span>, <span class="opt">p</span>, <span class="opt">q</span>, <span class="opt">fixed</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Simulates independent draws from a random variable following a beta distribution with parameters <img src="https://render.githubusercontent.com/render/math?math=p"> and <img src="https://render.githubusercontent.com/render/math?math=q">.</p>
+<p>Simulates independent draws from a random variable following a beta distribution with parameters <img src="https://latex.codecogs.com/svg.latex?p"/> and <img src="https://latex.codecogs.com/svg.latex?q"/>.</p>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: x(:)</span></code><br />

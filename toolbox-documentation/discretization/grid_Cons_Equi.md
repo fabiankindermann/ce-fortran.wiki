@@ -2,14 +2,14 @@
 <span class="fsub">subroutine</span> grid_Cons_Equi(<span class="out">a</span>, <span class="inp">left</span>, <span class="inp">right</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Creates <img src="https://render.githubusercontent.com/render/math?math=n+1"> equally spaced nodes or gridpoints <img src="https://render.githubusercontent.com/render/math?math=\{x_0, x_1, \ldots, x_n\}"> on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]"> according to the formula<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=x_i = a + \frac{b-a}{n} \cdot i \quad \text{for} \quad i = 0, 1, \ldots, n."></p>
+<p>Creates <img src="https://latex.codecogs.com/svg.latex?n+1"/> equally spaced nodes or gridpoints <img src="https://latex.codecogs.com/svg.latex?\{x_0, x_1, \ldots, x_n\}"/> on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/> according to the formula<br />
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?x_i = a + \frac{b-a}{n} \cdot i \quad \text{for} \quad i = 0, 1, \ldots, n."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: left</span></code><br />
-The left interval endpoint, corresponds to <img src="https://render.githubusercontent.com/render/math?math=a">.</li>
+The left interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?a"/>.</li>
 <li><code><span class="inp">real*8 :: right</span></code><br />
-The right interval endpoint, corresponds to <img src="https://render.githubusercontent.com/render/math?math=b">.</li>
+The right interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?b"/>.</li>
 </ul>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">

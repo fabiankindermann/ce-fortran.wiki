@@ -2,7 +2,7 @@
 <span class="fsub">function</span> linint_Gen(<span class="inp">x</span>, <span class="inp">xi</span>, <span class="inp">yi</span>, <span class="opt">istart_in</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Interpolates the (arbitrary) data pairs <img src="https://render.githubusercontent.com/render/math?math=\{(x_i, y_i)\}_{i=0}^n"> with a piecewise linear function. The interpolant is evaluated at the supplied value <img src="https://render.githubusercontent.com/render/math?math=x">.</p>
+<p>Interpolates the (arbitrary) data pairs <img src="https://latex.codecogs.com/svg.latex?\{(x_i, y_i)\}_{i=0}^n"/> with a piecewise linear function. The interpolant is evaluated at the supplied value <img src="https://latex.codecogs.com/svg.latex?x"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
@@ -15,7 +15,7 @@ A one-dimensional array containing the interpolation data at the nodes <code>xi<
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">integer :: istart_in</span></code><br />
-If you have a good guess of a gridpoint <img src="https://render.githubusercontent.com/render/math?math=x_i"> that is very closely located to the interpolation point <code>x</code>, you can supply its index <img src="https://render.githubusercontent.com/render/math?math=i"> through this optional input variable. By doing so, you can speed up the process of interpolation significantly.
+If you have a good guess of a gridpoint <img src="https://latex.codecogs.com/svg.latex?x_i"/> that is very closely located to the interpolation point <code>x</code>, you can supply its index <img src="https://latex.codecogs.com/svg.latex?i"/> through this optional input variable. By doing so, you can speed up the process of interpolation significantly.
 </ul>
 <h2><span >Return Value:</span> </h2>
 <ul style="list-style: none;">

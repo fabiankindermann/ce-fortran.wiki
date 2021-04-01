@@ -3,22 +3,22 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Inverts the formula<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=x = a + \frac{b-a}{(1+g)^n-1} \cdot \big[(1+g)^i - 1\big]"></p>
-for <img src="https://render.githubusercontent.com/render/math?math=n+1"> gridpoints with growing distance on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]">, such that<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=i = \frac{\log\left(1 + \frac{x-a}{b-a}\cdot [(1+g)^n-1]\right)}{\log\left(1+g\right)}."></p>
-If <img src="https://render.githubusercontent.com/render/math?math=x"> is equal to a particular gridpoint <img src="https://render.githubusercontent.com/render/math?math=x_i"> created by the subroutine <a href="https://www.ce-fortran.com/grid_cons_grow/">grid_Cons_Grow</a>, then the return value of this function is the integer index <img src="https://render.githubusercontent.com/render/math?math=i">. If <img src="https://render.githubusercontent.com/render/math?math=x"> lies in between two gridpoints values, the function will return a value in between the two integer indices of the gridpoints according to the above formula.</p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?x = a + \frac{b-a}{(1+g)^n-1} \cdot \big[(1+g)^i - 1\big]"/></p>
+for <img src="https://latex.codecogs.com/svg.latex?n+1"/> gridpoints with growing distance on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/>, such that<br />
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?i = \frac{\log\left(1 + \frac{x-a}{b-a}\cdot [(1+g)^n-1]\right)}{\log\left(1+g\right)}."/></p>
+If <img src="https://latex.codecogs.com/svg.latex?x"/> is equal to a particular gridpoint <img src="https://latex.codecogs.com/svg.latex?x_i"/> created by the subroutine <a href="https://www.ce-fortran.com/grid_cons_grow/">grid_Cons_Grow</a>, then the return value of this function is the integer index <img src="https://latex.codecogs.com/svg.latex?i"/>. If <img src="https://latex.codecogs.com/svg.latex?x"/> lies in between two gridpoints values, the function will return a value in between the two integer indices of the gridpoints according to the above formula.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
-The gridpoint of which to calculate the index, corresponds to <img src="https://render.githubusercontent.com/render/math?math=x">. This can be either a scalar or a one-dimensional array containing many different gridpoints.</li>
+The gridpoint of which to calculate the index, corresponds to <img src="https://latex.codecogs.com/svg.latex?x"/>. This can be either a scalar or a one-dimensional array containing many different gridpoints.</li>
 <li><code><span class="inp">real*8 :: left</span></code><br />
-The left interval endpoint, corresponds to <img src="https://render.githubusercontent.com/render/math?math=a">.</li>
+The left interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?a"/>.</li>
 <li><code><span class="inp">real*8 :: right</span></code><br />
-The right interval endpoint, corresponds to <img src="https://render.githubusercontent.com/render/math?math=b">.</li>
+The right interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?b"/>.</li>
 <li><code><span class="inp">real*8 :: growth</span></code><br />
-The growth rate of gridpoints, corresponds to <img src="https://render.githubusercontent.com/render/math?math=g">.</li>
+The growth rate of gridpoints, corresponds to <img src="https://latex.codecogs.com/svg.latex?g"/>.</li>
 <li><code><span class="inp">integer :: n</span></code><br />
-The number of gridpoints to use, corresponds to <img src="https://render.githubusercontent.com/render/math?math=n">.</li>
+The number of gridpoints to use, corresponds to <img src="https://latex.codecogs.com/svg.latex?n"/>.</li>
 </ul>
 <h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">

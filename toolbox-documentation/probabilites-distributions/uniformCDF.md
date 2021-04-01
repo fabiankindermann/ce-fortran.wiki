@@ -3,8 +3,8 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=F(x) = \begin{cases}0 &#038; \text{for } x < a\\\frac{x-a}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\1 &#038; \text{for } x > b\end{cases}"></p>
-of the uniform distribution on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]"> at point <img src="https://render.githubusercontent.com/render/math?math=x">.</p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \begin{cases}0 &#038; \text{for } x < a\\\frac{x-a}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\1 &#038; \text{for } x > b\end{cases}"/></p>
+of the uniform distribution on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/> at point <img src="https://latex.codecogs.com/svg.latex?x"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
@@ -15,7 +15,7 @@ The point where to evaluate the cumulative distribution function of the uniform 
 <li><code><span class="opt">real*8 :: a</span></code><br />
 The left endpoint of the interval on which the distribution exists. If not present, the function uses <code>a = 0</code>.</li>
 <li><code><span class="opt">real*8 :: b</span></code><br />
-The right endpoint of the interval on which the distribution exists. If not present, the function uses <code>b = 1</code>. Note that <img src="https://render.githubusercontent.com/render/math?math=b \geq a"> needs to hold, otherwise the function throws an error message.</li>
+The right endpoint of the interval on which the distribution exists. If not present, the function uses <code>b = 1</code>. Note that <img src="https://latex.codecogs.com/svg.latex?b \geq a"/> needs to hold, otherwise the function throws an error message.</li>
 </ul>
 <h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">

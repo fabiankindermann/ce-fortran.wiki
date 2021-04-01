@@ -2,9 +2,9 @@
 <span class="fsub">function</span> poly_interpol(<span class="inp">x</span>, <span class="inp">xi</span>, <span class="inp">yi</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Interpolates the (arbitrary) data pairs <img src="https://render.githubusercontent.com/render/math?math=\{(x_i, y_i)\}_{i=0}^n"> by a polynomial of degree <img src="https://render.githubusercontent.com/render/math?math=n">, so that<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=y_i = \sum_{k=0}^n \beta_k\cdot x_i^k \quad \text{for all} \quad i = 0, \ldots, n"></p>
-with suitable coefficients <img src="https://render.githubusercontent.com/render/math?math=\beta_k">. The function evaluates the interpolating polynomial at the supplied value(s) <img src="https://render.githubusercontent.com/render/math?math=x">.</p>
+<p>Interpolates the (arbitrary) data pairs <img src="https://latex.codecogs.com/svg.latex?\{(x_i, y_i)\}_{i=0}^n"/> by a polynomial of degree <img src="https://latex.codecogs.com/svg.latex?n"/>, so that<br />
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?y_i = \sum_{k=0}^n \beta_k\cdot x_i^k \quad \text{for all} \quad i = 0, \ldots, n"/></p>
+with suitable coefficients <img src="https://latex.codecogs.com/svg.latex?\beta_k"/>. The function evaluates the interpolating polynomial at the supplied value(s) <img src="https://latex.codecogs.com/svg.latex?x"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />

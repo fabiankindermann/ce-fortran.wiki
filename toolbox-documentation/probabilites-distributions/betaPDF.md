@@ -3,9 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=f(x) = \frac{1}{B(p, q)} \cdot x^{p-1}\cdot (1-x)^{q-1} \quad \text{with} \quad x \in [0; 1]"></p>
-of the beta distribution with shape parameters <img src="https://render.githubusercontent.com/render/math?math=p"> and <img src="https://render.githubusercontent.com/render/math?math=q">. <img src="https://render.githubusercontent.com/render/math?math=B(p, q)"> denotes the beta function<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=B(p, q) = \int_0^1 t^{p-1}\cdot (1-t)^{q-1}\ dt."></p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?f(x) = \frac{1}{B(p, q)} \cdot x^{p-1}\cdot (1-x)^{q-1} \quad \text{with} \quad x \in [0; 1]"/></p>
+of the beta distribution with shape parameters <img src="https://latex.codecogs.com/svg.latex?p"/> and <img src="https://latex.codecogs.com/svg.latex?q"/>. <img src="https://latex.codecogs.com/svg.latex?B(p, q)"/> denotes the beta function<br />
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?B(p, q) = \int_0^1 t^{p-1}\cdot (1-t)^{q-1}\ dt."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />

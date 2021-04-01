@@ -3,10 +3,10 @@
 <span class="fsub">subroutine</span> log_normal_discrete(<span class="out">x</span>, <span class="out">prob</span>, <span class="opt">mu</span>, <span class="opt">sigma</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>This subroutine calculates the nodes and weights for an approximation of a one-dimensional log-normal distribution with mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> and variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2">. We can use these nodes and weights, for example, to calculate moments as<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=E\big[f(x)\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\tilde \sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{\log(x)-\tilde \mu}{\tilde \sigma}\right)^2\right] \cdot f(x)\ dx\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)"></p>
+<p>This subroutine calculates the nodes and weights for an approximation of a one-dimensional log-normal distribution with mean <img src="https://latex.codecogs.com/svg.latex?\mu"/> and variance <img src="https://latex.codecogs.com/svg.latex?\sigma^2"/>. We can use these nodes and weights, for example, to calculate moments as<br />
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?E\big[f(x)\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\tilde \sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{\log(x)-\tilde \mu}{\tilde \sigma}\right)^2\right] \cdot f(x)\ dx\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)"/></p>
 with<br />
-<p style="text-align:center"><img src="https://render.githubusercontent.com/render/math?math=\tilde \sigma^2 = \log\left(1 + \frac{\sigma^2}{\mu^2}\right) \quad \text{and} \quad \tilde \mu = \log(\mu) - \frac{\tilde \sigma^2}{2}."></p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\tilde \sigma^2 = \log\left(1 + \frac{\sigma^2}{\mu^2}\right) \quad \text{and} \quad \tilde \mu = \log(\mu) - \frac{\tilde \sigma^2}{2}."/></p>
 It therefore uses the Gauss-Hermite quadrature method. </p>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
@@ -18,9 +18,9 @@ A one-dimensional array into which the subroutine stores the weights or probabil
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: mu</span></code><br />
-The mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> of the log-normally distributed random variable. If not present, the mean is set to a value of <img src="https://render.githubusercontent.com/render/math?math=e^{0.5}">. Note that this input variable needs to be positive.</li>
+The mean <img src="https://latex.codecogs.com/svg.latex?\mu"/> of the log-normally distributed random variable. If not present, the mean is set to a value of <img src="https://latex.codecogs.com/svg.latex?e^{0.5}"/>. Note that this input variable needs to be positive.</li>
 <li><code><span class="opt">real*8 :: sigma</span></code><br />
-The variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2"> of the log-normally distributed random variable. If not present, the variance is set to a value of <img src="https://render.githubusercontent.com/render/math?math=e\cdot (e-1)">. This input value must be greater than or equal to zero, otherwise the subroutine throws an error message.</li>
+The variance <img src="https://latex.codecogs.com/svg.latex?\sigma^2"/> of the log-normally distributed random variable. If not present, the variance is set to a value of <img src="https://latex.codecogs.com/svg.latex?e\cdot (e-1)"/>. This input value must be greater than or equal to zero, otherwise the subroutine throws an error message.</li>
 </ul>
 <h2>References</h2>
 <ul>
