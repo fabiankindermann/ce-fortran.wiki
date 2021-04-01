@@ -5,14 +5,14 @@
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the binomial coefficient<br />
 $$<br />
-begin{pmatrix}n\ kend{pmatrix} = frac{n!}{k^!cdot(n-k)!}.<br />
+\begin{pmatrix}n\\ k\end{pmatrix} = \frac{n!}{k^!\cdot(n-k)!}.<br />
 $$</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: n</span></code><br />
 Total number of elements. Note that this input parameter can not be negative.</li>
 <li><code><span class="inp">integer :: k</span></code><br />
-Size of the subset of elements to draw without replacement. Note that needs to be an element of ({0, 1, ldots, n}).</li>
+Size of the subset of elements to draw without replacement. Note that needs to be an element of <img src="https://render.githubusercontent.com/render/math?math=\{0, 1, \ldots, n\}">.</li>
 </ul>
 <h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">

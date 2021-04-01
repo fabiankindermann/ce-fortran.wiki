@@ -2,13 +2,13 @@
 <span class="fsub">subroutine</span> simulate_binomial(<span class="out">x</span>, <span class="inp">n</span>, <span class="inp">p</span>, <span class="opt">fixed</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Simulates independent draws from a random variable following a binomial distribution with (n) draws and a probability (p) to draw a value of (1).</p>
+<p>Simulates independent draws from a random variable following a binomial distribution with <img src="https://render.githubusercontent.com/render/math?math=n"> draws and a probability <img src="https://render.githubusercontent.com/render/math?math=p"> to draw a value of <img src="https://render.githubusercontent.com/render/math?math=1">.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: n</span></code><br />
 The number of independent draws of the binomial distribution. Note that this input parameter can not be negative.</li>
 <li><code><span class="inp">real*8 :: p</span></code><br />
-The probability that a value of (1) is drawn. Note that this input parameter needs to be in the interval ([0; 1]).</li>
+The probability that a value of <img src="https://render.githubusercontent.com/render/math?math=1"> is drawn. Note that this input parameter needs to be in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; 1]">.</li>
 </ul>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">

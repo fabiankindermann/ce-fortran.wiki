@@ -2,7 +2,7 @@
 <span class="fsub">subroutine</span> simulate_normal(<span class="out">x</span>, <span class="opt">mu</span>, <span class="opt">sigma</span>, <span class="opt">fixed</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Simulates independent draws from a random variable following a normal distribution with mean (mu) and variance (sigma^2).</p>
+<p>Simulates independent draws from a random variable following a normal distribution with mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> and variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2">.</p>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: x(:)</span></code><br />
@@ -13,7 +13,7 @@ The subroutine stores the realizations of the draws from the random variable in 
 <li><code><span class="opt">real*8 :: mu</span></code><br />
 The mean of the distribution. If not present, the subroutine uses <code>mu = 0</code>.</li>
 <li><code><span class="opt">real*8 :: sigma</span></code><br />
-The variance (sigma^2) of the distribution. If not present, the subroutine uses <code>sigma = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
+The variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2"> of the distribution. If not present, the subroutine uses <code>sigma = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
 <li><code><span class="opt">logical :: fixed</span></code><br />
 If a logical variable <code>fixed</code> is passed to the subroutine that takes the value <code>.true.</code>, the subroutine uses a fixed random seed. As a result, the sequence of random numbers drawn by the subroutine will always be the same every time your program is restarted. If <code>fixed</code> is not present or takes a value of <code>.false.</code>, then the random seed is initialized at some arbitrary value that depends on the time and date at which you started your program. Hence, the series of random numbers drawn by this subroutine will be different every time your program is restarted.</li>
 </ul>

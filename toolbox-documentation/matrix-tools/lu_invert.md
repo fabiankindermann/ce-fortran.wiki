@@ -3,7 +3,7 @@
 <span class="fsub">function</span> lu_invert(a)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Determines the inverse (A^{-1} in mathbb{R}^{n times n}) of a matrix (A in mathbb{R}^{n times n}), such that (A cdot A^{-1} = A^{-1} cdot A = I). Note that (A) needs to be a square matrix of full rank for this subroutine to work.</p>
+<p>Determines the inverse <img src="https://render.githubusercontent.com/render/math?math=A^{-1} \in \mathbb{R}^{n \times n}"> of a matrix <img src="https://render.githubusercontent.com/render/math?math=A \in \mathbb{R}^{n \times n}">, such that <img src="https://render.githubusercontent.com/render/math?math=A \cdot A^{-1} = A^{-1} \cdot A = I">. Note that <img src="https://render.githubusercontent.com/render/math?math=A"> needs to be a square matrix of full rank for this subroutine to work.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: a(:, :)</span></code><br />
@@ -12,7 +12,7 @@ A two-dimensional array representing the matrix that should be inverted.</li>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: a(:, :)</span></code><br />
-Having successfully inverted the input matrix, the resulting matrix (A^{-1}) will again be stored in the array <code>a</code>, such that no additional output argument is needed. The array <code>a</code> is hence of the type <code>inout</code>./li>
+Having successfully inverted the input matrix, the resulting matrix <img src="https://render.githubusercontent.com/render/math?math=A^{-1}"> will again be stored in the array <code>a</code>, such that no additional output argument is needed. The array <code>a</code> is hence of the type <code>inout</code>./li>
 </ul>
 <h2>References</h2>
 <ul>

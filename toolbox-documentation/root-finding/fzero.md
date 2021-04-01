@@ -3,11 +3,11 @@
 <span class="fsub">subroutine</span> fzero(x, <span class="inp">funcv</span>, <span class="opt">check_return</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>This subroutine solves a non-linear equation or equation system, meaning that it searches for a value (x in mathbb{R}^n) such that (f(x) = 0), with (f: mathbb{R}^n rightarrow mathbb{R}^n). (n) can be either 1 or greater than one, in which case (x) is either a scalar or a vector.</p>
+<p>This subroutine solves a non-linear equation or equation system, meaning that it searches for a value <img src="https://render.githubusercontent.com/render/math?math=x \in \mathbb{R}^n"> such that <img src="https://render.githubusercontent.com/render/math?math=f(x) = 0">, with <img src="https://render.githubusercontent.com/render/math?math=f: \mathbb{R}^n \rightarrow \mathbb{R}^n">. <img src="https://render.githubusercontent.com/render/math?math=n"> can be either 1 or greater than one, in which case <img src="https://render.githubusercontent.com/render/math?math=x"> is either a scalar or a vector.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
-<code>x</code> can be either a scalar or a one-dimensional array, indicating whether <code>fzero</code> should solve a single equation or an equation system. The subroutine will use the values provided in <code>x</code> as starting guess for solving the equation system. Hence, the closer <code>x</code> is to the actual root of the function (f), the faster and the more reliable will be the rootfinding process.</li>
+<code>x</code> can be either a scalar or a one-dimensional array, indicating whether <code>fzero</code> should solve a single equation or an equation system. The subroutine will use the values provided in <code>x</code> as starting guess for solving the equation system. Hence, the closer <code>x</code> is to the actual root of the function <img src="https://render.githubusercontent.com/render/math?math=f">, the faster and the more reliable will be the rootfinding process.</li>
 <li><code><span class="inp">function :: funcv</span></code><br />
 The input <code>funcv</code> is the name of a function that provides the non-linear equation or equation system that should be solved by <code>fzero</code>. Note that this function needs to be stored somewhere in a module and can not be an element of the <code>contains</code> statement the main program. If <code>x</code> is a scalar, this function must follow exactly the calling conventions:</p>
 <pre>
@@ -32,7 +32,7 @@ end function funcv
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: x(:)</span></code><br />
-Having successfully solved the non-linear equation or equation system, the resulting solution (x) will again be stored in the scalar or array <code>x</code>, such that no additional output argument is needed. <code>x</code> is hence of the type <code>inout</code>.
+Having successfully solved the non-linear equation or equation system, the resulting solution <img src="https://render.githubusercontent.com/render/math?math=x"> will again be stored in the scalar or array <code>x</code>, such that no additional output argument is needed. <code>x</code> is hence of the type <code>inout</code>.
 </ul>
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">

@@ -4,11 +4,11 @@
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
 $$<br />
-f(x) = frac{1}{sqrt{2pitildesigma^2}x} cdot expleft[-frac{1}{2}cdot left(frac{log(x)-tilde mu}{tildesigma}right)^2right]<br />
+f(x) = \frac{1}{\sqrt{2\pi\tilde\sigma^2}x} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{\log(x)-\tilde \mu}{\tilde\sigma}\right)^2\right]<br />
 $$<br />
-of the log-normal distribution with mean (mu) and variance (sigma^2) using<br />
+of the log-normal distribution with mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> and variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2"> using<br />
 $$<br />
-tilde sigma^2 = logleft(1 + frac{sigma^2}{mu^2}right) quad text{and} quad tilde mu = log(mu) &#8211; frac{tilde sigma^2}{2}.<br />
+\tilde \sigma^2 = \log\left(1 + \frac{\sigma^2}{\mu^2}\right) \quad \text{and} \quad \tilde \mu = \log(\mu) &#8211; \frac{\tilde \sigma^2}{2}.<br />
 $$</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -18,9 +18,9 @@ The point where to evaluate the probability density function of the log-normal d
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: mu</span></code><br />
-The mean of the distribution. If not present, the function uses (mu = e^{0.5}). Note that this input variable needs to be strictly greater than zero.</li>
+The mean of the distribution. If not present, the function uses <img src="https://render.githubusercontent.com/render/math?math=\mu = e^{0.5}">. Note that this input variable needs to be strictly greater than zero.</li>
 <li><code><span class="opt">real*8 :: sigma</span></code><br />
-The variance (sigma^2) of the distribution. If not present, the function uses (sigma^2 = ecdot (e-1)). Note that this input variable needs to be strictly greater than zero.</li>
+The variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2"> of the distribution. If not present, the function uses <img src="https://render.githubusercontent.com/render/math?math=\sigma^2 = e\cdot (e-1)">. Note that this input variable needs to be strictly greater than zero.</li>
 </ul>
 <h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">

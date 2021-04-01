@@ -31,17 +31,17 @@ This character variable will be displayed as title above the plot.
 <li><code><span class="opt">character(LEN=2) :: legend</span></code><br />
 This character of length two allows to specify where the legend of the plot should be located. There is a total of 12 options. The first character of the input variable defines whether the legend should be placed on the left, center or right part of the plot. The second character defines whether the legend should be placed on the inside north area of the graph (<code>n</code>), on the inside south area (<code>s</code>), outside of the graph (<code>o</code>) or below the graph (<code>b</code>). If no input is present, then the subroutine places the legend below the graph in the center location. The following graphical representation summarizes your choice options.</p>
 <pre>
-co              
+co 
 ------------------------------
-|ln           cn           rn|
-|                            |
-|                            |
-lo |                            | ro
-|                            |
-|                            |
-|ls           cs           rs|
+|ln cn rn|
+| |
+| |
+lo | | ro
+| |
+| |
+|ls cs rs|
 ------------------------------
-lb           cb           rb
+lb cb rb
 </pre>
 </li>
 <li><code><span class="opt">character(LEN=*) :: filename</span></code><br />

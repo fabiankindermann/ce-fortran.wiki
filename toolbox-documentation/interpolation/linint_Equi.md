@@ -2,29 +2,29 @@
 <span class="fsub">subroutine</span> linint_Equi(<span class="inp">x</span>, <span class="inp">left</span>, <span class="inp">right</span>, <span class="inp">n</span>, <span class="out">il</span>, <span class="out">ir</span>, <span class="out">phi</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>This subroutine calculates nodes and weights for the linear interpolation of data ({y_i}_{i=0}^n) that is located on an equidistant grid of nodes ({x_i}_{i=0}^n), see <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a>. It therefore calculates the indices of a left and right gridpoints (i_l) and (i_r) as well as an interpolation weight (varphi), so that we can calculate the linear interpolant as<br />
+<p>This subroutine calculates nodes and weights for the linear interpolation of data <img src="https://render.githubusercontent.com/render/math?math=\{y_i\}_{i=0}^n"> that is located on an equidistant grid of nodes <img src="https://render.githubusercontent.com/render/math?math=\{x_i\}_{i=0}^n">, see <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a>. It therefore calculates the indices of a left and right gridpoints <img src="https://render.githubusercontent.com/render/math?math=i_l"> and <img src="https://render.githubusercontent.com/render/math?math=i_r"> as well as an interpolation weight <img src="https://render.githubusercontent.com/render/math?math=\varphi">, so that we can calculate the linear interpolant as<br />
 $$<br />
-y = varphicdot y_{i_l} + (1-varphi) cdot y_{i_r}.<br />
+y = \varphi\cdot y_{i_l} + (1-\varphi) \cdot y_{i_r}.<br />
 $$</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
 The point(s) where to evaluate the interpolating polynomial. This can be either a scalar or a one-dimensional array of arbitrary size. In the latter case, the polynomial is evaluated at each point supplied in the array <code>x</code>.</p>
 <li><code><span class="inp">real*8 :: left</span></code><br />
-The left interval endpoint of the equidistant grid ({x_i}_{i=0}^n).</li>
+The left interval endpoint of the equidistant grid <img src="https://render.githubusercontent.com/render/math?math=\{x_i\}_{i=0}^n">.</li>
 <li><code><span class="inp">real*8 :: right</span></code><br />
-The right interval endpoint of the equidistant grid ({x_i}_{i=0}^n).</li>
+The right interval endpoint of the equidistant grid <img src="https://render.githubusercontent.com/render/math?math=\{x_i\}_{i=0}^n">.</li>
 <li><code><span class="inp">integer :: n</span></code><br />
 The number of gridpoints the equidistant grid is made up of.</li>
 </ul>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">integer :: il</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">integer :: il(:)</span></code><br />
-The left interpolation node(s) (i_l). If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
+The left interpolation node(s) <img src="https://render.githubusercontent.com/render/math?math=i_l">. If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
 <li><code><span class="out">integer :: ir</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">integer :: ir(:)</span></code><br />
-The right interpolation node(s) (i_r). If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
+The right interpolation node(s) <img src="https://render.githubusercontent.com/render/math?math=i_r">. If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
 <li><code><span class="out">real*8 :: phi</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: phi(:)</span></code><br />
-The interpolation weight(s) (phi). If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
+The interpolation weight(s) <img src="https://render.githubusercontent.com/render/math?math=\phi">. If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
 </ul>
 <h2>References</h2>
 <ul>

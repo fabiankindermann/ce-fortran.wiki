@@ -3,7 +3,7 @@
 <span class="fsub">subroutine</span> settol_root(<span class="inp">tol</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Allows to alter the tolerance level (epsilon) of the root-finder <code>fzero</code>. By default, the tolerance level is (10^{-8}). The tolerance level is used by <code>fzero</code> to indicate whether a root of the non-linear equation system (f(x) = 0) has been found. The subroutine thereby considers the value (x) an (approximate) root of the system, if $$max_{i in {1, ldots, n}}  |f_i(x)| < epsilon.$$
+<p>Allows to alter the tolerance level <img src="https://render.githubusercontent.com/render/math?math=\epsilon"> of the root-finder <code>fzero</code>. By default, the tolerance level is <img src="https://render.githubusercontent.com/render/math?math=10^{-8}">. The tolerance level is used by <code>fzero</code> to indicate whether a root of the non-linear equation system <img src="https://render.githubusercontent.com/render/math?math=f(x) = 0"> has been found. The subroutine thereby considers the value <img src="https://render.githubusercontent.com/render/math?math=x"> an (approximate) root of the system, if $$\max_{i \in \{1, \ldots, n\}} |f_i(x)| < \epsilon.$$
 
 
 

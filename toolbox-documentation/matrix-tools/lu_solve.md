@@ -3,7 +3,7 @@
 <span class="fsub">subroutine</span> lu_solve(<span class="inp">a</span>, b)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Solves a linear equation system of the form (A cdot x = b), with a matrix (A in mathbb{R}^{n times n}) and vectors (b in mathbb{R}^n) and (x in mathbb{R}^n). Note that in order for the subroutine to work, the matrix (A) needs to have full rank.</p>
+<p>Solves a linear equation system of the form <img src="https://render.githubusercontent.com/render/math?math=A \cdot x = b">, with a matrix <img src="https://render.githubusercontent.com/render/math?math=A \in \mathbb{R}^{n \times n}"> and vectors <img src="https://render.githubusercontent.com/render/math?math=b \in \mathbb{R}^n"> and <img src="https://render.githubusercontent.com/render/math?math=x \in \mathbb{R}^n">. Note that in order for the subroutine to work, the matrix <img src="https://render.githubusercontent.com/render/math?math=A"> needs to have full rank.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: a(:, :)</span></code><br />
@@ -14,7 +14,7 @@ An array defining the right-hand-side vector of the equation system. Note that <
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: b(:)</span></code><br />
-Having successfully solved the linear equation system, the resulting vector (x) will again be stored in the array <code>b</code>, such that no additional output argument is needed. The array <code>b</code> is hence of the type <code>inout</code>.</li>
+Having successfully solved the linear equation system, the resulting vector <img src="https://render.githubusercontent.com/render/math?math=x"> will again be stored in the array <code>b</code>, such that no additional output argument is needed. The array <code>b</code> is hence of the type <code>inout</code>.</li>
 </ul>
 <h2>References</h2>
 <ul>

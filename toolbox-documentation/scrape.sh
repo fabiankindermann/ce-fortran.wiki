@@ -28,7 +28,7 @@ while read line; do
 
         # create subfile
         touch "${folder}/${line:2}.md"
-        while read linein; do	
+        while IFS= read -r linein; do	
 
             if [[ ${linein} == *'<p><a href="https://www.ce-fortran.com/toolbox-documentation/">&larr; back</a></p>'* ]]
             then
@@ -37,8 +37,11 @@ while read line; do
 
             if [ ${writeit} -eq 1 ]
             then
-                lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' <<< "${linein}")
-                echo "${lineout}" >> "${folder}/${line:2}.md"
+                
+                lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' <<< ${linein})
+                lineout=$(sed -e 's/\\(/<img src=\"https:\/\/render.githubusercontent.com\/render\/math?math=/g' <<< ${lineout})
+                lineout=$(sed -e 's/\\)/\">/g' <<< ${lineout})
+                printf "%s\n" "$lineout" >> "${folder}/${line:2}.md"
             fi
 
             if [[ ${linein} == *'<div class="entry-content">'* ]]

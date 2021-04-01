@@ -4,12 +4,12 @@
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
 $$<br />
-f(x) = begin{cases}<br />
-frac{1}{b-a} enspace &#038; text{for } a leq x leq b\<br />
-0 &#038; text{otherwise}<br />
-end{cases}<br />
+f(x) = \begin{cases}<br />
+\frac{1}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\<br />
+0 &#038; \text{otherwise}<br />
+\end{cases}<br />
 $$<br />
-of the uniform distribution on the interval ([a, b]) at point (x).</p>
+of the uniform distribution on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]"> at point <img src="https://render.githubusercontent.com/render/math?math=x">.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
@@ -20,7 +20,7 @@ The point where to evaluate the probability density function of the uniform dist
 <li><code><span class="opt">real*8 :: a</span></code><br />
 The left endpoint of the interval on which the distribution exists. If not present, the function uses <code>a = 0</code>.</li>
 <li><code><span class="opt">real*8 :: b</span></code><br />
-The right endpoint of the interval on which the distribution exists. If not present, the function uses <code>b = 1</code>. Note that (b geq a) needs to hold, otherwise the function throws an error message.</li>
+The right endpoint of the interval on which the distribution exists. If not present, the function uses <code>b = 1</code>. Note that <img src="https://render.githubusercontent.com/render/math?math=b \geq a"> needs to hold, otherwise the function throws an error message.</li>
 </ul>
 <h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">

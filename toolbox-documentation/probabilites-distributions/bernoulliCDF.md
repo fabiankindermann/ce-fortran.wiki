@@ -4,19 +4,19 @@
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
 $$<br />
-F(k) = begin{cases}<br />
-0 &#038; text{for } k lt 0\<br />
-1-p   enspace&#038; text{for } k = 0\<br />
-1 &#038; text{for } k geq 1<br />
-end{cases}<br />
+F(k) = \begin{cases}<br />
+0 &#038; \text{for } k \lt 0\\<br />
+1-p \enspace&#038; \text{for } k = 0\\<br />
+1 &#038; \text{for } k \geq 1<br />
+\end{cases}<br />
 $$<br />
-of the Bernoulli distribution with probability (p) to draw a value of (1).</p>
+of the Bernoulli distribution with probability <img src="https://render.githubusercontent.com/render/math?math=p"> to draw a value of <img src="https://render.githubusercontent.com/render/math?math=1">.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: k</span></code><br />
 The point where to evaluate the cumulative distribution function of the Bernoulli distribution.</li>
 <li><code><span class="inp">real*8 :: p</span></code><br />
-The probability that a value of (1) is drawn. Note that this input parameter needs to be in the interval ([0; 1]).</li>
+The probability that a value of <img src="https://render.githubusercontent.com/render/math?math=1"> is drawn. Note that this input parameter needs to be in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; 1]">.</li>
 </ul>
 <h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">

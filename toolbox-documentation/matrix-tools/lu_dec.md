@@ -3,7 +3,7 @@
 <span class="fsub">subroutine</span> lu_dec(<span class="inp">a</span>, <span class="out">l</span>, <span class="out">u</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>This subroutine decomposes a matrix (A in mathbb{R}^{n times n}) into a lower triangular matrix (L in mathbb{R}^{n times n}) and an upper triangular matrix (U in mathbb{R}^{n times n}), such that (A = L cdot U). Note that the matrices (A), (L) and (U) need to be square matrices and all have the same size.</p>
+<p>This subroutine decomposes a matrix <img src="https://render.githubusercontent.com/render/math?math=A \in \mathbb{R}^{n \times n}"> into a lower triangular matrix <img src="https://render.githubusercontent.com/render/math?math=L \in \mathbb{R}^{n \times n}"> and an upper triangular matrix <img src="https://render.githubusercontent.com/render/math?math=U \in \mathbb{R}^{n \times n}">, such that <img src="https://render.githubusercontent.com/render/math?math=A = L \cdot U">. Note that the matrices <img src="https://render.githubusercontent.com/render/math?math=A">, <img src="https://render.githubusercontent.com/render/math?math=L"> and <img src="https://render.githubusercontent.com/render/math?math=U"> need to be square matrices and all have the same size.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: a(:, :)</span></code><br />

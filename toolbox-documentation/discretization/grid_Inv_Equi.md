@@ -4,23 +4,23 @@
 <h2><span class="fsub2">Description:</span></h2>
 <p>Inverts the formula<br />
 $$<br />
-x = a + frac{b-a}{n} cdot i<br />
+x = a + \frac{b-a}{n} \cdot i<br />
 $$<br />
-for (n+1) equally spaced gridpoints on the interval ([a, b]), such that<br />
+for <img src="https://render.githubusercontent.com/render/math?math=n+1"> equally spaced gridpoints on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]">, such that<br />
 $$<br />
-i = frac{x-a}{b-a} cdot n.<br />
+i = \frac{x-a}{b-a} \cdot n.<br />
 $$<br />
-If (x) is equal to a particular gridpoint (x_i) created by the subroutine <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a>, then the return value of this function is the integer index (i). If (x) lies in between two gridpoints values, the function will return a value in between the two integer indices of the gridpoints according to the above formula.</p>
+If <img src="https://render.githubusercontent.com/render/math?math=x"> is equal to a particular gridpoint <img src="https://render.githubusercontent.com/render/math?math=x_i"> created by the subroutine <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a>, then the return value of this function is the integer index <img src="https://render.githubusercontent.com/render/math?math=i">. If <img src="https://render.githubusercontent.com/render/math?math=x"> lies in between two gridpoints values, the function will return a value in between the two integer indices of the gridpoints according to the above formula.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
-The gridpoint of which to calculate the index, corresponds to (x). This can be either a scalar or a one-dimensional array containing many different gridpoints.</li>
+The gridpoint of which to calculate the index, corresponds to <img src="https://render.githubusercontent.com/render/math?math=x">. This can be either a scalar or a one-dimensional array containing many different gridpoints.</li>
 <li><code><span class="inp">real*8 :: left</span></code><br />
-The left interval endpoint, corresponds to (a).</li>
+The left interval endpoint, corresponds to <img src="https://render.githubusercontent.com/render/math?math=a">.</li>
 <li><code><span class="inp">real*8 :: right</span></code><br />
-The right interval endpoint, corresponds to (b).</li>
+The right interval endpoint, corresponds to <img src="https://render.githubusercontent.com/render/math?math=b">.</li>
 <li><code><span class="inp">integer :: n</span></code><br />
-The number of gridpoints to use, corresponds to (n).</li>
+The number of gridpoints to use, corresponds to <img src="https://render.githubusercontent.com/render/math?math=n">.</li>
 </ul>
 <h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">

@@ -1,4 +1,4 @@
-<pre>  <span class="fsub">subroutine</span> init_random_seed(<span class="opt">fixed</span>)
+<pre> <span class="fsub">subroutine</span> init_random_seed(<span class="opt">fixed</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Initializes the random seed in order to allow for the simulation of random numbers. If the random seed is not initialized, at least on some operating systems the sequence drawn with the random number generator might be identical for any call of the generator.</p>
@@ -38,7 +38,7 @@ If a logical variable <code>fixed</code> is passed to the subroutine that takes 
 
 
 <div style="padding-top: 5pt; padding-bottom: 8pt; border-top:2px solid #888888; text-align: center; font-size:10pt">
-<a href="https://www.ce-fortran.com/impressum/">IMPRESSUM</a> &nbsp; <span style="color:#5ACF3F; font-size:11pt">|</span> &nbsp; <a href="https://www.ce-fortran.com/dataprivacy/">DATA PRIVACY POLICY / DATENSCHUTZERKLÄRUNG</a> &nbsp; <span style="color:#5ACF3F; font-size:11pt">|</span>  &nbsp; <a href="https://www.ce-fortran.com/contact/">CONTACT</a>
+<a href="https://www.ce-fortran.com/impressum/">IMPRESSUM</a> &nbsp; <span style="color:#5ACF3F; font-size:11pt">|</span> &nbsp; <a href="https://www.ce-fortran.com/dataprivacy/">DATA PRIVACY POLICY / DATENSCHUTZERKLÄRUNG</a> &nbsp; <span style="color:#5ACF3F; font-size:11pt">|</span> &nbsp; <a href="https://www.ce-fortran.com/contact/">CONTACT</a>
 </div>
 
 </div><!-- #main -->
@@ -48,7 +48,7 @@ If a logical variable <code>fixed</code> is passed to the subroutine that takes 
 <script type='text/javascript' src='https://www.ce-fortran.com/wp-content/plugins/bbpress/templates/default/js/editor.js?ver=2.5.14-6684'></script>
 <script type='text/javascript'>
 /* <![CDATA[ */
-var wpcf7 = {"apiSettings":{"root":"https://www.ce-fortran.com/wp-json/contact-form-7/v1","namespace":"contact-form-7/v1"}};
+var wpcf7 = {"apiSettings":{"root":"https:\/\/www.ce-fortran.com\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"}};
 /* ]]> */
 </script>
 <script type='text/javascript' src='https://www.ce-fortran.com/wp-content/plugins/contact-form-7/includes/js/scripts.js?ver=5.1.7'></script>

@@ -4,11 +4,11 @@
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
 $$<br />
-F(x) = frac{1}{B(p, q)} cdot int_0^x t^{p-1}cdot (1-t)^{q-1} dt quad text{with} quad x in [0; 1]<br />
+F(x) = \frac{1}{B(p, q)} \cdot \int_0^x t^{p-1}\cdot (1-t)^{q-1}\ dt \quad \text{with} \quad x \in [0; 1]<br />
 $$<br />
-of the beta distribution with shape parameters (p) and (q). (B(p, q)) denotes the beta function<br />
+of the beta distribution with shape parameters <img src="https://render.githubusercontent.com/render/math?math=p"> and <img src="https://render.githubusercontent.com/render/math?math=q">. <img src="https://render.githubusercontent.com/render/math?math=B(p, q)"> denotes the beta function<br />
 $$<br />
-B(p, q) = int_0^1 t^{p-1}cdot (1-t)^{q-1} dt.<br />
+B(p, q) = \int_0^1 t^{p-1}\cdot (1-t)^{q-1}\ dt.<br />
 $$</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -39,7 +39,7 @@ The value of the cumulative distribution function at <code>x</code>.</li>
 <ul style="list-style: circle;">
 <li>Toral, R. &#038; Colet, P. (2014). <span style="font-style: italic">Stochastic Numerical Methods: An Introduction for Students and Scientists</span>. Weinheim: Wiley.</li>
 <li>Majumder, K.L. &#038; Bhattacharjee, G.P. (1973). Algorithm AS 63: The incomplete Beta Integral, <span style="font-style: italic">Applied Statistics</span>, 22(3), 409-411.</li>
-<li>Macleod, A.J. (1989). Algorithm AS 245: A Robust and Reliable Algorithm for the  Logarithm of the Gamma Function. <span style="font-style: italic">Applied Statistics</span>, 38(2), 397-402.</li>
+<li>Macleod, A.J. (1989). Algorithm AS 245: A Robust and Reliable Algorithm for the Logarithm of the Gamma Function. <span style="font-style: italic">Applied Statistics</span>, 38(2), 397-402.</li>
 </ul>
 </li>
 <li>This routine is used in the following programs:
