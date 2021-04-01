@@ -3,8 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Applies the gridpoint formula<br />
-<img src="https://render.githubusercontent.com/render/math?math=\frac{a+b}{2} + \frac{b-a}{2} \cdot \cos\left(\frac{2(n-x) + 1}{2n+2}\cdot\pi\right) \quad \text{for} \quad x \in [0; n]">
-<br/>
+<p style=text-align:center><img src="https://render.githubusercontent.com/render/math?math=\frac{a+b}{2} + \frac{b-a}{2} \cdot \cos\left(\frac{2(n-x) + 1}{2n+2}\cdot\pi\right) \quad \text{for} \quad x \in [0; n]"></p>
 for <img src="https://render.githubusercontent.com/render/math?math=n+1"> Chebychev nodes on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]">. If <img src="https://render.githubusercontent.com/render/math?math=x"> is equal to an integer value in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; n]">, the function returns the values of the respective gridpoints that the subroutine <a href="https://www.ce-fortran.com/grid_cons_cheb/">grid_Cons_Cheb</a> would create. If <img src="https://render.githubusercontent.com/render/math?math=x"> lies in between integer values, the function will return a value in between two gridpoints according to the above formula.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

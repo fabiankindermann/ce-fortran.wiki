@@ -4,15 +4,12 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes <img src="https://render.githubusercontent.com/render/math?math=\{\hat z_i\}_{i=0}^n">, transition matrix <img src="https://render.githubusercontent.com/render/math?math=\pi = (\hat \pi_{ik})_{i,k=0}^n">, and weights <img src="https://render.githubusercontent.com/render/math?math=\{\hat w_i\}_{i=0}^n"> for an approximation of an AR(1) process with normally distributed innovations of the type<br />
-<img src="https://render.githubusercontent.com/render/math?math=z_t = (1-\rho)\mu + \rho z_{t-1} + \epsilon_{t} \quad \text{with} \quad \epsilon_t \sim N(0, \sigma_\epsilon^2).">
-<br/>
+<p style=text-align:center><img src="https://render.githubusercontent.com/render/math?math=z_t = (1-\rho)\mu + \rho z_{t-1} + \epsilon_{t} \quad \text{with} \quad \epsilon_t \sim N(0, \sigma_\epsilon^2)."></p>
 The process features an autocorrelation coefficient <img src="https://render.githubusercontent.com/render/math?math=\rho">, an unconditional mean of <img src="https://render.githubusercontent.com/render/math?math=\mu"> and a variance of the innovation of <img src="https://render.githubusercontent.com/render/math?math=\sigma_\epsilon^2">. The unconditional variance of <img src="https://render.githubusercontent.com/render/math?math=z"> is <img src="https://render.githubusercontent.com/render/math?math=\sigma^2 = \frac{\sigma_\epsilon^2}{1-\rho^2}">.</p>
 <p>We can use the nodes and weights, for example, to calculate unconditional moments as<br />
-<img src="https://render.githubusercontent.com/render/math?math=E\big[f(z_t)\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{z_t-\mu}{\sigma}\right)^2\right] \cdot f(z_t)\ dz_t\ \approx\ \sum_{i=0}^n \hat w_i \cdot f(\hat z_i).">
-<br/>
+<p style=text-align:center><img src="https://render.githubusercontent.com/render/math?math=E\big[f(z_t)\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{z_t-\mu}{\sigma}\right)^2\right] \cdot f(z_t)\ dz_t\ \approx\ \sum_{i=0}^n \hat w_i \cdot f(\hat z_i)."></p>
 The conditional moments can be calculated from<br />
-<img src="https://render.githubusercontent.com/render/math?math=E\big[f(z_t)\ |\ z_{t-1} = \hat z_k\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\sigma_\epsilon^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{z_t-[(1-\rho)\mu + \rho z_{t-1}]}{\sigma_\epsilon}\right)^2\right] \cdot f(z_t)\ dz_t\ \approx\ \sum_{i=0}^n \hat \pi_{ki} \cdot f(\hat z_i).">
-<br/>
+<p style=text-align:center><img src="https://render.githubusercontent.com/render/math?math=E\big[f(z_t)\ |\ z_{t-1} = \hat z_k\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\sigma_\epsilon^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{z_t-[(1-\rho)\mu + \rho z_{t-1}]}{\sigma_\epsilon}\right)^2\right] \cdot f(z_t)\ dz_t\ \approx\ \sum_{i=0}^n \hat \pi_{ki} \cdot f(\hat z_i)."></p>
 This subroutine uses the Rouwenhorst method to discretize the stochastic process.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

@@ -48,10 +48,10 @@ while read line; do
                     # enter or exit math mode
                     if [ $mathmode -eq 0 ]
                     then
-                        printf "%s" "<img src=\"https://render.githubusercontent.com/render/math?math=" >> "${folder}/${line:2}.md"
+                        printf "%s" "<p style="text-align:center"><img src=\"https://render.githubusercontent.com/render/math?math=" >> "${folder}/${line:2}.md"
                         mathmode=1
                     else
-                        printf "%s\n<br/>\n" "\">" >> "${folder}/${line:2}.md"
+                        printf "%s\n" "\"></p>" >> "${folder}/${line:2}.md"
                         mathmode=0
                     fi
 

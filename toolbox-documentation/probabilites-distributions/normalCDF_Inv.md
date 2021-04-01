@@ -4,8 +4,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the inverse of the cumulative distribution function<br />
-<img src="https://render.githubusercontent.com/render/math?math=F^{-1}(x) = \mu + \sigma\sqrt{2}\cdot \text{erf}^{-1}\left(2x-1\right) \enspace \text{for} \enspace x \in (0, 1)">
-<br/>
+<p style=text-align:center><img src="https://render.githubusercontent.com/render/math?math=F^{-1}(x) = \mu + \sigma\sqrt{2}\cdot \text{erf}^{-1}\left(2x-1\right) \enspace \text{for} \enspace x \in (0, 1)"></p>
 of the normal distribution with mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> and variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2">.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
