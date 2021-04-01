@@ -1,9 +1,9 @@
 <pre>
 <span class="fsub">function</span> linint_Gen(<span class="inp">x</span>, <span class="inp">xi</span>, <span class="inp">yi</span>, <span class="opt">istart_in</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Interpolates the (arbitrary) data pairs ({(x_i, y_i)}_{i=0}^n) with a piecewise linear function. The interpolant is evaluated at the supplied value (x).</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
 The point where to evaluate the interpolating piecewise linear function.</p>
@@ -12,12 +12,12 @@ A one-dimensional array containing the nodes at which the interpolation data is 
 <li><code><span class="inp">real*8 :: yi(:)</span></code><br />
 A one-dimensional array containing the interpolation data at the nodes <code>xi</code>. This input variable needs to have the same length as <code>xi</code>.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">integer :: istart_in</span></code><br />
 If you have a good guess of a gridpoint (x_i) that is very closely located to the interpolation point <code>x</code>, you can supply its index (i) through this optional input variable. By doing so, you can speed up the process of interpolation significantly.
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span>  </h4>
+<h2><span style="color: #eeeeee">Return Value:</span>  </h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: linint_Gen</code><br />
 The value of the interpolating piecewise linear function at the point supplied in <code>x</code>.</li>

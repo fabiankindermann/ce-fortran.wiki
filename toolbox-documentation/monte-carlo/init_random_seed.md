@@ -1,8 +1,8 @@
 <pre>  <span class="fsub">subroutine</span> init_random_seed(<span class="opt">fixed</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Initializes the random seed in order to allow for the simulation of random numbers. If the random seed is not initialized, at least on some operating systems the sequence drawn with the random number generator might be identical for any call of the generator.</p>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">logical :: fixed</span></code><br />
 If a logical variable <code>fixed</code> is passed to the subroutine that takes the value <code>.true.</code>, the subroutine uses a fixed random seed. As a result, the sequence of random numbers drawn by the subroutine will always be the same every time your program is restarted. If <code>fixed</code> is not present or takes a value of <code>.false.</code>, then the random seed is initialized at some arbitrary value that depends on the time and date at which you started your program. Hence, the series of random numbers drawn by this subroutine will be different every time your program is restarted.</li>

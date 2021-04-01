@@ -2,14 +2,14 @@
 <pre>
 <span class="fsub">subroutine</span> lu_dec(<span class="inp">a</span>, <span class="out">l</span>, <span class="out">u</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine decomposes a matrix (A in mathbb{R}^{n times n}) into a lower triangular matrix (L in mathbb{R}^{n times n}) and an upper triangular matrix (U in mathbb{R}^{n times n}), such that (A = L cdot U). Note that the matrices (A), (L) and (U) need to be square matrices and all have the same size.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: a(:, :)</span></code><br />
 The square matrix that should be decomposed into a lower and an upper triangular martix.</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: l(:, :)</span></code><br />
 The lower triangular decomposition matrix. Must have the same size as <code>a</code>.</li>

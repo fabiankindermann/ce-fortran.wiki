@@ -2,10 +2,10 @@
 <span class="fsub">subroutine</span> execplot(<span class="opt">xlim</span>, <span class="opt">xticks</span>, <span class="opt">xlabel</span>, <span class="opt">ylim</span>, <span class="opt">yticks</span>, <span class="opt">ylabel</span>, <span class="opt">title</span>, <span class="opt">legend</span>, <span class="opt">filename</span>, <span class="opt">filetype</span>, 
 <span class="opt">output</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Our toolbox provides a set of routines that can be used for plotting graphs directly out of your Fortran program. The plotting process for 2D-graphs thereby consists of two steps. The subroutines <a href="https://www.ce-fortran.com/plot/">plot</a> and <a href="https://www.ce-fortran.com/plot_hist/">plot_hist</a> allow to add plotdata (i.e. lines, dots and histograms) to your plots (almost as many as you want). After you&#8217;ve added all the necessary data to your plot, you can start the plotting process by means of the subroutine <a href="https://www.ce-fortran.com/execplot/">execplot</a>, which will transfer your plot data to the program <a href="http://gnuplot.info/" target=_blank>GNUplot</a> and start this program, so that your graphs will be displayed in a pop-up window. </p>
 <p>The subroutine <code>execplot</code> can be used for starting the plot program. It contains several optional input arguments by which you can control the appearance of your plot.</p>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: xlim(2)</span></code><br />
 This one-dimensional array of length two defines the plotting range on the x-axis of your plot. The first entry gives the lower bound of the range, the second the upper bound.

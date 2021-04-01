@@ -1,14 +1,14 @@
 <pre>
 <span class="fsub">subroutine</span> simulate_normal(<span class="out">x</span>, <span class="opt">mu</span>, <span class="opt">sigma</span>, <span class="opt">fixed</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Simulates independent draws from a random variable following a normal distribution with mean (mu) and variance (sigma^2).</p>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: x(:)</span></code><br />
 The subroutine stores the realizations of the draws from the random variable in the scalar or one-dimensional array <code>x</code>. If <code>x</code> is a scalar, the subroutine only draws one realization. If <code>x</code> is a one-dimensional array, the subroutine fills up all the array elements with independent draws from the random variable.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: mu</span></code><br />
 The mean of the distribution. If not present, the subroutine uses <code>mu = 0</code>.</li>

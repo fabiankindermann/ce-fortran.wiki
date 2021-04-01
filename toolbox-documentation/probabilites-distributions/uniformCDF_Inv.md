@@ -1,25 +1,25 @@
 <pre>
 <span class="fsub">function</span> uniformCDF_Inv(<span class="inp">x</span>, <span class="opt">a</span>, <span class="opt">b</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the inverse of the cumulative distribution function<br />
 $$<br />
 F^{-1}(x) = a + xcdot(b-a) enspace text{for } enspace  x in (0, 1)<br />
 $$<br />
 of the uniform distribution on the interval ([a, b]) at point (x).</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
 The point where to evaluate the inverse of the cumulative distribution function of the uniform distribution.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: a</span></code><br />
 The left endpoint of the interval on which the distribution exists. If not present, the function uses <code>a = 0</code>.</li>
 <li><code><span class="opt">real*8 :: b</span></code><br />
 The right endpoint of the interval on which the distribution exists. If not present, the function uses <code>b = 1</code>. Note that (b geq a) needs to hold, otherwise the function throws an error message.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: uniformCDF_Inv</code><br />
 The value of the inverse of the cumulative distribution function at <code>x</code>.</li>

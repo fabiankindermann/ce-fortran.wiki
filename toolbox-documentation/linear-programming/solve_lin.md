@@ -2,7 +2,7 @@
 <pre>
 <span class="fsub">subroutine</span> solve_lin(<span class="out">x</span>, <span class="inp">c</span>, <span class="inp">A</span>, <span class="inp">b</span>, <span class="inp">numle</span>, <span class="inp">numge</span>, <span class="inp">numeq</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine applies the simplex algorithm to solve a linear programming problem of the form<br />
 $$<br />
 begin{split}<br />
@@ -21,7 +21,7 @@ $$<br />
 A = begin{bmatrix} A_1\ A_2\ A_3end{bmatrix} quad text{and} quad b = begin{bmatrix} b_1\ b_2\ b_3end{bmatrix}.<br />
 $$<br />
 Note that the matrix and vector need to be stacked in exactly this order, meaning first the set of lower than or equality constraints, then the set of greater than or equality constraints and last the strict equality constraints.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: c(:)</span></code><br />
 The coefficients (c) of the linear program. Note that this one-dimensional array needs to have exactly the same length as the array <code>x</code>.</li>
@@ -36,7 +36,7 @@ This integer scalar tells the subroutine how many greater than or equality const
 <li><code><span class="inp">integer :: numeq </span></code><br />
 This integer scalar tells the subroutine how many strict equality constraints (m_3) the linear program has.</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x(:)</span></code><br />
 A one-dimensional array into which the subroutine stores the solution vector of the linear program.</li>

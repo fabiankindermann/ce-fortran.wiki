@@ -1,7 +1,7 @@
 <pre>
 <span class="fsub">function</span> spline(<span class="inp">x</span>, <span class="inp">yi</span>, <span class="inp">left</span>, <span class="inp">right</span>, <span class="opt">growth</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This function interpolates the data ({y_i}_{i=0}^n) that is located on either an equidistant grid of nodes or one with nodes of growing distance ({x_i}_{i=0}^n), see <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a> or <a href="https://www.ce-fortran.com/grid_cons_grow/">grid_Cons_Grow</a>. It therefore uses a piecewise third order polynomial or spline function. Note that this function can interpolate data from one up to seven dimensions. If interpolation data is supplied for more than one dimension, it must be located on a rectilinear grid that is created from the Tensor product of equidistant or growing nodes along each dimension. More specifically, for interpolation in (m) dimension, the interpolation data is<br />
 $$<br />
 (x_{i_1}^1, x_{i_2}^2, ldots, x_{i_m}^m, y_{i_1, i_2, ldots, i_m}) quad text{for} quad i_1 = 0, ldots, n_1 enspace , enspace i_2 = 0, ldots, n_2 enspace ldots enspace i_m = 0, ldots, n_m.<br />
@@ -10,7 +10,7 @@ Along each dimension (k = 1, ldots, m), the points ({x_i^k}_{i=0}^{n_k}) form an
 <ul>
 <li><button class="expandible" data-toggle="collapse" data-target="#item1">One-dimensional spline interpolation</button>
 <div id="item1" class="collapse expandible" style="font-size: 17px">
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
 The point(s) where to evaluate the interpolating spline. This can be either a scalar or a one-dimensional array of arbitrary size. In the latter case, the spline is evaluated at each point supplied in the array <code>x</code>.</p>
@@ -21,12 +21,12 @@ The left interval endpoint of the (equidistant or growing) grid ({x_i}_{i=0}^n).
 <li><code><span class="inp">real*8 :: right</span></code><br />
 The right interval endpoint of the (equidistant or growing) grid ({x_i}_{i=0}^n).</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: growth</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: spline(:)</code><br />
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a scalar and a one-dimensional array if <code>x</code> is an array.</li>
@@ -35,7 +35,7 @@ The value of the interpolating spline function at the point(s) supplied in <code
 </li>
 <li><button class="expandible" data-toggle="collapse" data-target="#item2">Two-dimensional spline interpolation</button>
 <div id="item2" class="collapse expandible" style="font-size: 17px">
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x(2)</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:, 2)</span></code><br />
 The point(s) where to evaluate the interpolating spline. This can be either a one-dimensional array of length 2, in which case only one point (with coordinates along each of the interpolation dimensions) is supplied. Alternatively, you can supply a two-dimensional array, where the second dimension is again of length 2. In this case, the spline is evaluated at each point supplied in the array <code>x</code>.</p>
@@ -46,12 +46,12 @@ The left interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{
 <li><code><span class="inp">real*8 :: right(2)</span></code><br />
 The right interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{n_k}) in each interpolation dimension.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: growth(2)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: spline(:)</code><br />
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
@@ -60,7 +60,7 @@ The value of the interpolating spline function at the point(s) supplied in <code
 </li>
 <li><button class="expandible" data-toggle="collapse" data-target="#item3">Three-dimensional spline interpolation</button>
 <div id="item3" class="collapse expandible" style="font-size: 17px">
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x(3)</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:, 3)</span></code><br />
 The point(s) where to evaluate the interpolating spline. This can be either a one-dimensional array of length 3, in which case only one point (with coordinates along each of the interpolation dimensions) is supplied. Alternatively, you can supply a two-dimensional array, where the second dimension is again of length 3. In this case, the spline is evaluated at each point supplied in the array <code>x</code>.</p>
@@ -71,12 +71,12 @@ The left interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{
 <li><code><span class="inp">real*8 :: right(3)</span></code><br />
 The right interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{n_k}) in each interpolation dimension.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: growth(3)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: spline(:)</code><br />
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
@@ -85,7 +85,7 @@ The value of the interpolating spline function at the point(s) supplied in <code
 </li>
 <li><button class="expandible" data-toggle="collapse" data-target="#item4">Four-dimensional spline interpolation</button>
 <div id="item4" class="collapse expandible" style="font-size: 17px">
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x(4)</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:, 4)</span></code><br />
 The point(s) where to evaluate the interpolating spline. This can be either a one-dimensional array of length 4, in which case only one point (with coordinates along each of the interpolation dimensions) is supplied. Alternatively, you can supply a two-dimensional array, where the second dimension is again of length 4. In this case, the spline is evaluated at each point supplied in the array <code>x</code>.</p>
@@ -96,12 +96,12 @@ The left interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{
 <li><code><span class="inp">real*8 :: right(4)</span></code><br />
 The right interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{n_k}) in each interpolation dimension.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: growth(4)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: spline(:)</code><br />
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
@@ -110,7 +110,7 @@ The value of the interpolating spline function at the point(s) supplied in <code
 </li>
 <li><button class="expandible" data-toggle="collapse" data-target="#item5">Five-dimensional spline interpolation</button>
 <div id="item5" class="collapse expandible" style="font-size: 17px">
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x(5)</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:, 5)</span></code><br />
 The point(s) where to evaluate the interpolating spline. This can be either a one-dimensional array of length 5, in which case only one point (with coordinates along each of the interpolation dimensions) is supplied. Alternatively, you can supply a two-dimensional array, where the second dimension is again of length 5. In this case, the spline is evaluated at each point supplied in the array <code>x</code>.</p>
@@ -121,12 +121,12 @@ The left interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{
 <li><code><span class="inp">real*8 :: right(5)</span></code><br />
 The right interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{n_k}) in each interpolation dimension.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: growth(5)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: spline(:)</code><br />
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
@@ -135,7 +135,7 @@ The value of the interpolating spline function at the point(s) supplied in <code
 </li>
 <li><button class="expandible" data-toggle="collapse" data-target="#item6">Six-dimensional spline interpolation</button>
 <div id="item6" class="collapse expandible" style="font-size: 17px">
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x(6)</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:, 6)</span></code><br />
 The point(s) where to evaluate the interpolating spline. This can be either a one-dimensional array of length 6, in which case only one point (with coordinates along each of the interpolation dimensions) is supplied. Alternatively, you can supply a two-dimensional array, where the second dimension is again of length 6. In this case, the spline is evaluated at each point supplied in the array <code>x</code>.</p>
@@ -146,12 +146,12 @@ The left interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{
 <li><code><span class="inp">real*8 :: right(6)</span></code><br />
 The right interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{n_k}) in each interpolation dimension.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: growth(6)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: spline(:)</code><br />
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
@@ -160,7 +160,7 @@ The value of the interpolating spline function at the point(s) supplied in <code
 </li>
 <li><button class="expandible" data-toggle="collapse" data-target="#item7">Seven-dimensional spline interpolation</button>
 <div id="item7" class="collapse expandible" style="font-size: 17px">
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x(7)</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:, 7)</span></code><br />
 The point(s) where to evaluate the interpolating spline. This can be either a one-dimensional array of length 7, in which case only one point (with coordinates along each of the interpolation dimensions) is supplied. Alternatively, you can supply a two-dimensional array, where the second dimension is again of length 7. In this case, the spline is evaluated at each point supplied in the array <code>x</code>.</p>
@@ -171,12 +171,12 @@ The left interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{
 <li><code><span class="inp">real*8 :: right(7)</span></code><br />
 The right interval endpoint of the (equidistant or growing) grid ({x^k_i}_{i=0}^{n_k}) in each interpolation dimension.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: growth(7)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: spline(:)</code><br />
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>

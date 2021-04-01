@@ -2,19 +2,19 @@
 <pre>
 <span class="fsub">subroutine</span> legendre(<span class="inp">x1</span>, <span class="inp">x2</span>, <span class="out">x</span>, <span class="out">w</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for a Gauss-Legendre approximation of an integral<br />
 $$<br />
 int_{a}^b f(x) dx approx sum_{i=0}^n w_i cdot f(x_i).<br />
 $$</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style:none;">
 <li><code><span class="inp">real*8 :: x_1</span></code><br />
 The left interval endpoint of the integration interval (a).</li>
 <li><code><span class="inp">real*8 :: x_2</span></code><br />
 The right interval endpoint of the integration interval (b).</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style:none;">
 <li><code><span class="out">real*8 :: x(:)</span></code><br />
 A one-dimensional array into which the subroutine stores the nodes for the Gauss-Legendre approximation.</li>

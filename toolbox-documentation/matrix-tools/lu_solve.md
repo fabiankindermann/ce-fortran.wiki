@@ -2,16 +2,16 @@
 <pre>
 <span class="fsub">subroutine</span> lu_solve(<span class="inp">a</span>, b)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Solves a linear equation system of the form (A cdot x = b), with a matrix (A in mathbb{R}^{n times n}) and vectors (b in mathbb{R}^n) and (x in mathbb{R}^n). Note that in order for the subroutine to work, the matrix (A) needs to have full rank.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: a(:, :)</span></code><br />
 A two-dimensional array defining the matrix ofthe linear equation system.</li>
 <li><code><span class="inp">real*8 :: b(:)</span></code><br />
 An array defining the right-hand-side vector of the equation system. Note that <code>b</code> needs to have the same length as the matrix <code>a</code></li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: b(:)</span></code><br />
 Having successfully solved the linear equation system, the resulting vector (x) will again be stored in the array <code>b</code>, such that no additional output argument is needed. The array <code>b</code> is hence of the type <code>inout</code>.</li>

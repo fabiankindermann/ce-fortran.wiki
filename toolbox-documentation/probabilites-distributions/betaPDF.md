@@ -1,7 +1,7 @@
 <pre>
 <span class="fsub">function</span> betaPDF(<span class="inp">x</span>, <span class="opt">p</span>, <span class="opt">q</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
 $$<br />
 f(x) = frac{1}{B(p, q)} cdot x^{p-1}cdot (1-x)^{q-1} quad text{with} quad x in [0; 1]<br />
@@ -10,19 +10,19 @@ of the beta distribution with shape parameters (p) and (q). (B(p, q)) denotes th
 $$<br />
 B(p, q) = int_0^1 t^{p-1}cdot (1-t)^{q-1} dt.<br />
 $$</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
 The point where to evaluate the probability density function of the beta distribution.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: p</span></code><br />
 Shape parameter. If not present, the function uses <code>p = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
 <li><code><span class="opt">real*8 :: q</span></code><br />
 Shape parameter. If not present, the function uses <code>q = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: betaPDF</code><br />
 The value of the density at <code>x</code>.</li>

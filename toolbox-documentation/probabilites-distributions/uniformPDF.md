@@ -1,7 +1,7 @@
 <pre>
 <span class="fsub">function</span> uniformPDF(<span class="inp">x</span>, <span class="opt">a</span>, <span class="opt">b</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
 $$<br />
 f(x) = begin{cases}<br />
@@ -10,19 +10,19 @@ frac{1}{b-a} enspace &#038; text{for } a leq x leq b\<br />
 end{cases}<br />
 $$<br />
 of the uniform distribution on the interval ([a, b]) at point (x).</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
 The point where to evaluate the probability density function of the uniform distribution.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: a</span></code><br />
 The left endpoint of the interval on which the distribution exists. If not present, the function uses <code>a = 0</code>.</li>
 <li><code><span class="opt">real*8 :: b</span></code><br />
 The right endpoint of the interval on which the distribution exists. If not present, the function uses <code>b = 1</code>. Note that (b geq a) needs to hold, otherwise the function throws an error message.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: uniformPDF</code><br />
 The value of the density at <code>x</code>.</li>

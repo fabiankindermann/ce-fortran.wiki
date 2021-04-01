@@ -3,10 +3,10 @@
 <span class="opt">ylim</span>, <span class="opt">yticks</span>, <span class="opt">ylabel</span>, <span class="opt">zlim</span>, <span class="opt">zticks</span>, <span class="opt">zlevel</span>, <span class="opt">zlabel</span>, <span class="opt">surf</span>, <span class="opt">surf_color</span>, <span class="opt">transparent</span>, 
 <span class="opt">view</span>, <span class="opt">title</span>, <span class="opt">filename</span>, <span class="opt">filetype</span>, <span class="opt">output</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Our toolbox provides a set of routines that can be used for plotting graphs directly out of your Fortran program. Contrary to the plotting process for 2D-graphs, there is only one 3D plotting routine that allows to draw lines or surfaces in 3D in one step. It directly transfers your plotting data to the program <a href="http://gnuplot.info/" target=_blank>GNUplot</a> and starts this program, so that your graph will be displayed in a pop-up window. Note that this routine only allows to draw one line or surface at a time.</p>
 <p>A surface in 3D is defined by a function (z(x, y): mathbb R^2 rightarrow mathbb R) that maps two points into a real value. As we can not work in function spaces on our computer, we have to define or surface at a discrete set of points. For the sake of simplicity, we restrict the discrete representation to rectilinear grids. Hence, a surface in 3D for us is represented by a discrete set of triplets ({(x_i, y_j, z_{i,j})}_{i=0, j=0}^{n,m}). The surface-plotting version of the subroutine <code>plot3d</code> receives the sets ({x_i}_{i=0}^n), ({y_j}_{j=0}^m) and ({z_{i,j}}_{i=0,j=0}^{n,m}) as input and plots the respective surface in 3D-space.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: xin(:)</span></code><br />
 This is a one-dimensional array of arbitrary length that contains the x-data ({x_i}_{i=0}^n) for plotting.</li>
@@ -15,7 +15,7 @@ This is a one-dimensional array that contains the y-data ({y_j}_{j=0}^m) for plo
 <li><code><span class="inp">real*8 :: zin(:, :)</span></code><br />
 This is a two-dimensional array that contains the z-data ({z_{i,j}}_{i=0,j=0}^{n,m}) for plotting. This array needs to have exactly the same length as the array <code>xin</code> in the first dimension and the same length as the array <code>yin</code> in the second dimension. Otherwise the subroutine throws an error message.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">character(LEN=*) :: color</span></code><br />
 This <code>character</code> argument allows to specify the color of the line that should be drawn. You can use both literal color names like <code>'blue'</code> or <code>'red'</code> or hexadecimal color codes like <code>'#0000FF'</code> for blue or <code>'#FF0000'</code> for red. The internet offers multiple sources that allow you to determine the hexadecimal codes of colors. For further information about colors in GNUplot, you can look at its <a href="http://www.gnuplot.info/documentation.html" target=_blank>documentation</a>. If no color value is specified, then the plotting routine will give each line a different color according to a predetermined color scheme.</li>

@@ -2,14 +2,14 @@
 <pre>
 <span class="fsub">subroutine</span> cholesky(<span class="inp">a</span>, <span class="out">l</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine provides a Cholesky decomposition of a symmetric matrix (A in mathbb{R}^{n times n}), meaning a matrix for which (A = A^T). The resulting matrix (L in mathbb{R}^{n times n}) is a lower triangular matrix with (A = L cdot L^T). Note that the matrices (A) and (L) need to be square matrices and all have the same size.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: a(:, :)</span></code><br />
 The square matrix that should be decomposed.</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: l(:, :)</span></code><br />
 The lower triangular decomposition matrix. Must have the same size as <code>a</code>.</li>

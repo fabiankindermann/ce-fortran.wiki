@@ -2,9 +2,9 @@
 <pre>
 <span class="fsub">subroutine</span> fminsearch(xmin, <span class="out">fret</span>, <span class="inp">minimum</span>, <span class="inp">maximum</span>, <span class="inp">func</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine finds the minimum of a one or multi-dimensional function (f: mathbb{R}^n rightarrow mathbb{R}), meaning that it searches for a value (x_{min} in mathbb{R}^n) such that $$f(x_{min}) = min_{x in mathbb{R}^n}enspace f(x).$$ Note that in order to find the maximum of a function, you can just search for the minimum of (-f(x)). Note further that if the function (f) has multiple local minima, there is no guarantee that <code>fminsearch</code> will find the global minimum of this function. For solving global minima problems, more sophisticated methods are needed.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: xmin</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: xmin(:)</span></code><br />
 <code>xmin</code> can be either a scalar or a one-dimensional array, indicating whether <code>fminsearch</code> should find the minimum of a one or multi-dimensional function. The subroutine will use the values provided in <code>xmin</code> as starting guess for finding the minimum. Hence, the closer <code>xmin</code> is to the actual minimum of the function (f), the faster and the more reliable will be the minimization process.</li>
@@ -33,7 +33,7 @@ end function func
 </pre>
 </li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: xmin</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: xmin(:)</span></code><br />
 Having successfully found the minimum of (f), the resulting solution (x_{min}) will again be stored in the scalar or array <code>xmin</code>, such that no additional output argument is needed. <code>xmin</code> is hence of the type <code>inout</code>.</p>

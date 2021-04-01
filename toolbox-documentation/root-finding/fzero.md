@@ -2,9 +2,9 @@
 <pre>
 <span class="fsub">subroutine</span> fzero(x, <span class="inp">funcv</span>, <span class="opt">check_return</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine solves a non-linear equation or equation system, meaning that it searches for a value (x in mathbb{R}^n) such that (f(x) = 0), with (f: mathbb{R}^n rightarrow mathbb{R}^n). (n) can be either 1 or greater than one, in which case (x) is either a scalar or a vector.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
 <code>x</code> can be either a scalar or a one-dimensional array, indicating whether <code>fzero</code> should solve a single equation or an equation system. The subroutine will use the values provided in <code>x</code> as starting guess for solving the equation system. Hence, the closer <code>x</code> is to the actual root of the function (f), the faster and the more reliable will be the rootfinding process.</li>
@@ -29,12 +29,12 @@ end function funcv
 </pre>
 </li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: x(:)</span></code><br />
 Having successfully solved the non-linear equation or equation system, the resulting solution (x) will again be stored in the scalar or array <code>x</code>, such that no additional output argument is needed. <code>x</code> is hence of the type <code>inout</code>.
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">logical :: check_return</span></code><br />
 The optional logical scalar <code>check_return</code> can be used as an indicator for whether the root-finding process was successful. If everything went smoothly, then <code>check_return</code> is assigned a value of <code>.false.</code>. If, however, an error occurred throughout the iteration process within the subroutine <code>fzero</code>, <code>check_return</code> is assigned a value of <code>.true.</code>.</li>

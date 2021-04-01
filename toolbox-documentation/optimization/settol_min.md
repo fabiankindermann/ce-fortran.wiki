@@ -2,13 +2,13 @@
 <pre>
 <span class="fsub">subroutine</span> settol_min(<span class="inp">tol</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Allows to alter the tolerance level (epsilon) of the minimizer <code>fminsearch</code>. By default, the tolerance level is (10^{-8}). The tolerance level is used by <code>fminsearch</code> to indicate whether a minimum of the function (f) has been found. The subroutine thereby considers the value (x) an (approximate) minimum of the function, if for two successive iterates (x_i) and (x_{i-1}) of the minimization process $$frac{|f(x_i) - f(x_{i-1})|}{frac{|f_i(x)| + |f_{i-1}(x)|}{2}} < epsilon$$
 holds.
 
 
 
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: tol</span></code><br />
 A scalar value indicating the new tolerance level for the minimizer <code>fminsearch</code>. Note that <code>tol</code> needs to be strictly greater than 0, otherwise the subroutine will throw an error message.</li>

@@ -1,17 +1,17 @@
 <pre>
 <span class="fsub">subroutine</span> plot_hist(<span class="inp">xvalues</span>, <span class="inp">nbins</span>, <span class="opt">left</span>, <span class="opt">right</span>, <span class="opt">incl_outside</span>, <span class="opt">absolute</span>, <span class="opt">color</span>, <span class="opt">legend</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Our toolbox provides a set of routines that can be used for plotting graphs directly out of your Fortran program. The plotting process for 2D-graphs thereby consists of two steps. The subroutines <a href="https://www.ce-fortran.com/plot/">plot</a> and <a href="https://www.ce-fortran.com/plot_hist/">plot_hist</a> allow to add plotdata (i.e. lines, dots and histograms) to your plots (almost as many as you want). After you&#8217;ve added all the necessary data to your plot, you can start the plotting process by means of the subroutine <a href="https://www.ce-fortran.com/execplot/">execplot</a>, which will transfer your plot data to the program <a href="http://gnuplot.info/" target=_blank>GNUplot</a> and start this program, so that your graphs will be displayed in a pop-up window. </p>
 <p>The subroutine <code>plot_hist</code> with automatic plot creation adds as histogram to your plot. The subroutine creates a histogram with (n) different equally spaced bins from the data ({x_i}_{i=0}^m) that is supplied in an array. By means of some optional input arguments, you can control the creation process of the histogram. The subroutine also contains a couple of optional plot formatting inputs.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: xvalues(:)</span></code><br />
 This is a one-dimensional array of arbitrary length that contains the data for creating the histogram.</li>
 <li><code><span class="inp">rinteger :: nbins</span></code><br />
 This integer variable governs how many (equally spaced) bins should be used for creating the histogram plot.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: left</span></code><br />
 By default, the subroutine uses all data supplied in <code>xvalues</code> for the creation of the histogram. If this data, however, contains some extreme observations, then the lower or upper bound of the histogram may become quite large. In this case, you can supply a value for <code>left</code> that defines a lower bound for the creation of the histogram. If a value is supplied, then all observations below the lower bound are ignored in the histogram creation process.</li>

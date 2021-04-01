@@ -2,9 +2,9 @@
 <pre>
 <span class="fsub">subroutine</span> setiter_root(<span class="inp">iter</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Allows to alter the maximum number of iterations of the root-finder <code>fzero</code>, if you feel that the default number of 200 iterations is not enough for solving your problem.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: iter</span></code><br />
 A scalar value indicating the new number of iterations. Note that <code>iter</code> needs to be strictly greater than 0, otherwise the subroutine will throw an error message.</li>

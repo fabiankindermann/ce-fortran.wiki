@@ -2,12 +2,12 @@
 <pre>
 <span class="fsub">subroutine</span> settol_root(<span class="inp">tol</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Allows to alter the tolerance level (epsilon) of the root-finder <code>fzero</code>. By default, the tolerance level is (10^{-8}). The tolerance level is used by <code>fzero</code> to indicate whether a root of the non-linear equation system (f(x) = 0) has been found. The subroutine thereby considers the value (x) an (approximate) root of the system, if $$max_{i in {1, ldots, n}}  |f_i(x)| < epsilon.$$
 
 
 
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: tol</span></code><br />
 A scalar value indicating the new tolerance level for the root-finder <code>fzero</code>. Note that <code>tol</code> needs to be strictly greater than 0, otherwise the subroutine will throw an error message.</li>

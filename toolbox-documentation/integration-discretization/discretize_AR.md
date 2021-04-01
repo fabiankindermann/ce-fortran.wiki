@@ -2,7 +2,7 @@
 <pre>
 <span class="fsub">subroutine</span> discretize_AR(<span class="inp">rho</span>, <span class="inp">mu</span>, <span class="inp">sigma_eps</span>, <span class="out">z</span>, <span class="out">pi</span>, <span class="opt">w</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes ({hat z_i}_{i=0}^n), transition matrix (pi = (hat pi_{ik})_{i,k=0}^n), and weights ({hat w_i}_{i=0}^n) for an approximation of an AR(1) process with normally distributed innovations of the type<br />
 $$<br />
 z_t = (1-rho)mu + rho z_{t-1} + epsilon_{t} quad text{with} quad epsilon_t sim N(0, sigma_epsilon^2).<br />
@@ -17,7 +17,7 @@ $$<br />
 Ebig[f(z_t) | z_{t-1} = hat z_kbig] = int_{-infty}^infty frac{1}{sqrt{2pisigma_epsilon^2}} cdot expleft[-frac{1}{2}cdot left(frac{z_t-[(1-rho)mu + rho z_{t-1}]}{sigma_epsilon}right)^2right] cdot f(z_t)  dz_t approx sum_{i=0}^n hat pi_{ki} cdot f(hat z_i).<br />
 $$<br />
 This subroutine uses the Rouwenhorst method to discretize the stochastic process.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: rho</span></code><br />
 A scalar indicating the autocorrelation coefficient (rho). This input value needs to be an element of the interval ([-1; 1]).</li>
@@ -26,14 +26,14 @@ A scalar indicating the unconditional mean (mu).</li>
 <li><code><span class="inp">real*8 :: sigma_eps</span></code><br />
 A scalar indicating the variance of the innovation term (sigma_epsilon^2). This input value can not be smaller than zero.</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: z(:)</span></code><br />
 A one-dimensional array into which the subroutine stores the approximation nodes ({hat z_i}_{i=0}^n).</li>
 <li><code><span class="out">real*8 :: pi(:, :)</span></code><br />
 A two-dimensional array into which the subroutine stores the transition matrix (pi = (hat pi_{ik})_{i,k=0}^n). Note that along each dimension, <code>pi</code> needs to have the same length as <code>z</code>.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: w(:)</span></code><br />
 A one-dimensional array into which the subroutine stores the weights ({hat w_i}_{i=0}^n) of the unconditional distribution. Note that <code>w</code> needs to have the same length as <code>z</code>.</li>

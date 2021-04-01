@@ -1,19 +1,19 @@
 <pre>
 <span class="fsub">subroutine</span> grid_Cons_Equi(<span class="out">a</span>, <span class="inp">left</span>, <span class="inp">right</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Creates (n+1) equally spaced nodes or gridpoints ({x_0, x_1, ldots, x_n}) on the interval ([a, b]) according to the formula<br />
 $$<br />
 x_i = a + frac{b-a}{n} cdot i quad text{for} quad i = 0, 1, ldots, n.<br />
 $$</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: left</span></code><br />
 The left interval endpoint, corresponds to (a).</li>
 <li><code><span class="inp">real*8 :: right</span></code><br />
 The right interval endpoint, corresponds to (b).</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: a(:)</span></code><br />
 A one-dimensional array of arbitrary length. The subroutine fills up this array with the respective gridpoints.</li>

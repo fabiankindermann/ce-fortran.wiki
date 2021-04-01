@@ -1,12 +1,12 @@
 <pre>
 <span class="fsub">subroutine</span> grid_Cons_Grow(<span class="out">a</span>, <span class="inp">left</span>, <span class="inp">right</span>, <span class="inp">growth</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Creates (n+1) nodes or gridpoints ({x_0, x_1, ldots, x_n}) with growing distance on the interval ([a, b]) according to the formula<br />
 $$<br />
 x_i = a + frac{b-a}{(1+g)^n-1} cdot big[(1+g)^i &#8211; 1big] quad text{for} quad i = 0, 1, ldots, n.<br />
 $$</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: left</span></code><br />
 The left interval endpoint, corresponds to (a).</li>
@@ -15,7 +15,7 @@ The right interval endpoint, corresponds to (b).</li>
 <li><code><span class="inp">real*8 :: growth</span></code><br />
 The growth rate of gridpoints, corresponds to (g).</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: a(:)</span></code><br />
 A one-dimensional array of arbitrary length. The subroutine fills up this array with the respective gridpoints.</li>

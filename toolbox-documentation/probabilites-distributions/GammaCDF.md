@@ -1,25 +1,25 @@
 <pre>
 <span class="fsub">function</span> GammaCDF(<span class="inp">x</span>, <span class="opt">alpha</span>, <span class="opt">beta</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
 $$<br />
 F(x) = frac{gamma(alpha, beta x)}{Gamma(alpha)}<br />
 $$<br />
 of the Gamma distribution with shape (alpha) and rate (beta). (gamma(x, y)) denotes the lower incomplete gamma function.</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
 The point where to evaluate the cumulative distribution function of the Gamma distribution.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: alpha</span></code><br />
 Shape parameter. If not present, the function uses <code>alpha = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
 <li><code><span class="opt">real*8 :: beta</span></code><br />
 Rate parameter. If not present, the function uses <code>beta = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: GammaCDF</code><br />
 The value of the cumulative distribution function at <code>x</code>.</li>

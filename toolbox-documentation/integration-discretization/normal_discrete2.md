@@ -2,7 +2,7 @@
 <pre>
 <span class="fsub">subroutine</span> normal_discrete(<span class="inp">n</span>, <span class="out">x</span>, <span class="out">prob</span>, <span class="opt">mu</span>, <span class="opt">sigma</span>, <span class="opt">rho</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for an approximation of a two-dimensional normal distribution with mean<br />
 $$<br />
 mu = begin{bmatrix} mu_1\ mu_2end{bmatrix} quad text{and} quad Sigma = begin{bmatrix} sigma_1^2 &#038; rho sigma_1 sigma_2\ rho sigma_1 sigma_2 &#038; sigma_2^2end{bmatrix}.<br />
@@ -15,19 +15,19 @@ with<br />
 $$<br />
 varphi_{mu, Sigma}(x_1, x_2) = frac{1}{2pisigma_1sigma_2sqrt{1-rho^2}} cdot expleft[-frac{1}{2(1-rho^2)}cdot left(frac{(x_1-mu_1)^2}{sigma_1^2} + frac{(x_2-mu_2)^2}{sigma_2^2} &#8211; frac{2rho(x_1-mu_1)(x_2-mu_2)}{sigma_1sigma_2}right)right].<br />
 $$</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: n(2)</span></code><br />
 An integer array of length 2 that indicates how many discretization points should be used in each of the two dimension of the normal distribution.</li>
 </ul>
-<h4><span class="out">Output arguments:</span></h4>
+<h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="out">real*8 :: x(:, :)</span></code><br />
 A two-dimensional array into which the subroutine stores the nodes for the Gauss-Hermite approximation. Along the first dimension, this array needs to have the length <code>n(1)*n(2)</code>. Along the second dimension, the size needs to be <code>2</code>.</li>
 <li><code><span class="out">real*8 :: prob(:)</span></code><br />
 A one-dimensional array into which the subroutine stores the weights or probabilities for the Gauss-Hermite approximation. Note that <code>prob(:)</code> needs to have exactly the the length <code>n(1)*n(2)</code>.</li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: mu(2)</span></code><br />
 An array of length 2 that hands over the means (mu_1) and (mu_2) in each dimension. If not present, the mean is set to a value of 0.</li>

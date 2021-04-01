@@ -37,7 +37,8 @@ while read line; do
 
             if [ ${writeit} -eq 1 ]
             then
-                echo "${linein}" >> "${folder}/${line:2}.md"
+                lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' <<< "${linein}")
+                echo "${lineout}" >> "${folder}/${line:2}.md"
             fi
 
             if [[ ${linein} == *'<div class="entry-content">'* ]]

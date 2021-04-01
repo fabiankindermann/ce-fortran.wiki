@@ -2,25 +2,25 @@
 <pre>
 <span class="fsub">function</span> normalCDF_Inv(<span class="inp">x</span>, <span class="opt">mu</span>, <span class="opt">sigma</span>)
 </pre>
-<h4><span class="fsub2">Description:</span></h4>
+<h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the inverse of the cumulative distribution function<br />
 $$<br />
 F^{-1}(x) = mu + sigmasqrt{2}cdot text{erf}^{-1}left(2x-1right) enspace text{for} enspace x in (0, 1)<br />
 $$<br />
 of the normal distribution with mean (mu) and variance (sigma^2).</p>
-<h4><span class="inp">Input arguments:</span></h4>
+<h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />
 The point where to evaluate the inverse of the cumulative distribution function of the normal distribution. </li>
 </ul>
-<h4><span class="opt">Optional arguments:</span></h4>
+<h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">real*8 :: mu</span></code><br />
 The mean of the distribution. If not present, the function uses <code>mu = 0</code>.</li>
 <li><code><span class="opt">real*8 :: sigma</span></code><br />
 The variance (sigma^2) of the distribution. If not present, the function uses <code>sigma = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
 </ul>
-<h4><span style="color: #eeeeee">Return Value:</span></h4>
+<h2><span style="color: #eeeeee">Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: normalCDF_Inv</code><br />
 The value of the inverse of the cumulative distribution function at <code>x</code>.</li>
