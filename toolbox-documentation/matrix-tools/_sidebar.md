@@ -1,5 +1,5 @@
-[**HOME**](Home)
-» [Toolbox Documentation](Toolbox-Documentation)
+[**HOME**](Home)  
+» [Toolbox Documentation](Toolbox-Documentation)  
 » **Matrix operations**  
 - [`lu_dec`](lu_dec)
 - [`lu_solve`](lu_solve)

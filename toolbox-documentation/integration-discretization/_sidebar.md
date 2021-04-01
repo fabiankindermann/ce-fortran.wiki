@@ -1,5 +1,5 @@
-[**HOME**](Home)
-» [Toolbox Documentation](Toolbox-Documentation)
+[**HOME**](Home)  
+» [Toolbox Documentation](Toolbox-Documentation)  
 » **Integration methods-and-discretization-of-normal-distributions**  
 - [`legendre`](legendre)
 - [`normal_discrete1`](normal_discrete1)

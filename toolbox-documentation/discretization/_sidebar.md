@@ -1,5 +1,5 @@
-[**HOME**](Home)
-» [Toolbox Documentation](Toolbox-Documentation)
+[**HOME**](Home)  
+» [Toolbox Documentation](Toolbox-Documentation)  
 » **Discretization of-continuous-intervals**  
 - [`grid_Cons_Equi`](grid_Cons_Equi)
 - [`grid_Val_Equi`](grid_Val_Equi)
