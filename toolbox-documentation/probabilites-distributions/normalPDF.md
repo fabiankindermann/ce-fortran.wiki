@@ -3,9 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
-$$<br />
-f(x) = \frac{1}{\sqrt{2\pi\sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{x-\mu}{\sigma}\right)^2\right]<br />
-$$<br />
+<br/>
+<img src="https://render.githubusercontent.com/render/math?math=f(x) = \frac{1}{\sqrt{2\pi\sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{x-\mu}{\sigma}\right)^2\right]">
+<br/>
 of the normal distribution with mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> and variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2">.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

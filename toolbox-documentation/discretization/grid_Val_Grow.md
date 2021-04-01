@@ -3,9 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Applies the gridpoint formula<br />
-$$<br />
-a + \frac{b-a}{(1+g)^n-1} \cdot \big[(1+g)^x &#8211; 1\big] \quad \text{for} \quad x \in [0; n]<br />
-$$<br />
+<br/>
+<img src="https://render.githubusercontent.com/render/math?math=a + \frac{b-a}{(1+g)^n-1} \cdot \big[(1+g)^x &#8211; 1\big] \quad \text{for} \quad x \in [0; n]">
+<br/>
 for <img src="https://render.githubusercontent.com/render/math?math=n+1"> nodes with growing distance on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]">. If <img src="https://render.githubusercontent.com/render/math?math=x"> is equal to an integer value in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; n]">, the function returns the values of the respective gridpoints that the subroutine <a href="https://www.ce-fortran.com/grid_cons_grow/">grid_Cons_Grow</a> would create. If <img src="https://render.githubusercontent.com/render/math?math=x"> lies in between integer values, the function will return a value in between two gridpoints according to the above formula.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

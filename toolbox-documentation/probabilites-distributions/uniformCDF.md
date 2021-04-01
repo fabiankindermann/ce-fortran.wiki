@@ -3,13 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-$$<br />
-F(x) = \begin{cases}<br />
-0 &#038; \text{for } x < a\\
-\frac{x-a}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\
-1 &#038; \text{for } x > b<br />
-\end{cases}<br />
-$$<br />
+<br/>
+<img src="https://render.githubusercontent.com/render/math?math=F(x) = \begin{cases}0 &#038; \text{for } x < a\\\frac{x-a}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\1 &#038; \text{for } x > b\end{cases}">
+<br/>
 of the uniform distribution on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]"> at point <img src="https://render.githubusercontent.com/render/math?math=x">.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

@@ -3,13 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-$$<br />
-F(k) = \begin{cases}<br />
-0 &#038; \text{for } k \lt 0\\<br />
-1-p \enspace&#038; \text{for } k = 0\\<br />
-1 &#038; \text{for } k \geq 1<br />
-\end{cases}<br />
-$$<br />
+<br/>
+<img src="https://render.githubusercontent.com/render/math?math=F(k) = \begin{cases}0 &#038; \text{for } k \lt 0\\1-p \enspace&#038; \text{for } k = 0\\1 &#038; \text{for } k \geq 1\end{cases}">
+<br/>
 of the Bernoulli distribution with probability <img src="https://render.githubusercontent.com/render/math?math=p"> to draw a value of <img src="https://render.githubusercontent.com/render/math?math=1">.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

@@ -3,9 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This function interpolates the data <img src="https://render.githubusercontent.com/render/math?math=\{y_i\}_{i=0}^n"> that is located on either an equidistant grid of nodes or one with nodes of growing distance <img src="https://render.githubusercontent.com/render/math?math=\{x_i\}_{i=0}^n">, see <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a> or <a href="https://www.ce-fortran.com/grid_cons_grow/">grid_Cons_Grow</a>. It therefore uses a piecewise third order polynomial or spline function. Note that this function can interpolate data from one up to seven dimensions. If interpolation data is supplied for more than one dimension, it must be located on a rectilinear grid that is created from the Tensor product of equidistant or growing nodes along each dimension. More specifically, for interpolation in <img src="https://render.githubusercontent.com/render/math?math=m"> dimension, the interpolation data is<br />
-$$<br />
-(x_{i_1}^1, x_{i_2}^2, \ldots, x_{i_m}^m, y_{i_1, i_2, \ldots, i_m}) \quad \text{for} \quad i_1 = 0, \ldots, n_1 \enspace , \enspace i_2 = 0, \ldots, n_2 \enspace \ldots \enspace i_m = 0, \ldots, n_m.<br />
-$$<br />
+<br/>
+<img src="https://render.githubusercontent.com/render/math?math=(x_{i_1}^1, x_{i_2}^2, \ldots, x_{i_m}^m, y_{i_1, i_2, \ldots, i_m}) \quad \text{for} \quad i_1 = 0, \ldots, n_1 \enspace , \enspace i_2 = 0, \ldots, n_2 \enspace \ldots \enspace i_m = 0, \ldots, n_m.">
+<br/>
 Along each dimension <img src="https://render.githubusercontent.com/render/math?math=k = 1, \ldots, m">, the points <img src="https://render.githubusercontent.com/render/math?math=\{x_i^k\}_{i=0}^{n_k}"> form an equidistant or growing grid. Click on the respective number of dimensions you want to use for interpolation in order to get a description of the input variables needed for this function.</p>
 <ul>
 <li><button class="expandible" data-toggle="collapse" data-target="#item1">One-dimensional spline interpolation</button>

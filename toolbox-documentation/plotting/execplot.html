@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<!--[if IE 6]> <html id="ie6" class="no-js" lang="en-US"> <![endif]-->
+<!--[if IE 7]> <html id="ie7" class="no-js" lang="en-US"> <![endif]-->
+<!--[if IE 8]> <html id="ie8" class="no-js" lang="en-US"> <![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html class="no-js" lang="en-US">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>execplot | Introduction to Computational Economics Using Fortran </title>
+	
+<!-- get bootstrap from maxcdn -->
+<link rel="stylesheet" href="https://www.ce-fortran.com/background/bootstrap/css/bootstrap.min.css">
+<script src="https://www.ce-fortran.com/background/jquery/jquery.min.js"></script>
+<script src="https://www.ce-fortran.com/background/bootstrap/js/bootstrap.min.js"></script>
+
+<!-- get google fonts -->
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600" rel="stylesheet">
+
+<link rel="stylesheet" type="text/css" media="all" href="https://www.ce-fortran.com/wp-content/themes/admired/style.css" />
+<link rel="pingback" href="https://www.ce-fortran.com/xmlrpc.php" />
+<link rel='dns-prefetch' href='//www.ce-fortran.com' />
+<link rel='dns-prefetch' href='//www.google.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="Introduction to Computational Economics Using Fortran &raquo; Feed" href="https://www.ce-fortran.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Introduction to Computational Economics Using Fortran &raquo; Comments Feed" href="https://www.ce-fortran.com/comments/feed/" />
+<link rel='stylesheet' id='dashicons-css'  href='https://www.ce-fortran.com/wp-includes/css/dashicons.min.css?ver=5.4.4' type='text/css' media='all' />
+<link rel='stylesheet' id='theme-my-login-css'  href='https://www.ce-fortran.com/wp-content/themes/admired/theme-my-login.css?ver=6.4.10' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-block-library-css'  href='https://www.ce-fortran.com/wp-includes/css/dist/block-library/style.min.css?ver=5.4.4' type='text/css' media='all' />
+<link rel='stylesheet' id='bbp-default-css'  href='https://www.ce-fortran.com/wp-content/plugins/bbpress/templates/default/css/bbpress.css?ver=2.5.14-6684' type='text/css' media='screen' />
+<link rel='stylesheet' id='contact-form-7-css'  href='https://www.ce-fortran.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.1.7' type='text/css' media='all' />
+<link rel='stylesheet' id='cryptx-styles-css'  href='https://www.ce-fortran.com/wp-content/plugins/cryptx//css/cryptx.css?ver=5.4.4' type='text/css' media='all' />
+<link rel='stylesheet' id='bsp-css'  href='https://www.ce-fortran.com/wp-content/plugins/bbp-style-pack/css/bspstyle.css?ver=3.7.4' type='text/css' media='screen' />
+<link rel='stylesheet' id='light-css'  href='https://www.ce-fortran.com/wp-content/themes/admired/skins/light.css' type='text/css' media='all' />
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-includes/js/jquery/jquery.js?ver=1.12.4-wp'></script>
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-content/themes/admired/js/modernizr-2.0.6.js?ver=2.0.6'></script>
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-content/themes/admired/js/superfish/hoverIntent.js?ver=5.4.4'></script>
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-content/themes/admired/js/superfish/superfish.js?ver=5.4.4'></script>
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-content/plugins/cryptx//js/cryptx.min.js?ver=5.4.4'></script>
+<script type='text/javascript' src='https://www.google.com/recaptcha/api.js?hl=en-US&#038;ver=5.4.4'></script>
+<link rel='https://api.w.org/' href='https://www.ce-fortran.com/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.ce-fortran.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://www.ce-fortran.com/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 5.4.4" />
+<link rel="canonical" href="https://www.ce-fortran.com/execplot/" />
+<link rel='shortlink' href='https://www.ce-fortran.com/?p=532' />
+<link rel="alternate" type="application/json+oembed" href="https://www.ce-fortran.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ce-fortran.com%2Fexecplot%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://www.ce-fortran.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ce-fortran.com%2Fexecplot%2F&#038;format=xml" />
+	<link href='https://fonts.googleapis.com/css?family=Raleway' rel='stylesheet' type='text/css'>
+		
+<style type="text/css">
+</style><!-- end of style section -->
+
+<script>
+	jQuery(function(){jQuery('ul.sf-menu').superfish({animation: {opacity:'show',height:'show'}, speed: 300});});
+	</script>
+
+<!-- End of Theme options -->
+<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><style type="text/css" id="custom-background-css">
+body.custom-background { background-color: #444444; background-image: url("https://www.ce-fortran.com/wp-content/uploads/background.gif"); background-position: left top; background-size: auto; background-repeat: repeat; background-attachment: scroll; }
+</style>
+	</head>
+
+<body class="page-template-default page page-id-532 custom-background one-column content single-author">
+	<div id="head-wrapper">
+				<header id="branding" role="banner">
+			<div id="header-group" class="clearfix">
+				<div id="header-logo">
+										<hgroup>
+						<h1 id="site-title"><span><a href="https://www.ce-fortran.com/" title="Introduction to Computational Economics Using Fortran" rel="home">Introduction to Computational Economics Using Fortran</a></span></h1>
+						<h2 id="site-description">Hans Fehr and Fabian Kindermann</h2>
+					</hgroup>
+									</div>
+			</div>
+		</header><!-- #branding -->
+	</div><!-- #head-wrapper -->
+<div id="page" class="hfeed">
+		<div id="nav-bottom-menu">
+		<div id="nav-bottom-wrap">
+			<nav id="nav-menu2" role="navigation">
+				<h3 class="assistive-text">Main menu</h3>
+								<div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+				<div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+				<div class="menu-header">
+				  <ul id="menu-main-menu" class="sf-menu">
+								<li id="menu-item-34" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-34"><a href="https://www.ce-fortran.com/">Home</a></li>
+<li id="menu-item-57" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-57"><a href="https://www.ce-fortran.com/source-codes/">Codes</a></li>
+<li id="menu-item-318" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-318"><a href="https://www.ce-fortran.com/installation/">Compiler</a></li>
+<li id="menu-item-252" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-252"><a href="https://www.ce-fortran.com/toolbox/">Toolbox</a></li>
+<li id="menu-item-1431" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1431"><a href="https://www.ce-fortran.com/links/">Links</a></li>
+<li id="menu-item-60" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-60"><a href="https://www.ce-fortran.com/forum/">Forum</a></li>
+				</ul>
+				</div>
+									</nav><!-- #nav-menu2 -->
+		</div>
+	</div>	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					
+<article id="post-532" class="post-532 page type-page status-publish hentry">
+	<header class="entry-header">
+		<h1 class="entry-title"><span style="text-transform: none">execplot</span></h1>
+	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<pre>
+  <span class="fsub">subroutine</span> execplot(<span class="opt">xlim</span>, <span class="opt">xticks</span>, <span class="opt">xlabel</span>, <span class="opt">ylim</span>, <span class="opt">yticks</span>, <span class="opt">ylabel</span>, <span class="opt">title</span>, <span class="opt">legend</span>, <span class="opt">filename</span>, <span class="opt">filetype</span>, 
+                      <span class="opt">output</span>)
+</pre>
+<h4><span class="fsub2">Description:</span></h4>
+<p>Our toolbox provides a set of routines that can be used for plotting graphs directly out of your Fortran program. The plotting process for 2D-graphs thereby consists of two steps. The subroutines <a href="https://www.ce-fortran.com/plot/">plot</a> and <a href="https://www.ce-fortran.com/plot_hist/">plot_hist</a> allow to add plotdata (i.e. lines, dots and histograms) to your plots (almost as many as you want). After you&#8217;ve added all the necessary data to your plot, you can start the plotting process by means of the subroutine <a href="https://www.ce-fortran.com/execplot/">execplot</a>, which will transfer your plot data to the program <a href="http://gnuplot.info/" target=_blank>GNUplot</a> and start this program, so that your graphs will be displayed in a pop-up window. </p>
+<p>The subroutine <code>execplot</code> can be used for starting the plot program. It contains several optional input arguments by which you can control the appearance of your plot.</p>
+<h4><span class="opt">Optional arguments:</span></h4>
+<ul style="list-style: none;">
+<li><code><span class="opt">real*8 :: xlim(2)</span></code><br />
+  This one-dimensional array of length two defines the plotting range on the x-axis of your plot. The first entry gives the lower bound of the range, the second the upper bound.
+      </li>
+<li><code><span class="opt">real*8 :: xticks</span></code><br />
+  This argument defines the distance between two successive tick values on the x-axis of the plot.
+      </li>
+<li><code><span class="opt">character(LEN=*) :: xlabel</span></code><br />
+  This character variable allows to attach a label to the x-axis informing about its content.
+      </li>
+<li><code><span class="opt">real*8 :: ylim(2)</span></code><br />
+  This one-dimensional array of length two defines the plotting range on the y-axis of your plot. The first entry gives the lower bound of the range, the second the upper bound.
+      </li>
+<li><code><span class="opt">real*8 :: yticks</span></code><br />
+  This argument defines the distance between two successive tick values on the y-axis of the plot.
+      </li>
+<li><code><span class="opt">character(LEN=*) :: ylabel</span></code><br />
+  This character variable allows to attach a label to the y-axis informing about its content.
+      </li>
+<li><code><span class="opt">character(LEN=*) :: title</span></code><br />
+  This character variable will be displayed as title above the plot.
+      </li>
+<li><code><span class="opt">character(LEN=2) :: legend</span></code><br />
+    This character of length two allows to specify where the legend of the plot should be located. There is a total of 12 options. The first character of the input variable defines whether the legend should be placed on the left, center or right part of the plot. The second character defines whether the legend should be placed on the inside north area of the graph (<code>n</code>), on the inside south area (<code>s</code>), outside of the graph (<code>o</code>) or below the graph (<code>b</code>). If no input is present, then the subroutine places the legend below the graph in the center location. The following graphical representation summarizes your choice options.</p>
+<pre>
+                  co              
+    ------------------------------
+    |ln           cn           rn|
+    |                            |
+    |                            |
+ lo |                            | ro
+    |                            |
+    |                            |
+    |ls           cs           rs|
+    ------------------------------
+     lb           cb           rb
+</pre>
+</li>
+<li><code><span class="opt">character(LEN=*) :: filename</span></code><br />
+  This character variable allows to specify a filename under which the graph should be exported. If no input is present, then the graph is not exported at all.
+      </li>
+<li><code><span class="opt">character(LEN=*) :: filetype</span></code><br />
+  This character variable allows to specify a file type under which the graph should be exported. You can choose from either <code>'eps'</code> or <code>'png'</code>. Note that this option only takes effect, if the variable <code>filename</code> is specified. If no input is present, then the subroutine exports the graph in <code>'eps'</code> format.
+      </li>
+<li><code><span class="opt">character(LEN=*) :: output</span></code><br />
+  This character variable allows you to export the actual raw plotting data in GNUplot format. This can be a useful option if you want to manually work on the appearance of your graph. <code>output</code> thereby defines the name of the output files created by this subroutine. Please see the documentation of <a href="http://gnuplot.info/documentation.html" target=_blank>GNUplot</a> for further details.
+      </li>
+</ul>
+<h2>References</h2>
+<ul>
+<li>For further reading refer to:
+<ul style="list-style: circle;">
+<li><a href="http://www.gnuplot.info/documentation.html" rel="noopener" target="_blank">The gnuplot documentation.</a></li>
+</ul>
+</li>
+<li>This routine is used in the following programs:
+<ul style="list-style: circle;">
+<li><code>prog01_17.f90</code></li>
+<li><code>prog02_15.f90</code></li>
+<li><code>prog02_16.f90</code></li>
+<li><code>prog02_17.f90</code></li>
+<li><code>prog02_18.f90</code></li>
+<li><code>prog04_01.f90</code></li>
+<li><code>prog04_04.f90</code></li>
+<li><code>prog04_05.f90</code></li>
+<li><code>prog04_08.f90</code></li>
+<li><code>prog04_09.f90</code></li>
+<li><code>prog08_01.f90</code></li>
+<li><code>prog08_02.f90</code></li>
+<li><code>prog08_03.f90</code></li>
+<li><code>prog08_04.f90</code></li>
+<li><code>prog08_05.f90</code></li>
+<li><code>prog08_06.f90</code></li>
+<li><code>prog08_07.f90</code></li>
+<li><code>prog09_01.f90</code></li>
+<li><code>prog09_02.f90</code></li>
+<li><code>prog09_03.f90</code></li>
+<li><code>prog09_04.f90</code></li>
+<li><code>prog09_09.f90</code></li>
+<li><code>prog09_10.f90</code></li>
+<li><code>prog10_01.f90</code></li>
+<li><code>prog10_02.f90</code></li>
+<li><code>prog10_03.f90</code></li>
+<li><code>prog10_04.f90</code></li>
+<li><code>prog10_05.f90</code></li>
+<li><code>prog10_06.f90</code></li>
+</ul>
+</li>
+</ul>
+<p><a href="https://www.ce-fortran.com/toolbox-documentation/">&larr; back</a></p>
+			</div><!-- .entry-content -->
+	<footer class="entry-meta" style="clear:both;">
+			</footer><!-- .entry-meta -->
+</article><!-- #post-532 -->
+
+												</div><!-- #content -->
+		</div><!-- #primary -->
+
+		
+
+ <div style="padding-top: 5pt; padding-bottom: 8pt; border-top:2px solid #888888; text-align: center; font-size:10pt">
+    <a href="https://www.ce-fortran.com/impressum/">IMPRESSUM</a> &nbsp; <span style="color:#5ACF3F; font-size:11pt">|</span> &nbsp; <a href="https://www.ce-fortran.com/dataprivacy/">DATA PRIVACY POLICY / DATENSCHUTZERKLÄRUNG</a> &nbsp; <span style="color:#5ACF3F; font-size:11pt">|</span>  &nbsp; <a href="https://www.ce-fortran.com/contact/">CONTACT</a>
+    </div>
+
+	</div><!-- #main -->
+	
+</div><!-- #page -->
+
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-content/plugins/bbpress/templates/default/js/editor.js?ver=2.5.14-6684'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpcf7 = {"apiSettings":{"root":"https:\/\/www.ce-fortran.com\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-content/plugins/contact-form-7/includes/js/scripts.js?ver=5.1.7'></script>
+<script type='text/javascript' src='https://www.google.com/recaptcha/api.js?render=6LfbDJkUAAAAANpIILVKBGn3uematTH5RKwcF4cc&#038;ver=3.0'></script>
+<script type='text/javascript' src='https://www.ce-fortran.com/wp-includes/js/wp-embed.min.js?ver=5.4.4'></script>
+<script type="text/javascript">
+( function( grecaptcha, sitekey, actions ) {
+
+	var wpcf7recaptcha = {
+
+		execute: function( action ) {
+			grecaptcha.execute(
+				sitekey,
+				{ action: action }
+			).then( function( token ) {
+				var forms = document.getElementsByTagName( 'form' );
+
+				for ( var i = 0; i < forms.length; i++ ) {
+					var fields = forms[ i ].getElementsByTagName( 'input' );
+
+					for ( var j = 0; j < fields.length; j++ ) {
+						var field = fields[ j ];
+
+						if ( 'g-recaptcha-response' === field.getAttribute( 'name' ) ) {
+							field.setAttribute( 'value', token );
+							break;
+						}
+					}
+				}
+			} );
+		},
+
+		executeOnHomepage: function() {
+			wpcf7recaptcha.execute( actions[ 'homepage' ] );
+		},
+
+		executeOnContactform: function() {
+			wpcf7recaptcha.execute( actions[ 'contactform' ] );
+		},
+
+	};
+
+	grecaptcha.ready(
+		wpcf7recaptcha.executeOnHomepage
+	);
+
+	document.addEventListener( 'change',
+		wpcf7recaptcha.executeOnContactform, false
+	);
+
+	document.addEventListener( 'wpcf7submit',
+		wpcf7recaptcha.executeOnHomepage, false
+	);
+
+} )(
+	grecaptcha,
+	'6LfbDJkUAAAAANpIILVKBGn3uematTH5RKwcF4cc',
+	{"homepage":"homepage","contactform":"contactform"}
+);
+</script>
+
+</body>
+</html>

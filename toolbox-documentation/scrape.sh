@@ -28,27 +28,59 @@ while read line; do
 
         # create subfile
         touch "${folder}/${line:2}.md"
-        while IFS= read -r linein; do	
+        
+        # mathmode
+        mathmode=0
+        while IFS= read -r linein; do
 
+            # end extraction part
             if [[ ${linein} == *'<p><a href="https://www.ce-fortran.com/toolbox-documentation/">&larr; back</a></p>'* ]]
             then
                 writeit=0
             fi
 
+            # extract
             if [ ${writeit} -eq 1 ]
             then
-                
-                lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' <<< ${linein})
-                lineout=$(sed -e 's/\\(/<img src=\"https:\/\/render.githubusercontent.com\/render\/math?math=/g' <<< ${lineout})
-                lineout=$(sed -e 's/\\)/\">/g' <<< ${lineout})
-                printf "%s\n" "$lineout" >> "${folder}/${line:2}.md"
+                if [[ ${linein} == '$$<br />' ]]
+                then
+
+                    # enter or exit math mode
+                    if [ $mathmode -eq 0 ]
+                    then
+                        printf '<br/>\n' >> "${folder}/${line:2}.md"
+                        printf "%s" "<img src=\"https://render.githubusercontent.com/render/math?math=" >> "${folder}/${line:2}.md"
+                        mathmode=1
+                    else
+                        printf "%s\n<br/>\n" "\">" >> "${folder}/${line:2}.md"
+                        mathmode=0
+                    fi
+
+                # otherwise write standard output
+                else
+                    lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' <<< ${linein})
+                    lineout=$(sed -e 's/\\(/<img src=\"https:\/\/render.githubusercontent.com\/render\/math?math=/g' <<< ${lineout})
+                    lineout=$(sed -e 's/\\)/\">/g' <<< ${lineout})
+
+                    # delete <br /> from math mode
+                    if [ $mathmode -eq 1 ]
+                    then
+                        lineout=$(sed -e 's/<br \/>//g' <<< ${lineout})
+                        printf "%s" "$lineout" >> "${folder}/${line:2}.md"
+                    else
+                        printf "%s\n" "$lineout" >> "${folder}/${line:2}.md"
+                    fi
+                fi
             fi
 
+            # start extraction part
             if [[ ${linein} == *'<div class="entry-content">'* ]]
             then
                 writeit=1
             fi
         done < "${folder}/${line:2}.html"
+
+        # delete html file
         rm -f "${folder}/${line:2}.html"
 
     else

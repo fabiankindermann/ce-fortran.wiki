@@ -8,4 +8,3 @@
 - [Discretization of continuous intervals](Discretization-of-continuous-intervals)
 - [Interpolation](Interpolation)
 - [Plotting](Plotting)
-- [Other useful routines](Other-useful-routines)
