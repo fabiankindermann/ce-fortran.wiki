@@ -1,0 +1,46 @@
+
+<pre>
+<span class="fsub">subroutine</span> log_normal_discrete(<span class="out">x</span>, <span class="out">prob</span>, <span class="opt">mu</span>, <span class="opt">sigma</span>)
+</pre>
+<h4><span class="fsub2">Description:</span></h4>
+<p>This subroutine calculates the nodes and weights for an approximation of a one-dimensional log-normal distribution with mean (mu) and variance (sigma^2). We can use these nodes and weights, for example, to calculate moments as<br />
+$$<br />
+Ebig[f(x)big] = int_{-infty}^infty frac{1}{sqrt{2pitilde sigma^2}} cdot expleft[-frac{1}{2}cdot left(frac{log(x)-tilde mu}{tilde sigma}right)^2right] cdot f(x)  dx approx sum_{i=0}^n w_i cdot f(x_i)<br />
+$$<br />
+with<br />
+$$<br />
+tilde sigma^2 = logleft(1 + frac{sigma^2}{mu^2}right) quad text{and} quad tilde mu = log(mu) &#8211; frac{tilde sigma^2}{2}.<br />
+$$<br />
+It therefore uses the Gauss-Hermite quadrature method. </p>
+<h4><span class="out">Output arguments:</span></h4>
+<ul style="list-style: none;">
+<li><code><span class="out">real*8 :: x(:)</span></code><br />
+A one-dimensional array into which the subroutine stores the nodes for the Gauss-Hermite approximation.</li>
+<li><code><span class="out">real*8 :: prob(:)</span></code><br />
+A one-dimensional array into which the subroutine stores the weights or probabilities for the Gauss-Hermite approximation. Note that <code> prob(:)</code> needs to have exactly the same size as <code>x(:)</code>.</li>
+</ul>
+<h4><span class="opt">Optional arguments:</span></h4>
+<ul style="list-style: none;">
+<li><code><span class="opt">real*8 :: mu</span></code><br />
+The mean (mu) of the log-normally distributed random variable. If not present, the mean is set to a value of (e^{0.5}). Note that this input variable needs to be positive.</li>
+<li><code><span class="opt">real*8 :: sigma</span></code><br />
+The variance (sigma^2) of the log-normally distributed random variable. If not present, the variance is set to a value of (ecdot (e-1)). This input value must be greater than or equal to zero, otherwise the subroutine throws an error message.</li>
+</ul>
+<h2>References</h2>
+<ul>
+<li>For further reading refer to:
+<ul style="list-style: circle;">
+<li>Miranda, M. &#038; Fackler, P. (2002). <span style="font-style: italic">Applied Computational Economics and Finance</span>. Cambridge: MIT Press.
+<li>Stoer, J. &#038; Bulirsch, R. (2002). <span style="font-style: italic">Introduction to Numerical Analysis</span>. New York: Springer Text in Applied Mathematics.</li>
+<li>Press, W.H., Teukolsky, S.A., Vetterling, W.T. &#038; Flannery, B.P. (1992). <span style="font-style: italic">Numerical Recipes in Fortran 90: The Art of Parallel Scientific Computing</span>, 2nd edition. Cambridge: Cambridge Univeristy Press.</li>
+</ul>
+</li>
+<li>This routine is used in the following programs:
+<ul style="list-style: circle;">
+<li><code>prog05_02.f90</code></li>
+<li><code>prog05_03.f90</code></li>
+<li><code>prog05_04.f90</code></li>
+<li><code>prog05_05.f90</code></li>
+</ul>
+</li>
+</ul>

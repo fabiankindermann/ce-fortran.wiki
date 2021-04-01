@@ -1,0 +1,34 @@
+<pre>
+<span class="fsub">subroutine</span> grid_Cons_Cheb(<span class="out">a</span>, <span class="inp">left</span>, <span class="inp">right</span>)
+</pre>
+<h4><span class="fsub2">Description:</span></h4>
+<p>Creates (n+1) Chebychev nodes or gridpoints ({x_0, x_1, ldots, x_n}) on the interval ([a, b]) according to the formula<br />
+$$<br />
+x_i = frac{a+b}{2} + frac{b-a}{2} cdot cosleft(frac{2(n-i) + 1}{2n+2}cdotpiright)  quad text{for} quad i = 0, 1, ldots, n.<br />
+$$</p>
+<h4><span class="inp">Input arguments:</span></h4>
+<ul style="list-style: none;">
+<li><code><span class="inp">real*8 :: left</span></code><br />
+The left interval endpoint, corresponds to (a).</li>
+<li><code><span class="inp">real*8 :: right</span></code><br />
+The right interval endpoint, corresponds to (b).</li>
+</ul>
+<h4><span class="out">Output arguments:</span></h4>
+<ul style="list-style: none;">
+<li><code><span class="out">real*8 :: a(:)</span></code><br />
+A one-dimensional array of arbitrary length. The subroutine fills up this array with the respective gridpoints.</li>
+</ul>
+<h2>References</h2>
+<ul>
+<li>For further reading refer to:
+<ul style="list-style: circle;">
+<li>Süli, E. &#038; Mayers, D. F. (2003). <span style="font-style: italic">An Introduction to Numerical Analysis</span>. Cambridge: Cambridge University Press.</li>
+<li>Powell, M.J.D. (1996). <span style="font-style: italic">Approximation Theory and Methods</span>. Cambridge: Cambridge University Press.</li>
+</ul>
+</li>
+<li>This routine is used in the following programs:
+<ul style="list-style: circle;">
+<li><code>prog02_17.f90</code></li>
+</ul>
+</li>
+</ul>

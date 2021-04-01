@@ -1,0 +1,12 @@
+[**HOME**](Home)
+» [Toolbox Documentation](Toolbox-Documentation)
+» **Monte carlo-simulation**  
+- [`simulate_uniform`](simulate_uniform)
+- [`simulate_normal`](simulate_normal)
+- [`simulate_log_normal`](simulate_log_normal)
+- [`simulate_Gamma`](simulate_Gamma)
+- [`simulate_beta`](simulate_beta)
+- [`simulate_bernoulli`](simulate_bernoulli)
+- [`simulate_binomial`](simulate_binomial)
+- [`simulate_AR`](simulate_AR)
+- [`init_random_seed`](init_random_seed)

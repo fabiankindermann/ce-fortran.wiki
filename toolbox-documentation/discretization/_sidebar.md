@@ -1,0 +1,12 @@
+[**HOME**](Home)
+» [Toolbox Documentation](Toolbox-Documentation)
+» **Discretization of-continuous-intervals**  
+- [`grid_Cons_Equi`](grid_Cons_Equi)
+- [`grid_Val_Equi`](grid_Val_Equi)
+- [`grid_Inv_Equi`](grid_Inv_Equi)
+- [`grid_Cons_Cheb`](grid_Cons_Cheb)
+- [`grid_Val_Cheb`](grid_Val_Cheb)
+- [`grid_Inv_Cheb`](grid_Inv_Cheb)
+- [`grid_Cons_Grow`](grid_Cons_Grow)
+- [`grid_Val_Grow`](grid_Val_Grow)
+- [`grid_Inv_Grow`](grid_Inv_Grow)

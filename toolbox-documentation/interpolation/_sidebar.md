@@ -1,0 +1,11 @@
+[**HOME**](Home)
+» [Toolbox Documentation](Toolbox-Documentation)
+» **Interpolation**  
+- [`poly_interpol`](poly_interpol)
+- [`linint_Equi`](linint_Equi)
+- [`linint_Cheb`](linint_Cheb)
+- [`linint_Grow`](linint_Grow)
+- [`linint_Gen`](linint_Gen)
+- [`spline`](spline)
+- [`spline_interp`](spline_interp)
+- [`spline_eval`](spline_eval)

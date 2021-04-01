@@ -1,0 +1,37 @@
+<pre>
+<span class="fsub">subroutine</span> linint_Cheb(<span class="inp">x</span>, <span class="inp">left</span>, <span class="inp">right</span>, <span class="inp">n</span>, <span class="out">il</span>, <span class="out">ir</span>, <span class="out">phi</span>)
+</pre>
+<h4><span class="fsub2">Description:</span></h4>
+<p>This subroutine calculates nodes and weights for the linear interpolation of data ({y_i}_{i=0}^n) that is located on an Chebychev grid of nodes ({x_i}_{i=0}^n), see <a href="https://www.ce-fortran.com/grid_cons_cheb/">grid_Cons_Cheb</a>. It therefore calculates the indices of a left and right gridpoints (i_l) and (i_r) as well as an interpolation weight (varphi), so that we can calculate the linear interpolant as<br />
+$$<br />
+y = varphicdot y_{i_l} + (1-varphi) cdot y_{i_r}.<br />
+$$</p>
+<h4><span class="inp">Input arguments:</span></h4>
+<ul style="list-style: none;">
+<li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
+The point(s) where to evaluate the interpolating polynomial. This can be either a scalar or a one-dimensional array of arbitrary size. In the latter case, the polynomial is evaluated at each point supplied in the array <code>x</code>.</p>
+<li><code><span class="inp">real*8 :: left</span></code><br />
+The left interval endpoint of the Chebychev grid ({x_i}_{i=0}^n).</li>
+<li><code><span class="inp">real*8 :: right</span></code><br />
+The right interval endpoint of the Chebychev grid ({x_i}_{i=0}^n).</li>
+<li><code><span class="inp">integer :: n</span></code><br />
+The number of gridpoints the Chebychev grid is made up of.</li>
+</ul>
+<h4><span class="out">Output arguments:</span></h4>
+<ul style="list-style: none;">
+<li><code><span class="out">integer :: il</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">integer :: il(:)</span></code><br />
+The left interpolation node(s) (i_l). If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
+<li><code><span class="out">integer :: ir</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">integer :: ir(:)</span></code><br />
+The right interpolation node(s) (i_r). If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
+<li><code><span class="out">real*8 :: phi</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="out">real*8 :: phi(:)</span></code><br />
+The interpolation weight(s) (phi). If the input value <code>x</code> is a scalar, this needs to be a scalar. If <code>x</code> is a one-dimensional array, this also needs to be a one-dimensional array with exactly the same length.</li>
+</ul>
+<h2>References</h2>
+<ul>
+<li>For further reading refer to:
+<ul style="list-style: circle;">
+<li>Süli, E. &#038; Mayers, D. F. (2003). <span style="font-style: italic">An Introduction to Numerical Analysis</span>. Cambridge: Cambridge University Press.</li>
+<li>Powell, M.J.D. (1996). <span style="font-style: italic">Approximation Theory and Methods</span>. Cambridge: Cambridge University Press.</li>
+</ul>
+</li>
+</ul>
