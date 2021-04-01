@@ -1,0 +1,69 @@
+#/bin/bash
+
+# delete all subfolders
+rm -r -- ./*/
+
+touch "Toolbox-Documentation.md"
+touch "_sidebar.md"
+
+echo "[**HOME**](Home)  " >> "_sidebar.md"
+echo "» **Toolbox Documentation**  " >> "_sidebar.md"
+
+# go through structure file one-by-one
+while read line; do	
+
+    if [ "${line:0:1}" == "-" ] 
+    then
+
+        # draw respective site from ce-fortran
+        url="https://www.ce-fortran.com/${line:2}/"
+        curl -o "${folder}/${line:2}.html" --silent  "$url"
+        writeit=0
+
+        # add entry to overview file
+        echo "- [\`${line:2}\`](${line:2})" >> "$folder/$file.md"
+        echo "- [\`${line:2}\`](${line:2})" >> "$folder/_sidebar.md"
+
+        # create subfile
+        touch "${folder}/${line:2}.md"
+        while read linein; do	
+
+            if [[ ${linein} == *'<p><a href="https://www.ce-fortran.com/toolbox-documentation/">&larr; back</a></p>'* ]]
+            then
+                writeit=0
+            fi
+
+            if [ ${writeit} -eq 1 ]
+            then
+                echo "${linein}" >> "${folder}/${line:2}.md"
+            fi
+
+            if [[ ${linein} == *'<div class="entry-content">'* ]]
+            then
+                writeit=1
+            fi
+        done < "${folder}/${line:2}.html"
+        rm -f "${folder}/${line:2}.html"
+
+    else
+        # extract file and folder
+        file=$(sed -e 's/[a-zA-Z0-9-]*(//' -e 's/)//' <<< "$line")
+        folder=$(sed 's/([a-zA-Z0-9-]*)//' <<< "$line")
+        mkdir -p $folder
+
+        # generate overview file
+        touch "$folder/$file.md"
+
+        # generate sidebar in subfolder
+        sidebar=$(sed -e 's/-/ /' <<< "$file")
+        touch "$folder/_sidebar.md"
+        echo "[**HOME**](Home)  " >>  "$folder/_sidebar.md"
+        echo "» [Toolbox Documentation](Toolbox-Documentation)  " >> "$folder/_sidebar.md"        
+        echo "» **$sidebar**  " >> "$folder/_sidebar.md"
+
+        # add to regular sidebar and overview file
+        echo "- [$sidebar]($file)" >> "_sidebar.md"
+        echo "- [$sidebar]($file)" >> "Toolbox-Documentation.md"
+    fi
+    
+done < "structure.txt"

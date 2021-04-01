@@ -1,0 +1,81 @@
+matrix-tools(Matrix-operations)
+- lu_dec
+- lu_solve
+- lu_invert
+- cholesky
+root-finding(Root-finding)
+- fzero
+- settol_root
+- setiter_root
+optimization(Optimization)
+- fminsearch
+- settol_min
+- setiter_min
+linear-programming(Linear-Programming-with-constraints)
+- solve_lin
+integration-discretization(Integration-methods-and-discretization-of-normal-distributions)
+- legendre
+- normal_discrete1
+- normal_discrete2
+- log_normal_discrete1
+- log_normal_discrete2
+- discretize_AR
+probabilites-distributions(Probabilities-and-distributions)
+- uniformPDF
+- uniformCDF
+- uniformCDF_Inv
+- normalPDF
+- normalCDF
+- normalCDF_Inv
+- log_normalPDF
+- log_normalCDF
+- log_normalCDF_Inv
+- GammaPDF
+- GammaCDF
+- betaPDF
+- betaCDF
+- bernoulliPDF
+- bernoulliCDF
+- binomialPDF
+- binomialCDF
+- binomial_coefficient
+monte-carlo(Monte-carlo-simulation)
+- simulate_uniform
+- simulate_normal
+- simulate_log_normal
+- simulate_Gamma
+- simulate_beta
+- simulate_bernoulli
+- simulate_binomial
+- simulate_AR
+- init_random_seed
+discretization(Discretization-of-continuous-intervals)
+- grid_Cons_Equi
+- grid_Val_Equi
+- grid_Inv_Equi
+- grid_Cons_Cheb
+- grid_Val_Cheb
+- grid_Inv_Cheb
+- grid_Cons_Grow
+- grid_Val_Grow
+- grid_Inv_Grow
+interpolation(Interpolation)
+- poly_interpol
+- linint_Equi
+- linint_Cheb
+- linint_Grow
+- linint_Gen
+- spline
+- spline_interp
+- spline_eval
+plotting(Plotting)
+- plot
+- plot_hist_auto
+- plot_hist_manu
+- execplot
+- plot3d_line
+- plot3d_surf
+others(Other-useful-routines)
+- sort
+- tic
+- toc
