@@ -3,7 +3,6 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-<br/>
 <img src="https://render.githubusercontent.com/render/math?math=F(x) = \frac{1}{2} \cdot \left[1 + \text{erf}\left(\frac{x-\mu}{\sqrt{2\sigma^2}}\right)\right] \enspace \text{with} \enspace \text{erf}(x) = \frac{2}{\sqrt{\pi}}\cdot \int_{-\infty}^{x} e^{-t^2}\ dt">
 <br/>
 of the normal distribution with mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> and variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2">.</p>

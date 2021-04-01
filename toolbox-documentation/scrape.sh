@@ -48,7 +48,6 @@ while read line; do
                     # enter or exit math mode
                     if [ $mathmode -eq 0 ]
                     then
-                        printf '<br/>\n' >> "${folder}/${line:2}.md"
                         printf "%s" "<img src=\"https://render.githubusercontent.com/render/math?math=" >> "${folder}/${line:2}.md"
                         mathmode=1
                     else

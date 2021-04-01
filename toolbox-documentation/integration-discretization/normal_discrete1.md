@@ -4,7 +4,6 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for an approximation of a one-dimensional normal distribution with mean <img src="https://render.githubusercontent.com/render/math?math=\mu"> and variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2">. We can use these nodes and weights, for example, to calculate moments as<br />
-<br/>
 <img src="https://render.githubusercontent.com/render/math?math=E\big[f(x)\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{x-\mu}{\sigma}\right)^2\right] \cdot f(x)\ dx\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i).">
 <br/>
 It therefore uses the Gauss-Hermite quadrature method. </p>

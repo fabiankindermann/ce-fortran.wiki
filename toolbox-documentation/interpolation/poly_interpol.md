@@ -3,7 +3,6 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Interpolates the (arbitrary) data pairs <img src="https://render.githubusercontent.com/render/math?math=\{(x_i, y_i)\}_{i=0}^n"> by a polynomial of degree <img src="https://render.githubusercontent.com/render/math?math=n">, so that<br />
-<br/>
 <img src="https://render.githubusercontent.com/render/math?math=y_i = \sum_{k=0}^n \beta_k\cdot x_i^k \quad \text{for all} \quad i = 0, \ldots, n">
 <br/>
 with suitable coefficients <img src="https://render.githubusercontent.com/render/math?math=\beta_k">. The function evaluates the interpolating polynomial at the supplied value(s) <img src="https://render.githubusercontent.com/render/math?math=x">.</p>

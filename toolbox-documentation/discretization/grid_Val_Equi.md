@@ -3,7 +3,6 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Applies the gridpoint formula<br />
-<br/>
 <img src="https://render.githubusercontent.com/render/math?math=a + \frac{b-a}{n} \cdot x \quad \text{for} \quad x \in [0; n]">
 <br/>
 for <img src="https://render.githubusercontent.com/render/math?math=n+1"> equally spaced nodes on the interval <img src="https://render.githubusercontent.com/render/math?math=[a, b]">. If <img src="https://render.githubusercontent.com/render/math?math=x"> is equal to an integer value in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; n]">, the function returns the values of the respective gridpoints that the subroutine <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a> would create. If <img src="https://render.githubusercontent.com/render/math?math=x"> lies in between integer values, the function will return a value in between two gridpoints according to the above formula.</p>

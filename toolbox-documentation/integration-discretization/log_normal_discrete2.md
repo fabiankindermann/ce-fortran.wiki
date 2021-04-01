@@ -4,7 +4,6 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for an approximation of a two-dimensional log-normal distribution with mean<br />
-<br/>
 <img src="https://render.githubusercontent.com/render/math?math=\mu = \begin{bmatrix} \mu_1\\ \mu_2\end{bmatrix} \quad \text{and} \quad \Sigma = \begin{bmatrix} \sigma_1^2 &#038; \rho \sigma_1 \sigma_2\\ \rho \sigma_1 \sigma_2 &#038; \sigma_2^2\end{bmatrix}.">
 <br/>
 The use of this subroutine is very similar to the use of <code>normal_discrete (two-dimensional)</code> and <code>log_normal_discrete (one-dimensional)</code>.</p>

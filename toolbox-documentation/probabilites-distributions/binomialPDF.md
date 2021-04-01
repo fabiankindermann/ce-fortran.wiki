@@ -3,7 +3,6 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability mass function<br />
-<br/>
 <img src="https://render.githubusercontent.com/render/math?math=f(k) = \begin{cases}\begin{pmatrix}n\\ k\end{pmatrix}\cdot p^k\cdot (1-p)^{n-k} &#038; \text{for } k \in \{0, 1, \ldots, n\}\\0 &#038; \text{otherwise}\end{cases}">
 <br/>
 of the binomial distribution with <img src="https://render.githubusercontent.com/render/math?math=n"> draws and a probability <img src="https://render.githubusercontent.com/render/math?math=p"> to draw a value of <img src="https://render.githubusercontent.com/render/math?math=1">.</p>
