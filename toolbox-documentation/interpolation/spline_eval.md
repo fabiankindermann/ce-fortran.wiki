@@ -25,7 +25,7 @@ The right interval endpoint of the (equidistant or growing) grid <img src="https
 <li><code><span class="opt">real*8 :: growth</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code><br />
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
@@ -50,7 +50,7 @@ The right interval endpoint of the (equidistant or growing) grid <img src="https
 <li><code><span class="opt">real*8 :: growth(2)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code><br />
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
@@ -75,7 +75,7 @@ The right interval endpoint of the (equidistant or growing) grid <img src="https
 <li><code><span class="opt">real*8 :: growth(3)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code><br />
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
@@ -100,7 +100,7 @@ The right interval endpoint of the (equidistant or growing) grid <img src="https
 <li><code><span class="opt">real*8 :: growth(4)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code><br />
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
@@ -125,7 +125,7 @@ The right interval endpoint of the (equidistant or growing) grid <img src="https
 <li><code><span class="opt">real*8 :: growth(5)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code><br />
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
@@ -150,7 +150,7 @@ The right interval endpoint of the (equidistant or growing) grid <img src="https
 <li><code><span class="opt">real*8 :: growth(6)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code><br />
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
@@ -175,7 +175,7 @@ The right interval endpoint of the (equidistant or growing) grid <img src="https
 <li><code><span class="opt">real*8 :: growth(7)</span></code><br />
 If the gridpoints for which the interpolation data are supplied have a growing distance, you can supply the growth rate for each dimension through this optional variable. If nothing is passed to the function, it will assume that the interpolation nodes are equidistant.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: spline</code><br />
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>

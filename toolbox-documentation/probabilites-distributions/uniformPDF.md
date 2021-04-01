@@ -17,7 +17,7 @@ The left endpoint of the interval on which the distribution exists. If not prese
 <li><code><span class="opt">real*8 :: b</span></code><br />
 The right endpoint of the interval on which the distribution exists. If not present, the function uses <code>b = 1</code>. Note that <img src="https://render.githubusercontent.com/render/math?math=b \geq a"> needs to hold, otherwise the function throws an error message.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: uniformPDF</code><br />
 The value of the density at <code>x</code>.</li>

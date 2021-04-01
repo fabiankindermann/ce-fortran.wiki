@@ -12,7 +12,7 @@ The point where to evaluate the cumulative distribution function of the Bernoull
 <li><code><span class="inp">real*8 :: p</span></code><br />
 The probability that a value of <img src="https://render.githubusercontent.com/render/math?math=1"> is drawn. Note that this input parameter needs to be in the interval <img src="https://render.githubusercontent.com/render/math?math=[0; 1]">.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: bernoulliCDF</code><br />
 The value of the cumulative distribution function at <code>k</code>.</li>

@@ -18,7 +18,7 @@ The mean of the distribution. If not present, the function uses <code>mu = 0</co
 <li><code><span class="opt">real*8 :: sigma</span></code><br />
 The variance <img src="https://render.githubusercontent.com/render/math?math=\sigma^2"> of the distribution. If not present, the function uses <code>sigma = 1</code>. Note that this input variable needs to be strictly greater than zero.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: normalCDF_Inv</code><br />
 The value of the inverse of the cumulative distribution function at <code>x</code>.</li>

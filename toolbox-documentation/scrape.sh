@@ -42,7 +42,7 @@ while read line; do
             # extract
             if [ ${writeit} -eq 1 ]
             then
-                if [[ ${linein} == '$$<br />' ]]
+                if [[ ${linein} == '$$<'* ]]
                 then
 
                     # enter or exit math mode
@@ -60,11 +60,12 @@ while read line; do
                     lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' <<< ${linein})
                     lineout=$(sed -e 's/\\(/<img src=\"https:\/\/render.githubusercontent.com\/render\/math?math=/g' <<< ${lineout})
                     lineout=$(sed -e 's/\\)/\">/g' <<< ${lineout})
+                    lineout=$(sed -e 's/style=\"color: #eeeeee\"//g' <<< ${lineout})
 
                     # delete <br /> from math mode
                     if [ $mathmode -eq 1 ]
                     then
-                        lineout=$(sed -e 's/<br \/>//g' <<< ${lineout})
+                        lineout=$(sed -e 's/<br \/>//g' -e 's/&#8211;/-/g' <<< ${lineout})
                         printf "%s" "$lineout" >> "${folder}/${line:2}.md"
                     else
                         printf "%s\n" "$lineout" >> "${folder}/${line:2}.md"

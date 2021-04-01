@@ -16,7 +16,7 @@ The right interval endpoint, corresponds to <img src="https://render.githubuserc
 <li><code><span class="inp">integer :: n</span></code><br />
 The number of gridpoints to use, corresponds to <img src="https://render.githubusercontent.com/render/math?math=n"> and defines the interval <img src="https://render.githubusercontent.com/render/math?math=[0; n]">.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: grid_Val_Equi </code><br />
 The value of the equidistant gridpoint formula at point <code>x</code>.</li>

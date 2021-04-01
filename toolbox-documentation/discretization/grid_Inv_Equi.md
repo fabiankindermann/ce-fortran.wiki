@@ -18,7 +18,7 @@ The right interval endpoint, corresponds to <img src="https://render.githubuserc
 <li><code><span class="inp">integer :: n</span></code><br />
 The number of gridpoints to use, corresponds to <img src="https://render.githubusercontent.com/render/math?math=n">.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span></h2>
+<h2><span >Return Value:</span></h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: grid_Inv_Equi</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: grid_Inv_Equi(:)</code><br />
 The index of the equidistant gridpoint <code>i</code>. This is a scalar if <code>x</code> is a scalar and a one-dimensional array if <code>x</code> is an array.</li>

@@ -14,7 +14,7 @@ A one-dimensional array containing the nodes at which the interpolation data is 
 <li><code><span class="inp">real*8 :: yi(:)</span></code><br />
 A one-dimensional array containing the interpolation data at the nodes <code>xi</code>. This input variable needs to have the same length as <code>xi</code>.</li>
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span> </h2>
+<h2><span >Return Value:</span> </h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: poly_interpol</code> &nbsp;&nbsp; or &nbsp;&nbsp; <code>real*8 :: poly_interpol(:)</code><br />
 The value of the interpolating polynomial at the point(s) supplied in <code>x</code>. This is a scalar if x is a scalar and a one-dimensional array if x is an array.</li>

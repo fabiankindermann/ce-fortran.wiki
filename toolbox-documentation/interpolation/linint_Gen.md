@@ -17,7 +17,7 @@ A one-dimensional array containing the interpolation data at the nodes <code>xi<
 <li><code><span class="opt">integer :: istart_in</span></code><br />
 If you have a good guess of a gridpoint <img src="https://render.githubusercontent.com/render/math?math=x_i"> that is very closely located to the interpolation point <code>x</code>, you can supply its index <img src="https://render.githubusercontent.com/render/math?math=i"> through this optional input variable. By doing so, you can speed up the process of interpolation significantly.
 </ul>
-<h2><span style="color: #eeeeee">Return Value:</span> </h2>
+<h2><span >Return Value:</span> </h2>
 <ul style="list-style: none;">
 <li><code>real*8 :: linint_Gen</code><br />
 The value of the interpolating piecewise linear function at the point supplied in <code>x</code>.</li>
