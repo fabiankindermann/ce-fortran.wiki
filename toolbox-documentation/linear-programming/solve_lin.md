@@ -4,7 +4,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine applies the simplex algorithm to solve a linear programming problem of the form<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\begin{split}\min_{x \in \mathbb{R}^{n}} \enspace &#038;c^T \cdot x\\\text{s.t.}\enspace &#038;A_1 \cdot x \ \leq \ b_1\\&#038;A_2 \cdot x \ \geq \ b_2\\&#038;A_3 \cdot x \ =\ b_3.\end{split}"/></p>
+<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\begin{align*}
+\min_{x \in \mathbb{R}^{n}} \enspace &c^T \cdot x\\\text{s.t.}\enspace &A_1 \cdot x \ \leq \ b_1\\&A_2 \cdot x \ \geq \ b_2\\&A_3 \cdot x \ =\ b_3.
+\end{align*}"/></p>
 We thereby have<br />
 <p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?c \in \mathbb{R}^n \ ,\ A_1 \in \mathbb{R}^{m_1\times n} \ ,\ b_1 \in \mathbb{R}^{m_1} \ ,\ A_2 \in \mathbb{R}^{m_2\times n} \ ,\ b_2 \in \mathbb{R}^{m_2} \ ,\ A_3 \in \mathbb{R}^{m_3\times n} \ ,\ b_3 \in \mathbb{R}^{m_3}."/></p>
 Next to the coefficient vector <img src="https://latex.codecogs.com/svg.latex?c"/>, the input to this subroutine is a stacked matrix and a stacked vector<br />
