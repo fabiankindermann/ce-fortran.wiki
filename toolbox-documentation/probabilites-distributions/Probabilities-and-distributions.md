@@ -1,18 +1,18 @@
-- [`uniformPDF`](uniformPDF)
-- [`uniformCDF`](uniformCDF)
-- [`uniformCDF_Inv`](uniformCDF_Inv)
-- [`normalPDF`](normalPDF)
-- [`normalCDF`](normalCDF)
-- [`normalCDF_Inv`](normalCDF_Inv)
-- [`log_normalPDF`](log_normalPDF)
-- [`log_normalCDF`](log_normalCDF)
-- [`log_normalCDF_Inv`](log_normalCDF_Inv)
-- [`GammaPDF`](GammaPDF)
-- [`GammaCDF`](GammaCDF)
-- [`betaPDF`](betaPDF)
-- [`betaCDF`](betaCDF)
-- [`bernoulliPDF`](bernoulliPDF)
-- [`bernoulliCDF`](bernoulliCDF)
-- [`binomialPDF`](binomialPDF)
-- [`binomialCDF`](binomialCDF)
-- [`binomial_coefficient`](binomial_coefficient)
+- [`uniformPDF`](uniformPDF): Probability density function of a uniform distribution
+- [`uniformCDF`](uniformCDF): Cumulative distribution function of a uniform distribution
+- [`uniformCDF_Inv`](uniformCDF_Inv): Inverse cumulative distribution function of a uniform distribution
+- [`normalPDF`](normalPDF): Probability density function of a normal distribution
+- [`normalCDF`](normalCDF): Cumulative distribution function of a normal distribution
+- [`normalCDF_Inv`](normalCDF_Inv): Inverse cumulative distribution function of a normal distribution
+- [`log_normalPDF`](log_normalPDF): Probability density function of a log-normal distribution
+- [`log_normalCDF`](log_normalCDF): Cumulative distribution function of a log-normal distribution
+- [`log_normalCDF_Inv`](log_normalCDF_Inv): Inverse cumulative distribution function of a log-normal distribution
+- [`GammaPDF`](GammaPDF): Probability density function of a Gamma distribution
+- [`GammaCDF`](GammaCDF): Cumulative distribution function of a Gamma distribution
+- [`betaPDF`](betaPDF): Probability density function of a beta distribution
+- [`betaCDF`](betaCDF): Cumulative distribution function of a beta distribution
+- [`bernoulliPDF`](bernoulliPDF): Probability density function of a Bernoulli distribution
+- [`bernoulliCDF`](bernoulliCDF): Cumulative distribution function of a Bernoulli distribution
+- [`binomialPDF`](binomialPDF): Probability density function of a binomial distribution
+- [`binomialCDF`](binomialCDF): Cumulative distribution function of a binomial distribution
+- [`binomial_coefficient`](binomial_coefficient): Calculates binomial coefficients
