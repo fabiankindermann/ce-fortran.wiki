@@ -5,8 +5,7 @@
 <p>This function interpolates the data <img src="https://latex.codecogs.com/svg.latex?\{y_i\}_{i=0}^n"/> that is located on either an equidistant grid of nodes or one with nodes of growing distance <img src="https://latex.codecogs.com/svg.latex?\{x_i\}_{i=0}^n"/>, see <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a> or <a href="https://www.ce-fortran.com/grid_cons_grow/">grid_Cons_Grow</a>. It therefore uses a piecewise third order polynomial or spline function. Note that this function can interpolate data from one up to seven dimensions. If interpolation data is supplied for more than one dimension, it must be located on a rectilinear grid that is created from the Tensor product of equidistant or growing nodes along each dimension. More specifically, for interpolation in <img src="https://latex.codecogs.com/svg.latex?m"/> dimension, the interpolation data is<br />
 <p align="center"><img src="https://latex.codecogs.com/svg.latex?(x_{i_1}^1, x_{i_2}^2, \ldots, x_{i_m}^m, y_{i_1, i_2, \ldots, i_m}) \\ \hspace*{3cm} \text{for} \ i_1 = 0, \ldots, n_1, \ i_2 = 0, \ldots, n_2\ \ldots \ i_m = 0, \ldots, n_m."/></p>
 Along each dimension <img src="https://latex.codecogs.com/svg.latex?k = 1, \ldots, m"/>, the points <img src="https://latex.codecogs.com/svg.latex?\{x_i^k\}_{i=0}^{n_k}"/> form an equidistant or growing grid. Click on the respective number of dimensions you want to use for interpolation in order to get a description of the input variables needed for this function.</p>
-<ul>
-<li><button class="expandible" data-toggle="collapse" data-target="#item1">One-dimensional spline interpolation</button>
+<h1>One-dimensional spline interpolation</h1>
 <div id="item1" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -30,8 +29,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a scalar and a one-dimensional array if <code>x</code> is an array.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item2">Two-dimensional spline interpolation</button>
+<h1>Two-dimensional spline interpolation</h1>
 <div id="item2" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -55,8 +53,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item3">Three-dimensional spline interpolation</button>
+<h1>Three-dimensional spline interpolation</h1>
 <div id="item3" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -80,8 +77,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item4">Four-dimensional spline interpolation</button>
+<h1>Four-dimensional spline interpolation</h1>
 <div id="item4" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -105,8 +101,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item5">Five-dimensional spline interpolation</button>
+<h1>Five-dimensional spline interpolation</h1>
 <div id="item5" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -130,8 +125,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item6">Six-dimensional spline interpolation</button>
+<h1>Six-dimensional spline interpolation</h1>
 <div id="item6" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -155,8 +149,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item7">Seven-dimensional spline interpolation</button>
+<h1>Seven-dimensional spline interpolation</h1>
 <div id="item7" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -180,7 +173,6 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point(s) supplied in <code>x</code>. This is a scalar if <code>x</code> is a one-dimensional array (i.e. it only represents one point) and a one-dimensional array if <code>x</code> is a two-dimensional array.</li>
 </ul>
 </div>
-</li>
 </ul>
 <h2>References</h2>
 <ul>
@@ -191,4 +183,3 @@ The value of the interpolating spline function at the point(s) supplied in <code
 <li>Habermann, C. &#038; Kindermann, F. (2007). Multidimensional spline interpolation: Theory and applications. <span style="font-style: italic">Computational Economics</span>, 30(2), 153-169.</li>
 </ul>
 </li>
-</ul>
