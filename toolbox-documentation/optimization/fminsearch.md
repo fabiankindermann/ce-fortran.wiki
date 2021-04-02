@@ -4,7 +4,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine finds the minimum of a one or multi-dimensional function <img src="https://latex.codecogs.com/svg.latex?f: \mathbb{R}^n \rightarrow \mathbb{R}"/>, meaning that it searches for a value <img src="https://latex.codecogs.com/svg.latex?x_{min} \in \mathbb{R}^n"/> such that<br/> 
-<p align="center><img src="https://latex.codecogs.com/svg.latex?f(x_{min}) = \min_{x \in \mathbb{R}^n}\enspace f(x)."/></p><br/>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?f(x_{min}) = \min_{x \in \mathbb{R}^n}\enspace f(x)."/></p>
 Note that in order to find the maximum of a function, you can just search for the minimum of <img src="https://latex.codecogs.com/svg.latex?-f(x)"/>. Note further that if the function <img src="https://latex.codecogs.com/svg.latex?f"/> has multiple local minima, there is no guarantee that <code>fminsearch</code> will find the global minimum of this function. For solving global minima problems, more sophisticated methods are needed.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
