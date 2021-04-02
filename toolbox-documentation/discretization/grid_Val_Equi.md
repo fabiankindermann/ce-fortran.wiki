@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Applies the gridpoint formula<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?a + \frac{b-a}{n} \cdot x \quad \text{for} \quad x \in [0; n]"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?a + \frac{b-a}{n} \cdot x \quad \text{for} \quad x \in [0; n]"/></p>
 for <img src="https://latex.codecogs.com/svg.latex?n+1"/> equally spaced nodes on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/>. If <img src="https://latex.codecogs.com/svg.latex?x"/> is equal to an integer value in the interval <img src="https://latex.codecogs.com/svg.latex?[0; n]"/>, the function returns the values of the respective gridpoints that the subroutine <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a> would create. If <img src="https://latex.codecogs.com/svg.latex?x"/> lies in between integer values, the function will return a value in between two gridpoints according to the above formula.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

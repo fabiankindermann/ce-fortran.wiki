@@ -3,9 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \frac{1}{B(p, q)} \cdot \int_0^x t^{p-1}\cdot (1-t)^{q-1}\ dt \quad \text{with} \quad x \in [0; 1]"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \frac{1}{B(p, q)} \cdot \int_0^x t^{p-1}\cdot (1-t)^{q-1}\ dt \quad \text{with} \quad x \in [0; 1]"/></p>
 of the beta distribution with shape parameters <img src="https://latex.codecogs.com/svg.latex?p"/> and <img src="https://latex.codecogs.com/svg.latex?q"/>. <img src="https://latex.codecogs.com/svg.latex?B(p, q)"/> denotes the beta function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?B(p, q) = \int_0^1 t^{p-1}\cdot (1-t)^{q-1}\ dt."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?B(p, q) = \int_0^1 t^{p-1}\cdot (1-t)^{q-1}\ dt."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />

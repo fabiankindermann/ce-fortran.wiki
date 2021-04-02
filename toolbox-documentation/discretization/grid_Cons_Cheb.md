@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Creates <img src="https://latex.codecogs.com/svg.latex?n+1"/> Chebychev nodes or gridpoints <img src="https://latex.codecogs.com/svg.latex?\{x_0, x_1, \ldots, x_n\}"/> on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/> according to the formula<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?x_i = \frac{a+b}{2} + \frac{b-a}{2} \cdot \cos\left(\frac{2(n-i) + 1}{2n+2}\cdot\pi\right) \quad \text{for} \quad i = 0, 1, \ldots, n."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?x_i = \frac{a+b}{2} + \frac{b-a}{2} \cdot \cos\left(\frac{2(n-i) + 1}{2n+2}\cdot\pi\right) \quad \text{for} \quad i = 0, 1, \ldots, n."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: left</span></code><br />

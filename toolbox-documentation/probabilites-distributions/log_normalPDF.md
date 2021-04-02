@@ -3,9 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?f(x) = \frac{1}{\sqrt{2\pi\tilde\sigma^2}x} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{\log(x)-\tilde \mu}{\tilde\sigma}\right)^2\right]"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?f(x) = \frac{1}{\sqrt{2\pi\tilde\sigma^2}x} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{\log(x)-\tilde \mu}{\tilde\sigma}\right)^2\right]"/></p>
 of the log-normal distribution with mean <img src="https://latex.codecogs.com/svg.latex?\mu"/> and variance <img src="https://latex.codecogs.com/svg.latex?\sigma^2"/> using<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\tilde \sigma^2 = \log\left(1 + \frac{\sigma^2}{\mu^2}\right) \quad \text{and} \quad \tilde \mu = \log(\mu) - \frac{\tilde \sigma^2}{2}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\tilde \sigma^2 = \log\left(1 + \frac{\sigma^2}{\mu^2}\right) \quad \text{and} \quad \tilde \mu = \log(\mu) - \frac{\tilde \sigma^2}{2}."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />

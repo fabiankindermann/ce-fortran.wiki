@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \frac{1}{2} \cdot \left[1 + \text{erf}\left(\frac{x-\mu}{\sqrt{2\sigma^2}}\right)\right] \enspace \text{with} \enspace \text{erf}(x) = \frac{2}{\sqrt{\pi}}\cdot \int_{-\infty}^{x} e^{-t^2}\ dt"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \frac{1}{2} \cdot \left[1 + \text{erf}\left(\frac{x-\mu}{\sqrt{2\sigma^2}}\right)\right] \enspace \text{with} \enspace \text{erf}(x) = \frac{2}{\sqrt{\pi}}\cdot \int_{-\infty}^{x} e^{-t^2}\ dt"/></p>
 of the normal distribution with mean <img src="https://latex.codecogs.com/svg.latex?\mu"/> and variance <img src="https://latex.codecogs.com/svg.latex?\sigma^2"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

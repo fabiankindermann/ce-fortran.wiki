@@ -4,9 +4,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the inverse of the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F^{-1}(x) = \exp\big(\tilde \mu + \tilde \sigma\sqrt{2}\cdot \text{erf}^{-1}\left(2x-1\right)\big) \enspace \text{for} \enspace x \in (0, 1)"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?F^{-1}(x) = \exp\big(\tilde \mu + \tilde \sigma\sqrt{2}\cdot \text{erf}^{-1}\left(2x-1\right)\big) \enspace \text{for} \enspace x \in (0, 1)"/></p>
 of the log-normal distribution with mean <img src="https://latex.codecogs.com/svg.latex?\mu"/> and variance <img src="https://latex.codecogs.com/svg.latex?\sigma^2"/> using<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\tilde \sigma^2 = \log\left(1 + \frac{\sigma^2}{\mu^2}\right) \quad \text{and} \quad \tilde \mu = \log(\mu) - \frac{\tilde \sigma^2}{2}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\tilde \sigma^2 = \log\left(1 + \frac{\sigma^2}{\mu^2}\right) \quad \text{and} \quad \tilde \mu = \log(\mu) - \frac{\tilde \sigma^2}{2}."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code><br />

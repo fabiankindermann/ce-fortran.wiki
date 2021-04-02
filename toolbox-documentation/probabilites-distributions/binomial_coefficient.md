@@ -4,7 +4,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the binomial coefficient<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\begin{pmatrix}n\\ k\end{pmatrix} = \frac{n!}{k^!\cdot(n-k)!}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\begin{pmatrix}n\\ k\end{pmatrix} = \frac{n!}{k^!\cdot(n-k)!}."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: n</span></code><br />

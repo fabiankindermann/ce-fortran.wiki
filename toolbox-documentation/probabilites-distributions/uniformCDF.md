@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \begin{cases}0 &#038; \text{for } x < a\\\frac{x-a}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\1 &#038; \text{for } x > b\end{cases}"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?F(x) = \begin{cases}0 &#038; \text{for } x < a\\\frac{x-a}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\1 &#038; \text{for } x > b\end{cases}"/></p>
 of the uniform distribution on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/> at point <img src="https://latex.codecogs.com/svg.latex?x"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

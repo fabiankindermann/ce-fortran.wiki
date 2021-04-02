@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability mass function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?f(k) = \begin{cases}1-p &#038; \text{for } k = 0\\p \enspace &#038; \text{for } k = 1\\0 &#038; \text{otherwise}\end{cases}"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?f(k) = \begin{cases}1-p &#038; \text{for } k = 0\\p \enspace &#038; \text{for } k = 1\\0 &#038; \text{otherwise}\end{cases}"/></p>
 of the Bernoulli distribution with probability <img src="https://latex.codecogs.com/svg.latex?p"/> to draw a value of <img src="https://latex.codecogs.com/svg.latex?1"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

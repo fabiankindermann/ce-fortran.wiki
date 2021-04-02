@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?f(x) = \begin{cases}\frac{1}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\0 &#038; \text{otherwise}\end{cases}"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?f(x) = \begin{cases}\frac{1}{b-a} \enspace &#038; \text{for } a \leq x \leq b\\0 &#038; \text{otherwise}\end{cases}"/></p>
 of the uniform distribution on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/> at point <img src="https://latex.codecogs.com/svg.latex?x"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

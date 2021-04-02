@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability density function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?f(x) = \frac{\beta^\alpha}{\Gamma(\alpha)} \cdot x^{\alpha-1}\cdot \exp\left(-\beta x\right)"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?f(x) = \frac{\beta^\alpha}{\Gamma(\alpha)} \cdot x^{\alpha-1}\cdot \exp\left(-\beta x\right)"/></p>
 of the Gamma distribution with shape <img src="https://latex.codecogs.com/svg.latex?\alpha"/> and rate <img src="https://latex.codecogs.com/svg.latex?\beta"/>. <img src="https://latex.codecogs.com/svg.latex?\Gamma(x)"/> denotes the complete gamma function.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

@@ -4,13 +4,13 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine applies the simplex algorithm to solve a linear programming problem of the form<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\begin{align*}
-\min_{x \in \mathbb{R}^{n}} \enspace &c^T \cdot x\\\text{s.t.}\enspace &A_1 \cdot x \ \leq \ b_1\\&A_2 \cdot x \ \geq \ b_2\\&A_3 \cdot x \ =\ b_3.
-\end{align*}"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\min_{x \in \mathbb{R}^{n}} \enspace c^T \cdot x\\"/><br/>
+<img src="https://latex.codecogs.com/svg.latex?\text{s.t.}\enspace A_1 \cdot x \leq b_1 \enspace , \enspace A_2 \cdot x \geq b_2 \enspace , \enspace A_3 \cdot x = b_3."/></p>
 We thereby have<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?c \in \mathbb{R}^n \ ,\ A_1 \in \mathbb{R}^{m_1\times n} \ ,\ b_1 \in \mathbb{R}^{m_1} \ ,\ A_2 \in \mathbb{R}^{m_2\times n} \ ,\ b_2 \in \mathbb{R}^{m_2} \ ,\ A_3 \in \mathbb{R}^{m_3\times n} \ ,\ b_3 \in \mathbb{R}^{m_3}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?c \in \mathbb{R}^n ,\ A_1 \in \mathbb{R}^{m_1\times n} ,\ b_1 \in \mathbb{R}^{m_1} ,"/><br>
+<img src="https://latex.codecogs.com/svg.latex?A_2 \in \mathbb{R}^{m_2\times n} ,\ b_2 \in \mathbb{R}^{m_2} ,\ A_3 \in \mathbb{R}^{m_3\times n} ,\ b_3 \in \mathbb{R}^{m_3}."/></p>
 Next to the coefficient vector <img src="https://latex.codecogs.com/svg.latex?c"/>, the input to this subroutine is a stacked matrix and a stacked vector<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?A = \begin{bmatrix} A_1\\ A_2\\ A_3\end{bmatrix} \quad \text{and} \quad b = \begin{bmatrix} b_1\\ b_2\\ b_3\end{bmatrix}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?A = \begin{bmatrix} A_1\\ A_2\\ A_3\end{bmatrix} \quad \text{and} \quad b = \begin{bmatrix} b_1\\ b_2\\ b_3\end{bmatrix}."/></p>
 Note that the matrix and vector need to be stacked in exactly this order, meaning first the set of lower than or equality constraints, then the set of greater than or equality constraints and last the strict equality constraints.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

@@ -4,7 +4,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for an approximation of a one-dimensional normal distribution with mean <img src="https://latex.codecogs.com/svg.latex?\mu"/> and variance <img src="https://latex.codecogs.com/svg.latex?\sigma^2"/>. We can use these nodes and weights, for example, to calculate moments as<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?E\big[f(x)\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{x-\mu}{\sigma}\right)^2\right] \cdot f(x)\ dx\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?E\big[f(x)\big] = \int_{-\infty}^\infty\ \frac{1}{\sqrt{2\pi\sigma^2}} \cdot \exp\left[-\frac{1}{2}\cdot \left(\frac{x-\mu}{\sigma}\right)^2\right] \cdot f(x)\ dx\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)."/></p>
 It therefore uses the Gauss-Hermite quadrature method. </p>
 <h2><span class="out">Output arguments:</span></h2>
 <ul style="list-style: none;">

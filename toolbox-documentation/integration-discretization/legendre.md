@@ -4,7 +4,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for a Gauss-Legendre approximation of an integral<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\int_{a}^b\ f(x)\ dx\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\int_{a}^b\ f(x)\ dx\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style:none;">
 <li><code><span class="inp">real*8 :: x_1</span></code><br />

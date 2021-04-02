@@ -4,11 +4,11 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates the nodes and weights for an approximation of a two-dimensional normal distribution with mean<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\mu = \begin{bmatrix} \mu_1\\ \mu_2\end{bmatrix} \quad \text{and} \quad \Sigma = \begin{bmatrix} \sigma_1^2 &#038; \rho \sigma_1 \sigma_2\\ \rho \sigma_1 \sigma_2 &#038; \sigma_2^2\end{bmatrix}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\mu = \begin{bmatrix} \mu_1\\ \mu_2\end{bmatrix} \quad \text{and} \quad \Sigma = \begin{bmatrix} \sigma_1^2 &#038; \rho \sigma_1 \sigma_2\\ \rho \sigma_1 \sigma_2 &#038; \sigma_2^2\end{bmatrix}."/></p>
 We can use these nodes and weights, for example, to calculate moments as<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?E\big[f(x_1, x_2)\big] = \int_{-\infty}^\infty\int_{-\infty}^\infty\ \varphi_{\mu, \Sigma}(x_1, x_2) \cdot f(x_1, x_2)\ dx_1dx_2\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?E\big[f(x_1, x_2)\big] = \int_{-\infty}^\infty\int_{-\infty}^\infty\ \varphi_{\mu, \Sigma}(x_1, x_2) \cdot f(x_1, x_2)\ dx_1dx_2\ \approx\ \sum_{i=0}^n w_i \cdot f(x_i)"/></p>
 with<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?\varphi_{\mu, \Sigma}(x_1, x_2) = \frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}} \cdot \exp\left[-\frac{1}{2(1-\rho^2)}\cdot \left(\frac{(x_1-\mu_1)^2}{\sigma_1^2} + \frac{(x_2-\mu_2)^2}{\sigma_2^2} - \frac{2\rho(x_1-\mu_1)(x_2-\mu_2)}{\sigma_1\sigma_2}\right)\right]."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\varphi_{\mu, \Sigma}(x_1, x_2) = \frac{1}{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}} \cdot \exp\left[-\frac{1}{2(1-\rho^2)}\cdot \left(\frac{(x_1-\mu_1)^2}{\sigma_1^2} + \frac{(x_2-\mu_2)^2}{\sigma_2^2} - \frac{2\rho(x_1-\mu_1)(x_2-\mu_2)}{\sigma_1\sigma_2}\right)\right]."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">integer :: n(2)</span></code><br />

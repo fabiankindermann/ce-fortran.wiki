@@ -48,7 +48,7 @@ while read line; do
                     # enter or exit math mode
                     if [ $mathmode -eq 0 ]
                     then
-                        printf "%s" "<p style=\"text-align:center\"><img src=\"https://latex.codecogs.com/svg.latex?" >> "${folder}/${line:2}.md"
+                        printf "%s" "<p align=\"center\"><img src=\"https://latex.codecogs.com/svg.latex?" >> "${folder}/${line:2}.md"
                         mathmode=1
                     else
                         printf "%s\n" "\"/></p>" >> "${folder}/${line:2}.md"
@@ -57,7 +57,7 @@ while read line; do
 
                 # otherwise write standard output
                 else
-                    lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' <<< ${linein})
+                    lineout=$(sed -e 's/<h4>/<h2>/g' -e 's/<\/h4>/<\/h2>/g' -e 's/<h3>/<h2>/g' -e 's/<\/h3>/<\/h2>/g' -e 's/&#038;/&/g' <<< ${linein})
                     lineout=$(sed -e 's/\\(/<img src=\"https:\/\/latex.codecogs.com\/svg.latex?/g' <<< ${lineout})
                     lineout=$(sed -e 's/\\)/\"\/>/g' <<< ${lineout})
                     lineout=$(sed -e 's/style=\"color: #eeeeee\"//g' <<< ${lineout})

@@ -3,9 +3,9 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Inverts the formula<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?x = a + \frac{b-a}{(1+g)^n-1} \cdot \big[(1+g)^i - 1\big]"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?x = a + \frac{b-a}{(1+g)^n-1} \cdot \big[(1+g)^i - 1\big]"/></p>
 for <img src="https://latex.codecogs.com/svg.latex?n+1"/> gridpoints with growing distance on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/>, such that<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?i = \frac{\log\left(1 + \frac{x-a}{b-a}\cdot [(1+g)^n-1]\right)}{\log\left(1+g\right)}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?i = \frac{\log\left(1 + \frac{x-a}{b-a}\cdot [(1+g)^n-1]\right)}{\log\left(1+g\right)}."/></p>
 If <img src="https://latex.codecogs.com/svg.latex?x"/> is equal to a particular gridpoint <img src="https://latex.codecogs.com/svg.latex?x_i"/> created by the subroutine <a href="https://www.ce-fortran.com/grid_cons_grow/">grid_Cons_Grow</a>, then the return value of this function is the integer index <img src="https://latex.codecogs.com/svg.latex?i"/>. If <img src="https://latex.codecogs.com/svg.latex?x"/> lies in between two gridpoints values, the function will return a value in between the two integer indices of the gridpoints according to the above formula.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

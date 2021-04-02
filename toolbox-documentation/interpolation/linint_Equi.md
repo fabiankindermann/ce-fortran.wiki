@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>This subroutine calculates nodes and weights for the linear interpolation of data <img src="https://latex.codecogs.com/svg.latex?\{y_i\}_{i=0}^n"/> that is located on an equidistant grid of nodes <img src="https://latex.codecogs.com/svg.latex?\{x_i\}_{i=0}^n"/>, see <a href="https://www.ce-fortran.com/grid_cons_equi/">grid_Cons_Equi</a>. It therefore calculates the indices of a left and right gridpoints <img src="https://latex.codecogs.com/svg.latex?i_l"/> and <img src="https://latex.codecogs.com/svg.latex?i_r"/> as well as an interpolation weight <img src="https://latex.codecogs.com/svg.latex?\varphi"/>, so that we can calculate the linear interpolant as<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?y = \varphi\cdot y_{i_l} + (1-\varphi) \cdot y_{i_r}."/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?y = \varphi\cdot y_{i_l} + (1-\varphi) \cdot y_{i_r}."/></p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />

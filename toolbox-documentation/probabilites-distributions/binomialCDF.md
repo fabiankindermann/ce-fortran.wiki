@@ -4,7 +4,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F(k) = \begin{cases}0 &#038; \text{for } k \lt 0\\\sum_{i=0}^k \begin{pmatrix}n\\ i\end{pmatrix}\cdot p^i\cdot (1-p)^{n-i} \enspace&#038; \text{for } k \in \{0, 1, \ldots, n\}\\1 &#038; \text{for } k \gt n\end{cases}"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?F(k) = \begin{cases}0 &#038; \text{for } k \lt 0\\\sum_{i=0}^k \begin{pmatrix}n\\ i\end{pmatrix}\cdot p^i\cdot (1-p)^{n-i} \enspace&#038; \text{for } k \in \{0, 1, \ldots, n\}\\1 &#038; \text{for } k \gt n\end{cases}"/></p>
 of the binomial distribution with <img src="https://latex.codecogs.com/svg.latex?n"/> draws and a probability <img src="https://latex.codecogs.com/svg.latex?p"/> to draw a value of <img src="https://latex.codecogs.com/svg.latex?1"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

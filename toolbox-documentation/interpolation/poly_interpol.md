@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Interpolates the (arbitrary) data pairs <img src="https://latex.codecogs.com/svg.latex?\{(x_i, y_i)\}_{i=0}^n"/> by a polynomial of degree <img src="https://latex.codecogs.com/svg.latex?n"/>, so that<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?y_i = \sum_{k=0}^n \beta_k\cdot x_i^k \quad \text{for all} \quad i = 0, \ldots, n"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?y_i = \sum_{k=0}^n \beta_k\cdot x_i^k \quad \text{for all} \quad i = 0, \ldots, n"/></p>
 with suitable coefficients <img src="https://latex.codecogs.com/svg.latex?\beta_k"/>. The function evaluates the interpolating polynomial at the supplied value(s) <img src="https://latex.codecogs.com/svg.latex?x"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

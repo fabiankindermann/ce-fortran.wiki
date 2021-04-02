@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the inverse of the cumulative distribution function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?F^{-1}(x) = a + x\cdot(b-a) \enspace \text{for } \enspace x \in (0, 1)"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?F^{-1}(x) = a + x\cdot(b-a) \enspace \text{for } \enspace x \in (0, 1)"/></p>
 of the uniform distribution on the interval <img src="https://latex.codecogs.com/svg.latex?[a, b]"/> at point <img src="https://latex.codecogs.com/svg.latex?x"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">

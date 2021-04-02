@@ -3,7 +3,7 @@
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
 <p>Calculates the probability mass function<br />
-<p style="text-align:center"><img src="https://latex.codecogs.com/svg.latex?f(k) = \begin{cases}\begin{pmatrix}n\\ k\end{pmatrix}\cdot p^k\cdot (1-p)^{n-k} &#038; \text{for } k \in \{0, 1, \ldots, n\}\\0 &#038; \text{otherwise}\end{cases}"/></p>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?f(k) = \begin{cases}\begin{pmatrix}n\\ k\end{pmatrix}\cdot p^k\cdot (1-p)^{n-k} &#038; \text{for } k \in \{0, 1, \ldots, n\}\\0 &#038; \text{otherwise}\end{cases}"/></p>
 of the binomial distribution with <img src="https://latex.codecogs.com/svg.latex?n"/> draws and a probability <img src="https://latex.codecogs.com/svg.latex?p"/> to draw a value of <img src="https://latex.codecogs.com/svg.latex?1"/>.</p>
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
