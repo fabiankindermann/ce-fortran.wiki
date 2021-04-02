@@ -14,7 +14,7 @@ This documentation explains the use of all public routines available in our tool
 
 <h2>License</h2>
 
-Our toolbox is distributed under the <a href="https://www.gnu.org/licenses/gpl-3.0.en.html" rel="noopener" target="_blank">GNU General Public License v3</a>. This essentially means that you are allowed to copy and adapt the source code of this toolbox and use it for your own purposes. When you use code from this toolbox, we suggest you cite it as follows:
+Our toolbox is distributed under the <a href="https://github.com/fabiankindermann/ce-fortran/blob/main/LICENSE" rel="noopener" target="_blank">GNU General Public License v3</a>. This essentially means that you are allowed to copy and adapt the source code of this toolbox and use it for your own purposes. When you use code from this toolbox, we suggest you cite it as follows:
 <pre>
   This code was copied and adapted from the source codes accompanying the book
       Fehr, H. & Kindermann, F. (2018). Introduction to Computational Economics using Fortran. 
