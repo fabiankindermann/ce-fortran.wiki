@@ -1,4 +1,4 @@
-- [`lu_dec`](lu_dec)
-- [`lu_solve`](lu_solve)
-- [`lu_invert`](lu_invert)
-- [`cholesky`](cholesky)
+- [`lu_dec`](lu_dec): LU decomposition of a matrix
+- [`lu_solve`](lu_solve): Solves a linear equation system by LU decomposition
+- [`lu_invert`](lu_invert): Calculates the inverse of a matrix
+- [`cholesky`](cholesky): Cholesky decomposition of a matrix
