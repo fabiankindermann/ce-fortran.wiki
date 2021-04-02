@@ -1,2 +1,3 @@
-- [`sort`](sort)
-- [`tic`](tic)
+- [`sort`](sort): Sort an array in ascending order
+- [`tic`](tic): Start a timer
+- [`toc`](toc): Stop the timer and print result
