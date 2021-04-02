@@ -1,6 +1,6 @@
-- [`legendre`](legendre)
-- [`normal_discrete (one-dimensional)`](normal_discrete-(one-dimensional))
-- [`normal_discrete (two-dimensional)`](normal_discrete-(two-dimensional))
-- [`log_normal_discrete (one-dimensional)`](log_normal_discrete-(one-dimensional))
-- [`log_normal_discrete (two-dimensional)`](log_normal_discrete-(two-dimensional))
-- [`discretize_AR`](discretize_AR)
+- [`legendre`](legendre): Calculates Gauss-Legendre nodes and weights
+- [`normal_discrete (one-dimensional)`](normal_discrete-(one-dimensional)): Discretizes a one-dimensional normal distribution into nodes and weights
+- [`normal_discrete (two-dimensional)`](normal_discrete-(two-dimensional)): Discretizes a one-dimensional normal distribution into nodes and weights
+- [`log_normal_discrete (one-dimensional)`](log_normal_discrete-(one-dimensional)): Discretizes a one-dimensional normal distribution into nodes and weights
+- [`log_normal_discrete (two-dimensional)`](log_normal_discrete-(two-dimensional)): Discretizes a one-dimensional normal distribution into nodes and weights
+- [`discretize_AR`](discretize_AR): Discretizes a AR(1) process with normally distributed innvoations
