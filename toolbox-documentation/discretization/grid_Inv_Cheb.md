@@ -12,7 +12,7 @@ If <img src="https://latex.codecogs.com/svg.latex?x"/> is equal to a particular 
 <li><code><span class="inp">real*8 :: x</span></code> &nbsp;&nbsp; or &nbsp;&nbsp; <code><span class="inp">real*8 :: x(:)</span></code><br />
 The gridpoint of which to calculate the index, corresponds to <img src="https://latex.codecogs.com/svg.latex?x"/>. This can be either a scalar or a one-dimensional array containing many different gridpoints.</li>
 <li><code><span class="inp">real*8 :: left</span></code><br />
-The left interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?a"/>.</li>
+The left interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex? a"/>.</li>
 <li><code><span class="inp">real*8 :: right</span></code><br />
 The right interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?b"/>.</li>
 <li><code><span class="inp">integer :: n</span></code><br />

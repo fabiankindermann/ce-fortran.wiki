@@ -7,7 +7,7 @@
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="inp">real*8 :: left</span></code><br />
-The left interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?a"/>.</li>
+The left interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex? a"/>.</li>
 <li><code><span class="inp">real*8 :: right</span></code><br />
 The right interval endpoint, corresponds to <img src="https://latex.codecogs.com/svg.latex?b"/>.</li>
 </ul>
