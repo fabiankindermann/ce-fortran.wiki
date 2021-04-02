@@ -1,8 +1,8 @@
-- [`poly_interpol`](poly_interpol)
-- [`linint_Equi`](linint_Equi)
-- [`linint_Cheb`](linint_Cheb)
-- [`linint_Grow`](linint_Grow)
-- [`linint_Gen`](linint_Gen)
-- [`spline`](spline)
-- [`spline_interp`](spline_interp)
-- [`spline_eval`](spline_eval)
+- [`poly_interpol`](poly_interpol): Polynomial interpolation
+- [`linint_Equi`](linint_Equi): Linear interpolation on equidistant grids
+- [`linint_Cheb`](linint_Cheb): Linear interpolation on Chebychev style grids
+- [`linint_Grow`](linint_Grow): Linear interpolation on grids with growing distance
+- [`linint_Gen`](linint_Gen): Linear interpolation on arbitrary nodes
+- [`spline`](spline): Spline interpolation all in one step
+- [`spline_interp`](spline_interp): Calculate coefficients of an interpolating spline
+- [`spline_eval`](spline_eval): Evaluate a spline function at a certain point
