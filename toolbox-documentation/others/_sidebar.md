@@ -3,3 +3,4 @@
 » **Other useful routines**  
 - [`sort`](sort)
 - [`tic`](tic)
+- [`toc`](toc)
