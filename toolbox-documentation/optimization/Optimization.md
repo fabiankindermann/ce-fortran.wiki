@@ -1,3 +1,3 @@
-- [`fminsearch`](fminsearch)
-- [`settol_min`](settol_min)
-- [`setiter_min`](setiter_min)
+- [`fminsearch`](fminsearch): Search for the minimum of a function
+- [`settol_min`](settol_min): Set tolerance level of the minimizer
+- [`setiter_min`](setiter_min): Set maximum number of iterations for minimizer
