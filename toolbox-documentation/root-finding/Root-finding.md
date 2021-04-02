@@ -1,3 +1,3 @@
-- [`fzero`](fzero)
-- [`settol_root`](settol_root)
-- [`setiter_root`](setiter_root)
+- [`fzero`](fzero): Solve a non-linear equation system
+- [`settol_root`](settol_root): Set tolerance level of the root-finder
+- [`setiter_root`](setiter_root): Set maximum number of iterations for root-finder
