@@ -3,7 +3,8 @@
 <span class="fsub">subroutine</span> settol_min(<span class="inp">tol</span>)
 </pre>
 <h2><span class="fsub2">Description:</span></h2>
-<p>Allows to alter the tolerance level <img src="https://latex.codecogs.com/svg.latex?\epsilon"/> of the minimizer <code>fminsearch</code>. By default, the tolerance level is <img src="https://latex.codecogs.com/svg.latex?10^{-8}"/>. The tolerance level is used by <code>fminsearch</code> to indicate whether a minimum of the function <img src="https://latex.codecogs.com/svg.latex?f"/> has been found. The subroutine thereby considers the value <img src="https://latex.codecogs.com/svg.latex?x"/> an (approximate) minimum of the function, if for two successive iterates <img src="https://latex.codecogs.com/svg.latex?x_i"/> and <img src="https://latex.codecogs.com/svg.latex?x_{i-1}"/> of the minimization process $$\frac{|f(x_i)\ -\ f(x_{i-1})|}{\frac{|f_i(x)|\ +\ |f_{i-1}(x)|}{2}} < \epsilon$$
+<p>Allows to alter the tolerance level <img src="https://latex.codecogs.com/svg.latex?\epsilon"/> of the minimizer <code>fminsearch</code>. By default, the tolerance level is <img src="https://latex.codecogs.com/svg.latex?10^{-8}"/>. The tolerance level is used by <code>fminsearch</code> to indicate whether a minimum of the function <img src="https://latex.codecogs.com/svg.latex?f"/> has been found. The subroutine thereby considers the value <img src="https://latex.codecogs.com/svg.latex?x"/> an (approximate) minimum of the function, if for two successive iterates <img src="https://latex.codecogs.com/svg.latex?x_i"/> and <img src="https://latex.codecogs.com/svg.latex?x_{i-1}"/> of the minimization process<br/>
+<p align="center"><img src="https://latex.codecogs.com/svg.latex?\frac{|f(x_i)\ -\ f(x_{i-1})|}{\frac{|f_i(x)|\ +\ |f_{i-1}(x)|}{2}} < \epsilon"/></p>
 holds.
 
 
