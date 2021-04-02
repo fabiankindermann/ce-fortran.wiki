@@ -3,5 +3,5 @@
 Please suggest additional content that you would find useful.
 
 ## Table of Contents ## 
-* [Documentation of our Toolbox](toolbox-documentation)
+* [Documentation of the ce-fortran toolbox](toolbox-documentation)
 * More to come...
