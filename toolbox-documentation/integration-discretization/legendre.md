@@ -8,7 +8,7 @@
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style:none;">
 <li><code><span class="inp">real*8 :: x_1</span></code><br />
-The left interval endpoint of the integration interval <img src="https://latex.codecogs.com/svg.latex?a"/>.</li>
+The left interval endpoint of the integration interval <img src="https://latex.codecogs.com/svg.latex? a"/>.</li>
 <li><code><span class="inp">real*8 :: x_2</span></code><br />
 The right interval endpoint of the integration interval <img src="https://latex.codecogs.com/svg.latex?b"/>.</li>
 </ul>
