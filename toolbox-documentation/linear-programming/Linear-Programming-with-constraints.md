@@ -1,1 +1,1 @@
-- [`solve_lin`](solve_lin)
+- [`solve_lin`](solve_lin): Solves linear program with constraints using simplex algorithm
