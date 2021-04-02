@@ -6,8 +6,7 @@
 <p>The subroutine <a href="https://www.ce-fortran.com/spline_interp/">spline_interp</a> together with the function <a href="https://www.ce-fortran.com/spline_eval/">spline_eval</a> therefore decompose the spline interpolation process into two steps. The function <code>spline_eval</code> evaluates the cubic spline function that interpolates the data <img src="https://latex.codecogs.com/svg.latex?\{y_i\}_{i=0}^n"/> that is located on either an equidistant grid of nodes or one with nodes of growing distance <img src="https://latex.codecogs.com/svg.latex?\{x_i\}_{i=0}^n"/> at a certain point <code>x</code>. To this end, it the coefficient array <code>c</code> that was determined with the subroutine <a href="https://www.ce-fortran.com/toolbox-documentation/">spline_interp</a>. Note that this function can interpolate data from one up to seven dimensions. If interpolation data is supplied for more than one dimension, it must be located on a rectilinear grid that is created from the Tensor product of equidistant or growing nodes along each dimension. More specifically, for interpolation in <img src="https://latex.codecogs.com/svg.latex?m"/> dimension, the interpolation data is<br />
 <p align="center"><img src="https://latex.codecogs.com/svg.latex?(x_{i_1}^1, x_{i_2}^2, \ldots, x_{i_m}^m, y_{i_1, i_2, \ldots, i_m}) \quad \text{for} \quad i_1 = 0, \ldots, n_1 \enspace , \enspace i_2 = 0, \ldots, n_2 \enspace \ldots \enspace i_m = 0, \ldots, n_m."/></p>
 Along each dimension <img src="https://latex.codecogs.com/svg.latex?k = 1, \ldots, m"/>, the points <img src="https://latex.codecogs.com/svg.latex?\{x_i^k\}_{i=0}^{n_k}"/> form an equidistant or growing grid. Click on the respective number of dimensions you want to use for interpolation in order to get a description of the input variables needed for this function.</p>
-<ul>
-<li><button class="expandible" data-toggle="collapse" data-target="#item1">One-dimensional spline interpolation</button>
+<h1>One-dimensional spline interpolation</h1>
 <div id="item1" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -31,8 +30,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item2">Two-dimensional spline interpolation</button>
+<h1>Two-dimensional spline interpolation</h1>
 <div id="item2" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -56,8 +54,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item3">Three-dimensional spline interpolation</button>
+<h1>Three-dimensional spline interpolation</h1>
 <div id="item3" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -81,8 +78,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item4">Four-dimensional spline interpolation</button>
+<h1>Four-dimensional spline interpolation</h1>
 <div id="item4" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -106,8 +102,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item5">Five-dimensional spline interpolation</button>
+<h1>Five-dimensional spline interpolation</h1>
 <div id="item5" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -131,8 +126,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item6">Six-dimensional spline interpolation</button>
+<h1>Six-dimensional spline interpolation</h1>
 <div id="item6" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -156,8 +150,7 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
 </ul>
 </div>
-</li>
-<li><button class="expandible" data-toggle="collapse" data-target="#item7">Seven-dimensional spline interpolation</button>
+<h1>Seven-dimensional spline interpolation</h1>
 <div id="item7" class="collapse expandible" style="font-size: 17px">
 <h2><span class="inp">Input arguments:</span></h2>
 <ul style="list-style: none;">
@@ -181,8 +174,6 @@ If the gridpoints for which the interpolation data are supplied have a growing d
 The value of the interpolating spline function at the point supplied in <code>x</code>.</li>
 </ul>
 </div>
-</li>
-</ul>
 <h2>References</h2>
 <ul>
 <li>For further reading refer to:
