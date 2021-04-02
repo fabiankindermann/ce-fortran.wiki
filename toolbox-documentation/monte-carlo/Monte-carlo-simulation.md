@@ -1,9 +1,9 @@
-- [`simulate_uniform`](simulate_uniform)
-- [`simulate_normal`](simulate_normal)
-- [`simulate_log_normal`](simulate_log_normal)
-- [`simulate_Gamma`](simulate_Gamma)
-- [`simulate_beta`](simulate_beta)
-- [`simulate_bernoulli`](simulate_bernoulli)
-- [`simulate_binomial`](simulate_binomial)
-- [`simulate_AR`](simulate_AR)
-- [`init_random_seed`](init_random_seed)
+- [`simulate_uniform`](simulate_uniform): Simulates realizations of a uniform distribution
+- [`simulate_normal`](simulate_normal): Simulates realizations of a normal distribution
+- [`simulate_log_normal`](simulate_log_normal): Simulates realizations of a log-normal distribution
+- [`simulate_Gamma`](simulate_Gamma): Simulates realizations of a Gamma distribution
+- [`simulate_beta`](simulate_beta): Simulates realizations of a beta distribution
+- [`simulate_bernoulli`](simulate_bernoulli): Simulates realizations of a Bernoulli distribution
+- [`simulate_binomial`](simulate_binomial): Simulates realizations of a binomial distribution
+- [`simulate_AR`](simulate_AR): Simulates a sequence of discretized nodes of an AR(1) process
+- [`init_random_seed`](init_random_seed): Initializes the random seed for generating random numbers.
