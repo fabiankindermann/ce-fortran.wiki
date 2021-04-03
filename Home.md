@@ -3,6 +3,6 @@
 Please suggest additional content that you would find useful.
 
 ## Table of Contents ## 
-* [Documentation of the ce-fortran toolbox](toolbox-documentation)
-* [Some links you might find useful](Useful-links)
-* More to come...
+1. [Documentation of the ce-fortran toolbox](toolbox-documentation)
+2. [Some links you might find useful](Useful-links)
+3. More to come...
