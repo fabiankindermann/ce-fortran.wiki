@@ -16,7 +16,7 @@ After the sorting process is finished, the subroutine stores the sorted array in
 <h2><span class="opt">Optional arguments:</span></h2>
 <ul style="list-style: none;">
 <li><code><span class="opt">integer :: iorder(:)</span></code><br />
-In this one-dimensional array that must have exactly the same length as the array <code>x</code>, the subroutine stores the ordering permutation, meaning that for any element of the original input array <code>x</code>, the subroutine stores where this element went after the sorting process. If, hence, <code>iorder(1) = 3</code>, then the first element of the original array <code>x</code> will be the third element of the sorted array. Recording the permutation ordering is useful, if you have other arrays that should be rearranged in the same way as <code>x</code>.</li>
+In this one-dimensional array that must have exactly the same length as the array <code>x</code>, the subroutine stores the ordering permutation, meaning that for any element of the original input array <code>x</code>, the subroutine stores where this element went after the sorting process. If, hence, <code>iorder(1) = 3</code>, then the first element of the sorted array will be the third element of the original array <code>x</code>. Recording the permutation ordering is useful, if you have other arrays that should be rearranged in the same way as <code>x</code>.</li>
 </ul>
 <h2>References</h2>
 <ul>
